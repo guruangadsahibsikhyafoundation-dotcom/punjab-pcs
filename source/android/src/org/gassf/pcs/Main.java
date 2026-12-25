@@ -49,7 +49,7 @@ public class Main extends Activity {
     if (b == null || w.restoreState(b) == null) w.loadUrl("https://" + HOST + "/");
   }
   /** The packed page has version BUILT; a downloaded one is used only when it is newer. */
-  static final int BUILT = 3;
+  static final int BUILT = 4;
   File file() { return new File(getFilesDir(), "index.html"); }
   int have() { return file().exists() ? Math.max(BUILT, getSharedPreferences("app", 0).getInt("v", 0)) : BUILT; }
   InputStream page() throws IOException {

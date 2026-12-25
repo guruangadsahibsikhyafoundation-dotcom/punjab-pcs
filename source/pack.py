@@ -6,10 +6,9 @@ def r(a,b):
     global s
     assert s.count(a)==1,a;s=s.replace(a,b)
 r('<script src="csat.js"></script>','<script type="application/json" id="data">'+j+'</script>\n<script>'+open('/home/claude/pcs/csat.js',encoding='utf8').read()+'</script>')
-r("const r=await fetch('syllabus.json');if(!r.ok)throw 0;C=await r.json();","C=JSON.parse($('#data').textContent);if(location.protocol==='file:')C=await fresh(C);")
-r("async function load(){","const RAW='https://raw.githubusercontent.com/guruangadsahibsikhyafoundation-dotcom/punjab-pcs/main/';\nasync function fresh(c){let o=null;try{o=JSON.parse(localStorage.getItem('gassf-pcs-lessons'))}catch(e){}const now=o&&o.v>APPV&&Array.isArray(o.c)?o:{v:APPV,c};\n(async()=>{try{const i=await(await fetch(RAW+'version.json?t='+Date.now())).json();if(!(i.v>now.v))return;const n=await(await fetch(RAW+'syllabus.json?v='+i.v)).json();if(!Array.isArray(n)||n.length<c.length)return;localStorage.setItem('gassf-pcs-lessons',JSON.stringify({v:i.v,c:n}));if(location.hash!=='#test'){C=n;S=[...new Set(C.map(x=>x.subject))];K=null;if(!/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName))draw();toast('New lessons added.')}}catch(e){}})();return now.c}\nasync function load(){")
-r('<script src="x"','') if 0 else None
-s=s.replace('<title>','<script>window.APPV=%d</script>\n<title>'%V,1)
+r("JSON.parse(await grab('syllabus.json'));if(window.APPV)","JSON.parse($('#data').textContent);if(window.APPV)")
+U='guruangadsahibsikhyafoundation-dotcom'
+s=s.replace('<title>','<script>window.APPV=%d;window.BASES=["https://raw.githubusercontent.com/%s/punjab-pcs/main/","https://%s.github.io/punjab-pcs/","https://cdn.jsdelivr.net/gh/%s/punjab-pcs@main/"];/* the Windows file opens a newer saved copy of itself */if(location.protocol==="file:")try{const o=JSON.parse(localStorage.getItem("gassf-pcs-page"));if(o&&o.v>APPV&&o.h.includes("window.APPV="+o.v+";")){document.open();document.write(o.h);document.close()}}catch(e){}</script>\n<title>'%(V,U,U,U),1)
 i=s.index('<link href="https://fonts');k=s.index('>',i)+1
 s=s[:i]+s[i:k].replace('rel="stylesheet"','rel="stylesheet" media="print" onload="this.media=\'all\'"')+s[k:]
 b=io.BytesIO();Image.open('/home/claude/logo/PCS-app-logo.png').resize((192,192),Image.LANCZOS).save(b,'PNG')
@@ -25,5 +24,6 @@ import os,json
 for f in os.listdir(O+'site'):shutil.copy(O+'site/'+f,G+f)
 shutil.copy('/home/claude/pcs/syllabus.json',G+'syllabus.json')
 d=open(G+'index.html','rb').read()
-json.dump({'v':V,'sha256':hashlib.sha256(d).hexdigest()},open(G+'version.json','w'))
+u16=lambda b:len(b.decode('utf8').encode('utf-16-le'))//2
+json.dump({'v':V,'sha256':hashlib.sha256(d).hexdigest(),'page':u16(d),'lessons':u16(open(G+'syllabus.json','rb').read())},open(G+'version.json','w'))
 open('/home/claude/apk/src/org/gassf/pcs/Main.java','w').write(open('/home/claude/apk/Main.tpl').read().replace('@V@',str(V)))

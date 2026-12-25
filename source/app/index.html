@@ -52,8 +52,8 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointe
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:5;width:max-content;max-width:calc(100vw - 32px)}
 label{display:grid;gap:4px;font-weight:600}
 @media(max-width:600px){th,td{padding:8px 7px}.stack tr:first-child{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:400}.stack td:empty{display:none}}
-.lg{width:56px;height:56px;flex:none;display:block}.who{display:flex;align-items:center;gap:12px;font-weight:600}.brand,.keys{display:none}nav svg.lg{width:64px;height:64px;stroke:none}
-@media(min-width:900px){body{padding:0 0 32px 232px}.in{max-width:1040px;padding-inline:36px}
+.lg{width:56px;height:56px;flex:none;display:block}.who{display:flex;align-items:center;gap:12px;font-weight:600}.brand,.keys{display:none}.rl{flex:none;width:48px;height:48px;min-height:48px;padding:0;border-radius:50%;margin-inline-start:auto;background:var(--gold)}.rl svg,.hero .rl svg{width:24px;height:24px;margin:0;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.rl[aria-busy=true] svg{animation:sp .9s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}.top{display:flex;align-items:center;gap:10px;padding-top:12px;color:var(--main)}.top .lg{width:36px;height:36px}.top+main{padding-top:14px}nav svg.lg{width:64px;height:64px;stroke:none}
+@media(min-width:900px){.top .lg,.top b{display:none}body{padding:0 0 32px 232px}.in{max-width:1040px;padding-inline:36px}
 nav{inset:0 auto 0 0;width:232px;border:0;border-inline-end:1px solid var(--line);background:var(--soft);padding:22px 12px}
 nav .brand{display:grid;gap:10px;font:800 21px/1.15 "Baloo Paaji 2",sans-serif;color:var(--main);padding:0 12px 20px}nav div{grid-template-columns:1fr;gap:4px;margin:0}
 nav a{grid-template-columns:24px 1fr;justify-items:start;align-items:center;gap:12px;font-size:17px;padding:11px 12px;border:0;border-radius:10px}nav a:hover{background:var(--line)}nav a[aria-current]{background:var(--gold);color:var(--ink)}
@@ -63,8 +63,9 @@ nav a{grid-template-columns:24px 1fr;justify-items:start;align-items:center;gap:
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 256 256"><rect width="256" height="256" rx="56" fill="#c39a6e"/><g stroke="#fff0d6" stroke-width="15" stroke-linecap="round"><path d="M128 90V54" transform="rotate(-72 128 150)"/><path d="M128 90V54" transform="rotate(-36 128 150)"/><path d="M128 90V54" transform="rotate(0 128 150)"/><path d="M128 90V54" transform="rotate(36 128 150)"/><path d="M128 90V54" transform="rotate(72 128 150)"/></g><circle cx="128" cy="150" r="42" fill="#fff0d6"/><path d="M128 169V214" stroke="#c39a6e" stroke-width="9"/><path d="M124 220C100 202 68 198 36 203V150C68 144 100 151 124 169zM132 220C156 202 188 198 220 203V150C188 144 156 151 132 169z" fill="#fffefb" stroke="#c39a6e" stroke-width="6" stroke-linejoin="round"/></symbol></svg>
-<header id="hero" class="hero"><div class="in"><p class="who" lang="pa"><svg class="lg" aria-hidden="true"><use href="#logo"/></svg>ਗੁਰੂ ਅੰਗਦ ਸਾਹਿਬ ਸਿੱਖਿਆ ਫਾਊਂਡੇਸ਼ਨ</p><h1>Punjab PCS full syllabus</h1><p id="hp">Notes, tests with solutions and Mains answers for Prelims and Mains.</p><div id="hb"></div></div>
+<header id="hero" class="hero"><div class="in"><p class="who" lang="pa"><svg class="lg" aria-hidden="true"><use href="#logo"/></svg><span>ਗੁਰੂ ਅੰਗਦ ਸਾਹਿਬ ਸਿੱਖਿਆ ਫਾਊਂਡੇਸ਼ਨ</span><button class="rl" data-reload aria-label="Get new lessons" title="Get new lessons"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-.6 4M20 4v7h-7"/></svg></button></p><h1>Punjab PCS full syllabus</h1><p id="hp">Notes, tests with solutions and Mains answers for Prelims and Mains.</p><div id="hb"></div></div>
 <svg aria-hidden="true"><defs><pattern id="ph" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 7L21 14 14 21 7 14z" fill="none" stroke="#e6d0ae" stroke-width="1.5"/><circle cx="0" cy="14" r="1.8" fill="#e6d0ae"/><circle cx="28" cy="14" r="1.8" fill="#e6d0ae"/></pattern></defs><rect width="100%" height="28" fill="url(#ph)"/></svg></header>
+<div id="top" class="in top" hidden><svg class="lg" aria-hidden="true"><use href="#logo"/></svg><b>Punjab PCS</b><button class="rl" data-reload aria-label="Get new lessons" title="Get new lessons"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-.6 4M20 4v7h-7"/></svg></button></div>
 <main id="m" class="in" tabindex="-1"><p>Loading the chapters…</p></main>
 <nav aria-label="Main"><span class="brand"><svg class="lg" aria-hidden="true"><use href="#logo"/></svg>Punjab PCS full syllabus</span><div>
 <a href="#home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3zM9 21v-7h6v7"/></svg>Home</a>
@@ -192,14 +193,14 @@ function me(){
  ${DK==='available'||DK==='installed'?`<div class="box"><b>Computer app</b><p>Use it in its own window with its own icon.</p><button class="go" style="margin-top:8px" data-desk>${DK==='installed'?'Open the app':'Install on this computer'}</button></div>`:''}
  <h2>My progress</h2><div class="items">${S.map(s=>{const a=C.filter(c=>c.subject===s),d=a.filter(c=>P.read[c.id]).length,b=a.filter(c=>P.best[c.id]!=null);return `<div class="item"><b>${esc(s)}</b><span>${b.length?'Best chapter tests: '+Math.round(b.reduce((n,c)=>n+P.best[c.id],0)/b.length)+'% on average':'No chapter test yet'}</span><span class="st">${d}/${a.length}</span></div>`}).join('')}</div>
  <h2>Keep my progress safe</h2><p>Progress stays only in this browser on this phone. To move to a new phone, copy the code, send it to yourself, and paste it there.</p><div class="row"><button data-export>Copy my code</button></div><label for="im">Paste a code<textarea id="im" rows="3"></textarea></label><button style="justify-self:start" data-import>Load this code</button>
- <p class="mut">${window.APPV?'App version '+APPV+'. New lessons come by themselves when there is internet. ':''}Notes were last checked on 25 December 2026. The PPSC notification is final for pattern, dates and rules: ppsc.gov.in. If you find a mistake, match it with your book and tell your teacher.</p>`;
+ <p class="mut">${window.APPV?'App version '+APPV+(LV>APPV?', lessons '+LV:'')+'. New lessons come by themselves when there is internet. Or press the round arrow at the top. ':''}Notes were last checked on 25 December 2026. The PPSC notification is final for pattern, dates and rules: ppsc.gov.in. If you find a mistake, match it with your book and tell your teacher.</p>`;
 }
 const V={home,learn,tests,revise,me,test};
 function draw(top){
  if(!C)return;const h=location.hash.slice(1);let tab=V[h]?h:'home',x;
- if(!picked&&U.list.length>1){$('#hero').hidden=false;m.innerHTML=`<div class="v">${who()}</div>`;return}
+ if(!picked&&U.list.length>1){$('#hero').hidden=false;$('#top').hidden=true;m.innerHTML=`<div class="v">${who()}</div>`;return}
  if(h.startsWith('ch-')){x=chapter(h.slice(3));tab='learn'}else if(h.startsWith('sub-')){x=sub(h.slice(4));tab='learn'}else if(h.startsWith('result-')){x=result(+h.slice(7));tab='tests'}else if(h.startsWith('cards-')){x=cards(h.slice(6));tab='revise'}else x=V[tab]();
- if(tab==='test')tab='tests';$('#hero').hidden=tab!=='home';m.innerHTML=`<div class="v${tab==='home'?' home':''}">${x}</div>`;
+ if(tab==='test')tab='tests';$('#hero').hidden=tab!=='home';$('#top').hidden=tab==='home'||h==='test'&&!!P.run;m.innerHTML=`<div class="v${tab==='home'?' home':''}">${x}</div>`;
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(top){scrollTo(0,0);m.focus({preventScroll:true})}
 }
@@ -233,7 +234,22 @@ m.addEventListener('click',e=>{
  else if('import' in d){try{const o=JSON.parse(decodeURIComponent(escape(atob($('#im').value.trim()))));if(!o||typeof o.read!=='object'||!Array.isArray(o.res))throw 0;P={...NEW(),...o};if(P.name){U.list.find(u=>u.id===U.cur).name=P.name;saveU()}save();size();draw(true);toast('Progress loaded.')}catch(_){toast('This code is not complete. Copy it again.')}}
 });
 setInterval(()=>{const r=P.run;if(!r||!C)return;const l=r.end-Date.now();if(l<=0){const on=location.hash==='#test';if(on){finish(r.end);draw(true);toast('Time is over. Your answers are saved.')}}else{const c=$('#clk');if(c)c.textContent=clock(l)}},500);
-async function load(){try{const r=await fetch('syllabus.json');if(!r.ok)throw 0;C=await r.json();S=[...new Set(C.map(c=>c.subject))];$('#hp').textContent=`${C.length} chapters, ${C.reduce((n,c)=>n+c.qs.length,0)} questions with solutions, Mains answers and endless CSAT practice.`;draw()}catch(e){m.innerHTML='<p>The chapters did not load. Check your internet.</p><button id="again" class="go" style="margin-top:12px">Try again</button>';$('#again').onclick=load}}
+// New lessons. APPV and BASES exist in the phone, Windows and website copies; the Claude link reads its own file.
+const good=c=>Array.isArray(c)&&c.length>50&&c.every(x=>x&&x.id&&x.title&&Array.isArray(x.blocks)&&Array.isArray(x.qs)&&Array.isArray(x.mains));
+const show=(c,redraw)=>{C=c;S=[...new Set(C.map(x=>x.subject))];K=null;$('#hp').textContent=`${C.length} chapters, ${C.reduce((n,x)=>n+x.qs.length,0)} questions with solutions, Mains answers and endless CSAT practice.`;if(redraw!==false)draw()};
+const grab=async u=>{const a=new AbortController,t=setTimeout(()=>a.abort(),20000);try{const x=await fetch(u,{cache:'no-store',signal:a.signal});if(!x.ok)throw 0;return await x.text()}finally{clearTimeout(t)}};
+const LK='gassf-pcs-lessons',PK='gassf-pcs-page';let LV=window.APPV||0;
+async function update(){ // 1 = new, 0 = already newest; throws when offline
+ if(!window.APPV){const t=await grab('syllabus.json'),c=JSON.parse(t);if(!good(c))throw 0;const same=JSON.stringify(c.map(x=>[x.id,x.qs.length,x.blocks.length]))===JSON.stringify(C.map(x=>[x.id,x.qs.length,x.blocks.length]));show(c);return same?0:1}
+ for(const b of BASES)try{const i=JSON.parse(await grab(b+'version.json?t='+Date.now()));if(!(i.v>LV))return 0;
+  if(location.protocol==='file:'){const h=await grab(b+'index.html?v='+i.v);if(h.length!==i.page)continue;localStorage.setItem(PK,JSON.stringify({v:i.v,h}));LV=i.v;if(!P.run)setTimeout(()=>location.reload(),900);return 1}
+  const t=await grab(b+'syllabus.json?v='+i.v);if(t.length!==i.lessons)continue;const c=JSON.parse(t);if(!good(c))continue;localStorage.setItem(LK,JSON.stringify({v:i.v,c}));LV=i.v;show(c);return 1}catch(e){}
+ throw 0}
+let up=false;async function reloadNow(){if(up)return;up=true;const bs=document.querySelectorAll('.rl');bs.forEach(b=>b.setAttribute('aria-busy','true'));
+ try{toast(await update()?'New lessons added.':'You already have the newest lessons.')}catch(e){toast(navigator.onLine===false?'No internet. Try again when you are online.':'Could not check now. Try again after a few minutes.')}
+ bs.forEach(b=>b.removeAttribute('aria-busy'));up=false}
+document.querySelectorAll('[data-reload]').forEach(b=>b.onclick=reloadNow);
+async function load(){try{let c=JSON.parse(await grab('syllabus.json'));if(window.APPV){const o=read(LK);if(o?.v>APPV&&good(o.c)){c=o.c;LV=o.v}else if(o)try{localStorage.removeItem(LK)}catch(e){}}show(c);if(window.APPV&&location.protocol==='file:')update().then(n=>n&&toast('New lessons added.'),()=>{})}catch(e){m.innerHTML='<p>The chapters did not load. Check your internet.</p><button id="again" class="go" style="margin-top:12px">Try again</button>';$('#again').onclick=load}}
 function start(d){const u=read(KEY+'-users');if(u?.list?.length)U=u;try{picked=!!sessionStorage.getItem(KEY)}catch(e){}const o=read(key());P={...P,...(o||d?.P||{})};if(P.name&&!U.list.find(x=>x.id===U.cur).name){U.list.find(x=>x.id===U.cur).name=P.name;saveU()}size();load()}
 addEventListener('keydown',e=>{if(!P.run||location.hash!=='#test'||e.ctrlKey||e.metaKey||e.altKey||ask||/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;const k=e.key.length===1?'abcd'.indexOf(e.key.toLowerCase()):-1,b=k>=0?$(`[data-pick="${k}"]`):e.key==='ArrowRight'?m.querySelectorAll('.row [data-go]')[1]:e.key==='ArrowLeft'?$('.row [data-go]'):null;if(b&&!b.disabled){e.preventDefault();b.click()}});
 (async()=>{try{desk=await window.claude?.use?.('desktop');if(!desk)return;DK=await desk.install.state();
