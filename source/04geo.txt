@@ -1,0 +1,255 @@
+@ geo-earth | Geography | Earth, rocks and landforms | Solar system, interior, plates, landforms
+# Universe and Earth
+- Planets by distance: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Largest Jupiter. Hottest Venus. Densest Earth.
+- Earth turns west to east in 23 h 56 min. It goes round the Sun in 365¼ days. Tilt 23½°.
+| Date | Event
+| 21 March, 23 September | Equinox: day = night
+| 21 June | Summer solstice: Sun over Tropic of Cancer
+| 22 December | Winter solstice: Sun over Tropic of Capricorn
+| 3 January | Perihelion (nearest Sun)
+| 4 July | Aphelion (farthest)
+- 1° of longitude = 4 minutes. IST = 82½° E (Mirzapur) = GMT + 5:30.
+# Inside the Earth
+| Layer | Depth | Points
+| Crust | 5–70 km | SiAl, SiMa; Moho below it
+| Mantle | to 2,900 km | Asthenosphere, magma
+| Core | to 6,371 km | Outer liquid, inner solid; nickel and iron
+- Gutenberg line: mantle–core. S-waves do not pass liquid.
+# Rocks
+| Type | Made by | Examples
+| Igneous | Cooling magma | Granite, basalt
+| Sedimentary | Layers pressed | Sandstone, limestone, coal
+| Metamorphic | Heat and pressure | Marble (from limestone), slate (shale), gneiss (granite), quartzite (sandstone)
+# Plates, earthquakes, volcanoes
+- Wegener: continental drift, 1912; Pangaea. Hess: sea-floor spreading. Plate tectonics in the 1960s.
+| Border | Movement | Example
+| Convergent | Together | Himalaya, Andes
+| Divergent | Apart | Mid-Atlantic Ridge
+| Transform | Side by side | San Andreas
+- Focus is inside; epicentre is on the surface above it. Richter = energy; Mercalli = damage.
+- Pacific Ring of Fire. India's active volcano: Barren Island.
+# Landforms
+| Agent | Erosion | Deposit
+| River | V valley, gorge, waterfall | Fan, meander, delta, levee
+| Glacier | Cirque, U valley, horn | Moraine, drumlin, esker
+| Wind | Mushroom rock, yardang | Barchan, loess
+| Sea | Cliff, arch, stack | Beach, bar, spit
+| Ground water | Sinkhole, cave | Stalactite (down), stalagmite (up)
+! Perihelion is in January. So summer in India is not because the Sun is near. It is because of the tilt.
+? Marble is formed from: :: Granite | Sandstone | *Limestone | Shale :: By heat and pressure.
+? Which waves cannot pass through the outer core? :: P-waves | *S-waves | Both | Neither :: So the outer core is liquid.
+? When it is noon at Greenwich, the time in India is: :: 6:30 am | *5:30 pm | 4:30 pm | 6:30 pm :: IST is 5 h 30 min ahead.
+? A cirque is made by: :: Wind | River | *Glacier | Sea waves :: At the head of a glacier.
+? Earth is nearest to the Sun in: :: March | July | September | *January :: Perihelion, about 3 January.
+% Why is north India at high risk of earthquakes? Suggest steps for Punjab. (150 words) :: Cause: Indian plate pushes the Eurasian plate about 5 cm a year. ;; Zones: much of Punjab lies in the higher-middle risk zones (check the current BIS map). ;; Risk: brick houses, soft alluvial soil, crowded cities. ;; Steps: building code, retrofit schools and hospitals, mock drills, mason training, mapping of soil. ;; Conclusion: earthquakes do not kill, weak buildings do.
+
+@ geo-climate | Geography | Atmosphere and climate | Layers, winds, rain, cyclones
+# Layers
+| Layer | Height | Point
+| Troposphere | to 8–18 km | Weather; cools 6.5 °C per km
+| Stratosphere | to 50 km | Ozone; jets fly
+| Mesosphere | to 80 km | Meteors burn; coldest
+| Thermosphere | to 400 km | Ionosphere; radio waves; aurora
+| Exosphere | above | Very thin
+- Gases: nitrogen 78%, oxygen 21%, argon 0.93%, carbon dioxide about 0.04%.
+# Heat and pressure
+- Albedo: share of light sent back. Insolation is greatest near the tropics.
+- Inversion: temperature rises with height. Causes winter fog and smog in Punjab.
+- Pressure belts: Equatorial low (doldrums), Subtropical high (horse latitudes), Subpolar low, Polar high.
+- Coriolis force: turns winds right in the north, left in the south; zero at the equator.
+# Winds
+| Type | Examples
+| Permanent | Trade winds, westerlies, polar easterlies
+| Seasonal | Monsoon
+| Local warm | Loo (India), Foehn (Alps), Chinook (Rockies), Sirocco (Sahara)
+| Local cold | Mistral (France), Bora
+- Jet stream: fast upper wind. The subtropical westerly jet brings western disturbances. The tropical easterly jet helps the monsoon.
+# Rain
+Convectional (equator), orographic (hills; rain shadow behind), cyclonic.
+# Cyclones
+| Point | Tropical | Temperate
+| Place | 5°–30° | 35°–65°
+| Source | Warm sea above 27 °C | Fronts
+| Eye | Yes | No
+Names: Hurricane (Atlantic), Typhoon (China Sea), Willy-willy (Australia).
+# Clouds
+Cirrus (high, thin), cumulus (heaps), stratus (sheets), nimbus (rain). Cumulonimbus: thunder.
+# El Niño and La Niña
+- El Niño: warm water off Peru; weaker monsoon in India often. La Niña: the reverse. Indian Ocean Dipole: positive helps the monsoon.
+# Climate types (Köppen)
+A tropical, B dry, C warm temperate, D cold, E polar. Punjab: mostly BSh (semi-dry) and Cwg.
+! The ozone layer is in the stratosphere. Weather is in the troposphere.
+? Which is a cold local wind? :: Loo | Chinook | *Mistral | Foehn :: It blows in the Rhone valley, France.
+? Coriolis force is zero at: :: Poles | *Equator | Tropics | 45° latitude :: So cyclones do not form there.
+? Winter fog in Punjab is mostly linked with: :: El Niño | *Temperature inversion | Coriolis force | Orographic rain :: Cold air stays near the ground.
+? Consider these statements.\n1. A tropical cyclone has an eye.\n2. Temperate cyclones form only over sea.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: Temperate cyclones can form over land also.
+? A positive Indian Ocean Dipole usually: :: *Helps the Indian monsoon | Weakens it | Has no effect | Causes snowfall :: The west of the ocean becomes warmer.
+% How do western disturbances matter to Punjab? (150 words) :: What: storms from the Mediterranean, brought by the westerly jet. ;; Good: winter rain for wheat, snow for rivers. ;; Harm: hail, late rain near harvest, floods. ;; Change: shifts with warming. ;; Steps: weather advice to farmers, crop insurance, heat- and rain-safe seed. ;; Conclusion: Punjab's bread depends on a storm born far away.
+
+@ geo-ocean-world | Geography | Oceans and world regions | Currents, tides, continents, resources
+# Oceans
+- Order of size: Pacific, Atlantic, Indian, Southern, Arctic. Deepest: Mariana Trench (Pacific).
+- Floor: shelf, slope, rise, plain, trench. Average salinity 35 per thousand.
+# Currents
+| Ocean | Warm | Cold
+| Atlantic | Gulf Stream, Brazil | Labrador, Canary, Benguela
+| Pacific | Kuroshio, East Australian | Oyashio, California, Humboldt (Peru)
+| Indian | Agulhas, Mozambique | West Australian
+- Where warm and cold currents meet: fog and fish (Grand Banks).
+# Tides
+Spring tide: full and new moon. Neap tide: half moon. Two high tides in about 24 h 52 min.
+# Coral
+Needs 20–28 °C, clear, salty, shallow water. Bleaching comes from heat.
+# Continents
+| Continent | Facts
+| Asia | Largest; Mount Everest; Lake Baikal deepest
+| Africa | Nile; Sahara; Kilimanjaro
+| North America | Great Lakes; Rockies
+| South America | Amazon; Andes; Atacama
+| Europe | Volga; Alps
+| Australia | Great Barrier Reef; Murray–Darling
+| Antarctica | India: Maitri, Bharati
+# Grasslands
+Prairie (North America), Pampas (Argentina), Steppe (Eurasia), Veld (South Africa), Downs (Australia), Savanna, Llanos, Campos.
+# Straits
+| Strait | Joins
+| Malacca | Andaman Sea and South China Sea
+| Hormuz | Persian Gulf and Gulf of Oman
+| Bab-el-Mandeb | Red Sea and Gulf of Aden
+| Gibraltar | Atlantic and Mediterranean
+| Palk | Bay of Bengal and Palk Bay
+# Lines
+Radcliffe (India–Pakistan), McMahon (India–China), Durand (Pakistan–Afghanistan), 38th parallel (Koreas).
+! Humboldt is a cold current off Peru. Its weakening goes with El Niño.
+? Which is a warm current? :: Labrador | Canary | *Kuroshio | Benguela :: Off Japan.
+? Spring tides occur on: :: Half moon days | *Full and new moon days | Only full moon | Equinox only :: Sun, Earth and Moon are in line.
+? The Pampas are in: :: South Africa | Australia | *Argentina | Russia :: Temperate grassland.
+? The Strait of Hormuz joins the Persian Gulf with: :: Red Sea | *Gulf of Oman | Arabian Sea directly | Black Sea :: Very important for oil.
+? The Durand Line is between: :: India and China | India and Pakistan | *Pakistan and Afghanistan | Korea :: Drawn in 1893.
+% Why is the Indian Ocean important for India? (150 words) :: Trade: about 95% of trade by volume by sea; oil routes. ;; Resources: fish, polymetallic nodules, gas. ;; Security: choke points, piracy, China's presence. ;; Climate: monsoon. ;; Policy: SAGAR, now MAHASAGAR; IORA; Andaman command. ;; Conclusion: India's future is also written at sea.
+
+@ geo-india-phys | Geography | India: physical features and rivers | Himalaya, plains, plateau, coast, rivers
+# Size and place
+Latitude 8°4′ N to 37°6′ N; longitude 68°7′ E to 97°25′ E. Area 32.87 lakh sq km, 7th. Land border 15,200 km. Coast: 11,098.8 km by the new measure (7,516.6 km in older books). Longest border: Bangladesh.
+# Himalaya, north to south
+Trans-Himalaya (Karakoram, Ladakh, Zanskar), Himadri (Greater), Himachal (Lesser), Shivalik (Outer). Highest peak in India: K2 (in PoJK) or Kanchenjunga (Sikkim) under Indian control.
+| Pass | Place
+| Zoji La | Srinagar–Leh
+| Shipki La | Himachal, Sutlej
+| Rohtang | Kullu–Lahaul
+| Nathu La | Sikkim
+| Bom Di La | Arunachal
+| Lipulekh | Uttarakhand
+# Plains and plateau
+- Bhabar (stones), Terai (marsh), Bhangar (old soil), Khadar (new soil).
+- Peninsula: Aravalli (oldest), Vindhya, Satpura, Western Ghats (Anamudi 2,695 m), Eastern Ghats. Meet at the Nilgiris.
+# Islands
+Andaman and Nicobar (volcanic), Lakshadweep (coral). 10° Channel parts Andaman and Nicobar.
+# Himalayan rivers
+| River | Source | Tributaries
+| Indus | Near Mansarovar | Jhelum, Chenab, Ravi, Beas, Sutlej
+| Ganga | Gangotri; Bhagirathi + Alaknanda at Devprayag | Left: Ramganga, Gomti, Ghaghara, Gandak, Kosi. Right: Yamuna, Son
+| Brahmaputra | Chemayungdung | Dibang, Lohit, Manas, Teesta
+# Peninsular rivers
+| River | Source | To
+| Godavari | Trimbak | Bay of Bengal; longest in the south
+| Krishna | Mahabaleshwar | Bay
+| Kaveri | Talakaveri | Bay
+| Mahanadi | Sihawa | Bay
+| Narmada | Amarkantak | Arabian Sea; rift valley
+| Tapi | Multai | Arabian Sea
+# Dams
+Bhakra (Sutlej), Tehri (Bhagirathi, tallest), Hirakud (Mahanadi, longest), Sardar Sarovar (Narmada), Nagarjuna Sagar (Krishna), Ranjit Sagar (Ravi).
+# Lakes
+Wular (J&K, big fresh water), Chilika (Odisha, salt lagoon), Sambhar (Rajasthan), Loktak (Manipur, floating phumdis), Vembanad (Keralam).
+! Narmada and Tapi flow west and make estuaries, not deltas.
+? The Sutlej enters India through: :: Nathu La | *Shipki La | Zoji La | Lipulekh :: In Himachal Pradesh.
+? Which river flows through a rift valley? :: Godavari | Krishna | *Narmada | Mahanadi :: Between the Vindhya and Satpura.
+? New alluvium is called: :: Bhangar | *Khadar | Bhabar | Terai :: Known as "bet" in Punjab.
+? The Alaknanda and Bhagirathi meet at: :: Rudraprayag | *Devprayag | Haridwar | Karnaprayag :: From here it is the Ganga.
+? The highest peak of south India is: :: Doddabetta | *Anamudi | Mahendragiri | Guru Shikhar :: 2,695 m, Keralam.
+% Should India link its rivers? (250 words) :: Idea: 30 links; first: Ken–Betwa (stone laid December 2024). ;; For: floods in the east, drought in the west; farm water; power. ;; Against: cost, forest loss (Panna), people moved, silt and river life, climate shifts, States' disputes. ;; Punjab view: State says it has no spare water. ;; Way: use demand cuts, reuse, aquifer recharge first; small links after study. ;; Conclusion: manage basins before moving rivers.
+
+@ geo-india-climate | Geography | India: climate, soil, forests | Monsoon, seasons, soils, vegetation
+# Monsoon
+- South-west monsoon: 1 June at Keralam; covers India by mid-July. Two branches: Arabian Sea and Bay of Bengal. Goes back from Punjab and Rajasthan in September.
+- North-east monsoon: October–December; rain in Tamil Nadu.
+- Causes: heat gap between land and sea, shift of the ITCZ, Tibetan plateau heat, easterly jet, Somali jet, El Niño.
+- Mawsynram has the highest rain. Leh and Jaisalmer have very low rain.
+| Season | Months
+| Winter | December–February
+| Summer | March–May
+| Rainy | June–September
+| Retreat | October–November
+Pre-monsoon showers: Mango showers (Keralam, Karnataka), Kalbaisakhi (Bengal).
+# Soils (ICAR groups)
+| Soil | Place | Crop
+| Alluvial | North plains, Punjab; 40% or more of India | Wheat, rice
+| Black (regur) | Deccan | Cotton; holds water
+| Red and yellow | Tamil Nadu, Odisha | Millets; iron gives red colour
+| Laterite | Western Ghats, Meghalaya | Tea, cashew
+| Arid | Rajasthan | Bajra
+| Saline | Punjab, Haryana, Gujarat patches | Needs gypsum
+| Peaty | Kuttanad, Sundarbans | Rice
+| Forest | Hills | Fruit
+# Forests
+| Type | Rain | Trees
+| Tropical evergreen | above 200 cm | Rosewood, ebony
+| Moist deciduous | 100–200 cm | Teak, sal
+| Dry deciduous | 70–100 cm | Tendu, amaltas
+| Thorn | below 70 cm | Babul, khejri
+| Mountain | – | Deodar, oak, pine
+| Mangrove | Tidal | Sundari
+- ISFR 2023: forest and tree cover 25.17%; forest cover 21.76%. Largest forest area: Madhya Pradesh. Highest share: Lakshadweep / Mizoram among States.
+! Tamil Nadu gets most rain from the north-east monsoon, not the south-west one.
+? Black soil is best for: :: Tea | *Cotton | Rice | Jute :: It holds moisture and cracks when dry.
+? Kalbaisakhi is linked with: :: Punjab | Keralam | *West Bengal | Gujarat :: Thunderstorms before the monsoon.
+? Which State gets main rain in October–December? :: Punjab | Odisha | *Tamil Nadu | Goa :: From the retreating (north-east) monsoon.
+? Gypsum is used to treat: :: Laterite soil | *Alkaline soil | Peaty soil | Red soil :: Used in Punjab's kallar land.
+? As per ISFR 2023, forest and tree cover of India is about: :: 21% | *25% | 30% | 33% :: 25.17%. The policy goal is 33%.
+% Is the Indian monsoon changing? What does it mean for farmers? (150 words) :: Signs: more very heavy rain days, longer dry gaps, uneven spread. ;; Reasons: warmer Arabian Sea, El Niño, aerosols. ;; Effect: floods (Punjab 2023, 2025), sowing delay, pests. ;; Steps: better forecast, millet, water storage, insurance, resilient seed. ;; Conclusion: farm planning must follow new rain patterns.
+
+@ geo-india-human | Geography | India: farming, minerals, industry, people | Crops, energy, transport, census
+# Crops
+| Crop | Season | Top State | Need
+| Rice | Kharif | Telangana / UP / West Bengal (changes) | Above 25 °C, 100 cm rain
+| Wheat | Rabi | Uttar Pradesh; Punjab high yield | Cool growth, sunny ripening
+| Cotton | Kharif | Gujarat, Maharashtra | Black soil, 210 frost-free days
+| Sugarcane | Year | Uttar Pradesh | Hot, wet
+| Tea | – | Assam | Slopes, acid soil
+| Coffee | – | Karnataka | Shade
+| Jute | Kharif | West Bengal | Flood soil
+| Millets | Kharif | Rajasthan (bajra) | Dry
+- Seasons: Kharif (June–October), Rabi (October–April), Zaid (summer).
+- Farming kinds: shifting (jhum), subsistence, plantation, mixed.
+# Minerals
+| Mineral | Main places
+| Iron ore | Odisha, Chhattisgarh (Bailadila), Karnataka
+| Coal | Jharkhand, Odisha, Chhattisgarh; Jharia, Raniganj
+| Manganese | Madhya Pradesh, Odisha
+| Bauxite | Odisha
+| Copper | Malanjkhand, Khetri
+| Mica | Andhra, Jharkhand
+| Gold | Karnataka (Hutti)
+| Oil | Mumbai High, Assam (Digboi), Barmer
+| Lithium | Reasi (J&K) finding, 2023
+# Energy
+- Nuclear plants: Tarapur (first), Rawatbhata, Kalpakkam, Narora, Kakrapar, Kaiga, Kudankulam. SHANTI Act 2025 opened nuclear power to private firms.
+- Renewable goal: 500 GW non-fossil by 2030. Half of installed capacity was non-fossil by mid-2025.
+# Industry
+Iron and steel: Jamshedpur 1907, Bhilai (USSR), Durgapur (UK), Rourkela (Germany), Bokaro (USSR). Cotton: Mumbai, Ahmedabad. Hosiery: Ludhiana.
+# Transport
+- NH-44: longest, Srinagar to Kanyakumari, through Punjab. Golden Quadrilateral. Amritsar–Kolkata industrial corridor. Eastern Dedicated Freight Corridor starts at Sahnewal, Ludhiana.
+- National Waterway 1: Prayagraj–Haldia.
+# People
+- Census 2011: 121 crore; density 382; sex ratio 943; literacy 74.04%. Next Census: population count in February 2027, first digital, with caste data.
+- India is the most populous nation (since 2023). Fertility rate about 2.0 (NFHS-5), below the replacement level 2.1. Punjab about 1.6.
+- Stages of change: high birth and death → falling death → falling birth → low both.
+- Push and pull causes of migration.
+! NH-44 passes through Punjab: Pathankot, Jalandhar, Ludhiana, Rajpura.
+? The Eastern Dedicated Freight Corridor starts in Punjab at: :: Amritsar | Rajpura | *Sahnewal | Bathinda :: Near Ludhiana.
+? The first nuclear power station of India is: :: Kaiga | *Tarapur | Narora | Rawatbhata :: 1969, Maharashtra.
+? Bhilai steel plant was made with help from: :: Germany | UK | USA | *USSR :: Durgapur: UK. Rourkela: Germany.
+? India's literacy rate in 2011 was: :: 64.8% | *74.0% | 77.7% | 80.9% :: Punjab: 75.8%.
+? Consider these statements.\n1. Wheat is a rabi crop.\n2. Jhum is a kind of shifting cultivation.\nWhich is/are correct? :: 1 only | 2 only | *Both 1 and 2 | Neither 1 nor 2 :: Jhum is found in the north-east.
+% India has a demographic dividend, but for a short time. What should be done? (150 words) :: Meaning: more workers than dependants; peak about 2041. ;; Punjab: ageing faster; fertility 1.6; youth going abroad. ;; Risks: jobless growth, low skills, low work share of women. ;; Steps: school quality, apprenticeships, labour-heavy industry, childcare, health, care economy for old people. ;; Conclusion: numbers become a dividend only with skills and jobs.

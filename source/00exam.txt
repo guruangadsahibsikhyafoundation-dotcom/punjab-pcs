@@ -1,0 +1,100 @@
+@ ex-pattern | Exam guide | The Punjab PCS exam | Stages, marks, rules, official links
+# Three stages
+| Stage | Kind | Marks
+| Preliminary | Objective, OMR | 400, only for screening
+| Mains | Written, 7 papers of 3 hours | 1,350
+| Interview | Personality test | 150
+| Final merit | Mains + Interview | 1,500
+# Preliminary
+| Paper | Questions | Marks each | Total | Time
+| I General Studies | 100 | 2 | 200 | 2 hours
+| II CSAT | 80 | 2.5 | 200 | 2 hours
+- CSAT: 40% (80 marks) to pass. Merit is by Paper I.
+- No negative marking in the last cycle. So attempt every question. Check the new notification.
+- About 12–13 times the posts are called for Mains.
+# Mains
+| Paper | Marks | Content
+| Punjabi (Gurmukhi) | 100 | 10+2 level
+| English | 100 | 10+2 level
+| Essay | 150 | General
+| GS I | 250 | History, geography, society
+| GS II | 250 | Constitution, governance, international relations
+| GS III | 250 | Economy, statistics, security
+| GS IV | 250 | Science, environment, problem solving
+- For interview: at least 45% overall (40% for SC/ST) and 25% in each paper. About 3 times the posts are called.
+# Where each subject helps
+| Subject in this app | Prelims | Mains
+| Indian Polity | Paper I | GS II
+| History, World History, Geography | Paper I | GS I
+| Punjab | Paper I | GS I, GS III, Essay
+| Economy | Paper I | GS III
+| Environment, Science | Paper I | GS IV
+| International Relations and Security | Paper I | GS II, GS III
+| Society and Ethics | – | GS I, GS IV
+| CSAT | Paper II | –
+| Language papers and Essay | CSAT part | Paper 1, 2, 3
+# Last cycle
+Prelims 7 December 2025; Mains 1–10 April 2026; 322 posts. The next notification had not come out by the last check in 2026.
+! This page follows the last known pattern. The official notification always wins. Site: ppsc.gov.in.
+? Which marks count in the final merit? :: Prelims + Mains | *Mains + Interview | All three | Only Interview :: 1,350 + 150.
+? CSAT needs at least: :: 25% | 33% | *40% | 45% :: 80 marks out of 200.
+? How many questions are in GS Paper I? :: 80 | *100 | 120 | 150 :: 200 marks in 2 hours.
+
+@ ex-plan | Exam guide | How to study with this app | Order, revision plan, how to use mocks
+# Order of study
+Polity → Modern History → Punjab → Ancient and Medieval → Geography → Economy → Environment → Science → International Relations and Security → Society and Ethics. CSAT: a little every week. Language papers and Essay: in Mains time.
+# One chapter in four steps
+1. Read the notes and copy the tables in your notebook.
+2. Read the same topic in your book (NCERT, Laxmikanth, Oswaal).
+3. Next day take the chapter test.
+4. Read every solution, right or wrong. Your mistakes are kept in "My progress".
+# Revision days
+Day 1, day 3, day 7, day 21, day 60. Use "Test my mistakes" each Sunday.
+# Speed
+| Stage | GS time per question | CSAT
+| First two months | 60 seconds | 120 seconds
+| Later | 50 seconds | 85 seconds
+| Before Prelims | 45 seconds | 75 seconds
+# Mains answers
+- 150 words in 7 minutes; 250 words in 11 minutes.
+- Shape: 2-line start, headed points with facts and cases, both sides, Punjab example, 2-line close.
+- Self-marking out of 10: facts 3, structure 2, analysis 2, Punjab or example 1, balance 1, language 1.
+# In the exam hall
+- Three rounds: sure ones; then fifty-fifty; then guess (only if there is no negative marking).
+- "How many statements are correct?": judge each line on its own before you count.
+- Watch for: only, all, not, always.
+! Reading is half the work. Recall without the book is the other half.
+? You got 6 of 10 in a chapter. The best next step is to: :: Go to the next subject | *Read the solutions, revise, and test again after some days | Skip this chapter | Read a new book :: Fix errors first.
+? The time for a 150-word Mains answer is about: :: 3 minutes | *7 minutes | 15 minutes | 20 minutes :: 250 words: 11 minutes.
+
+@ ex-current | Exam guide | Current affairs by yourself | Free official sources and a 15-minute method
+# Why this page
+Notes in this app are up to date to 25 December 2026. News changes every day. Use this method to add new facts on your own.
+# Best free sources
+| For | Site
+| Exam notices | ppsc.gov.in
+| Central Government news | pib.gov.in
+| Bills, budgets, simple summaries | prsindia.org
+| Text of the Constitution and Acts | indiacode.nic.in
+| Punjab Government | punjab.gov.in
+| Punjab news | tribuneindia.com
+| Economy data | rbi.org.in, mospi.gov.in
+| NCERT books | ncert.nic.in
+# 15 minutes a day
+1. Pick 4 news items: 2 India or world, 2 Punjab.
+2. For each write: What? Where? Why now? Which Article, scheme or place?
+3. Make one MCQ and one Mains question.
+4. Every Sunday read the week's 28 items again.
+# Facts that change: check before the exam
+| Fact | As on 25 December 2026
+| Last constitutional amendment | 107th, 2026
+| Supreme Court strength | 38 with the CJI
+| Finance Commission | 16th, 2026–31
+| Ramsar sites | 103 in India, 6 in Punjab
+| States and UTs | 28 and 8
+| Punjab districts | 23
+| Repo rate, HDI rank, GDP growth | Look at the official site
+| Persons in office | Look at the official site
+! Do not trust one website for a fact. Match it with a Government site.
+? The best source for PCS exam dates is: :: A coaching site | A WhatsApp group | *ppsc.gov.in | A video channel :: Only the official site is final.
+? PRS (prsindia.org) is best for: :: Cricket scores | *Summaries of Bills and budgets | Weather | Railway tickets :: It covers Parliament and State budgets, including Punjab.

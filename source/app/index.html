@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Punjab PCS full syllabus</title>
+<meta name="claude:search" content="A phone and computer study app for the Punjab PCS exam (PPSC PSCSCCE) from Guru Angad Sahib Sikhya Foundation. Students read notes for every subject, take chapter tests, full GS and CSAT mocks with solutions, read Mains model answers, flip revision cards and retest their mistakes. Light cream and beige pages with warm brown with a sun and open book logo, a bottom tab bar on phones and a side menu on computers. Also an exam prep or coaching app.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@600;800&family=Mukta+Mahee:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- CONTENT: syllabus.json, one object per chapter: {id, subject, title, sub, blocks:[{h}|{p}|{list}|{table}|{must}|{trick}], qs:[{q,o:[4],a:0-3,e}], mains:[{q,pts:[]}]}.
+Add new questions at the END of qs and never rename an id: students' saved mistakes point to "chapterId:number". csat.js makes the endless CSAT questions.
+The link may be public: never add student names, marks or phone numbers. -->
+<style>
+:root{color-scheme:light;--bg:#fffefb;--ink:#3a2e24;--mut:#6b5c4d;--soft:#fbf7f0;--line:#f0e8db;--main:#946843;--deep:#996c46;--gold:#f6dcb8;--ok:#3f6b42;--bad:#a3402f;--fs:17px}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.55 "Mukta Mahee",system-ui,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{font-family:"Baloo Paaji 2","Mukta Mahee",sans-serif;font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:1.75em}h3{font-size:1.25em}p{margin:0;max-width:66ch}
+button,input,textarea{font:inherit;color:inherit}
+button,.btn{min-height:48px;padding:8px 18px;border:0;border-radius:10px;background:var(--soft);font-weight:700;cursor:pointer;text-decoration:none;color:inherit;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+button:disabled{opacity:.45;cursor:default}.go{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:3px solid var(--main);outline-offset:2px}main:focus{outline:0}
+input,textarea{width:100%;min-height:48px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
+.in{max-width:900px;margin:auto;padding-inline:16px}main{padding-block:22px 32px;display:block}
+.v{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}.g{gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sp{justify-content:space-between}
+.mut{color:var(--mut)}.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+.hero{background:#fcf6ec;color:var(--ink)}.hero h1{color:var(--main)}.hero .in{padding-block:20px 0;display:grid;gap:10px}
+.hero h1{font-size:clamp(34px,9vw,56px);line-height:1.02;max-width:12ch}.hero p{max-width:46ch}
+.hero>svg{display:block;width:100%;height:28px;margin-top:10px}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);z-index:3;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav div{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav a{color:var(--mut);text-decoration:none;text-align:center;font-size:14px;font-weight:600;padding:8px 2px;display:grid;justify-items:center;gap:2px;border-top:4px solid transparent}
+nav a[aria-current]{border-color:var(--gold);color:var(--main);font-weight:700}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.items{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:13px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;text-decoration:none;color:inherit;width:100%;background:none;text-align:start;justify-content:stretch}
+.item b{font-weight:700;font-size:1.05em;line-height:1.3}.item span{color:var(--mut);font-size:.9em;font-weight:400}.item .st{grid-row:1/3;grid-column:2;font-weight:700;text-align:end;color:var(--main)}.item .st.ok{color:var(--ok)}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+.note{display:grid;gap:14px}.note h3{color:var(--main);margin-top:14px}.note ul{margin:0;padding-inline-start:1.2em;display:grid;gap:6px;max-width:66ch}
+.box{background:var(--soft);border-radius:12px;padding:12px 16px}.box b{display:block}.must{background:var(--deep);color:#fff}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.94em}th{background:var(--soft)}th,td{text-align:start;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}td:first-child{font-weight:600}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:700;min-height:32px}details ol{margin:10px 0 0;padding-inline-start:1.3em;display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:var(--bg);width:100%;justify-content:flex-start;text-align:start;font-weight:600;gap:12px;padding:12px 14px}
+.opt i{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid;display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--main)}
+.opt[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}.opt[aria-pressed=true] i{color:#fff}
+.q{white-space:pre-line;font-size:1.2em;font-weight:700;line-height:1.45}
+.big{color:var(--main);font:800 64px/1 "Baloo Paaji 2",sans-serif}
+.dots{display:flex;flex-wrap:wrap;gap:6px}.dots button{width:44px;min-height:44px;padding:0;border-radius:50%}.dots .d{background:var(--deep);color:#fff}.dots [aria-current]{outline:3px solid var(--gold)}
+.rev{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}.rev b{white-space:pre-line}
+.card{min-height:240px;width:100%;background:var(--deep);color:#fff;border-radius:16px;padding:24px;display:grid;gap:8px;align-content:center;justify-items:start;text-align:start;font-weight:600}.card strong{font:800 1.7em/1.2 "Baloo Paaji 2","Mukta Mahee",sans-serif}.card small{font-size:.9em;font-weight:400}
+.two{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:5;width:max-content;max-width:calc(100vw - 32px)}
+label{display:grid;gap:4px;font-weight:600}
+@media(max-width:600px){th,td{padding:8px 7px}.stack tr:first-child{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:400}.stack td:empty{display:none}}
+.lg{width:56px;height:56px;flex:none;display:block}.who{display:flex;align-items:center;gap:12px;font-weight:600}.brand,.keys{display:none}nav svg.lg{width:64px;height:64px;stroke:none}
+@media(min-width:900px){body{padding:0 0 32px 232px}.in{max-width:1040px;padding-inline:36px}
+nav{inset:0 auto 0 0;width:232px;border:0;border-inline-end:1px solid var(--line);background:var(--soft);padding:22px 12px}
+nav .brand{display:grid;gap:10px;font:800 21px/1.15 "Baloo Paaji 2",sans-serif;color:var(--main);padding:0 12px 20px}nav div{grid-template-columns:1fr;gap:4px;margin:0}
+nav a{grid-template-columns:24px 1fr;justify-items:start;align-items:center;gap:12px;font-size:17px;padding:11px 12px;border:0;border-radius:10px}nav a:hover{background:var(--line)}nav a[aria-current]{background:var(--gold);color:var(--ink)}
+.hero .in{padding-top:32px}.hero .who .lg{display:none}.hero h1{max-width:none}.home{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;align-items:start}.home>:not(.half){grid-column:1/-1}.toast{bottom:28px}.item:hover b{color:var(--main)}.keys{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 256 256"><rect width="256" height="256" rx="56" fill="#c39a6e"/><g stroke="#fff0d6" stroke-width="15" stroke-linecap="round"><path d="M128 90V54" transform="rotate(-72 128 150)"/><path d="M128 90V54" transform="rotate(-36 128 150)"/><path d="M128 90V54" transform="rotate(0 128 150)"/><path d="M128 90V54" transform="rotate(36 128 150)"/><path d="M128 90V54" transform="rotate(72 128 150)"/></g><circle cx="128" cy="150" r="42" fill="#fff0d6"/><path d="M128 169V214" stroke="#c39a6e" stroke-width="9"/><path d="M124 220C100 202 68 198 36 203V150C68 144 100 151 124 169zM132 220C156 202 188 198 220 203V150C188 144 156 151 132 169z" fill="#fffefb" stroke="#c39a6e" stroke-width="6" stroke-linejoin="round"/></symbol></svg>
+<header id="hero" class="hero"><div class="in"><p class="who" lang="pa"><svg class="lg" aria-hidden="true"><use href="#logo"/></svg>ਗੁਰੂ ਅੰਗਦ ਸਾਹਿਬ ਸਿੱਖਿਆ ਫਾਊਂਡੇਸ਼ਨ</p><h1>Punjab PCS full syllabus</h1><p id="hp">Notes, tests with solutions and Mains answers for Prelims and Mains.</p><div id="hb"></div></div>
+<svg aria-hidden="true"><defs><pattern id="ph" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 7L21 14 14 21 7 14z" fill="none" stroke="#e6d0ae" stroke-width="1.5"/><circle cx="0" cy="14" r="1.8" fill="#e6d0ae"/><circle cx="28" cy="14" r="1.8" fill="#e6d0ae"/></pattern></defs><rect width="100%" height="28" fill="url(#ph)"/></svg></header>
+<main id="m" class="in" tabindex="-1"><p>Loading the chapters…</p></main>
+<nav aria-label="Main"><span class="brand"><svg class="lg" aria-hidden="true"><use href="#logo"/></svg>Punjab PCS full syllabus</span><div>
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3zM9 21v-7h6v7"/></svg>Home</a>
+<a href="#learn"><svg viewBox="0 0 24 24"><path d="M12 6c-2-2-5-2-9-2v15c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v15"/></svg>Learn</a>
+<a href="#tests"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Tests</a>
+<a href="#revise"><svg viewBox="0 0 24 24"><path d="M8 7h13v14H8zM4 17V3h13"/></svg>Revise</a>
+<a href="#me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>Me</a>
+</div></nav>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="csat.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),m=$('#m'),KEY='gassf-pcs-full-1',L='ABCD';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NEW=()=>({name:'',roll:'',fs:17,read:{},run:null,res:[],wrong:{},best:{},card:{}});
+let C=null,S=[],P=NEW(),ask=false,find='',K=null,desk=null,DK='';
+// Several students can share one device. U lists them; the first one keeps the old key.
+let U={cur:'',list:[{id:'',name:''}]},picked=false,del='';
+const key=(id=U.cur)=>KEY+(id?'-'+id:''),read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const saveU=()=>{try{localStorage.setItem(KEY+'-users',JSON.stringify(U))}catch(e){}};
+const save=()=>{try{localStorage.setItem(key(),JSON.stringify(P))}catch(e){}};
+const uname=u=>u.name||'Student '+(U.list.indexOf(u)+1);
+const home0=()=>{K=null;find='';size();location.hash===''||location.hash==='#home'?draw(true):location.hash='home'};
+const use=id=>{U.cur=id;saveU();P={...NEW(),...(read(key())||{})};picked=true;try{sessionStorage.setItem(KEY,'1')}catch(e){}home0()};
+const who=()=>`<h2>Who is studying?</h2><p>Tap your own name. Your marks and mistakes stay separate.</p><div class="items">${U.list.map(u=>{const o=u.id===U.cur?P:read(key(u.id))||{};return `<button class="item" data-use="${esc(u.id)}"><b>${esc(uname(u))}</b><span>${Object.keys(o.read||{}).length} chapters done, ${(o.res||[]).length} tests taken</span><span class="st">Start</span></button>`}).join('')}</div>`;
+const people=()=>`<h2>Students on this device</h2><div class="items">${U.list.map(u=>`<div class="item"><b>${esc(uname(u))}</b><span>${u.id===U.cur?'Studying now':'Has a separate record'}</span><span class="st">${u.id===U.cur?'':`<button data-use="${esc(u.id)}">Change to</button>`}</span></div>`).join('')}</div><div class="row"><button data-adduser>Add a student</button>${U.list.length>1&&U.cur?`<button data-deluser>${del===U.cur?'Tap again to delete '+esc(uname(U.list.find(u=>u.id===U.cur)))+' and all marks':'Delete this student'}</button>`:''}</div>`;
+let tt;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,3500)};
+const ch=id=>C.find(c=>c.id===id),slug=s=>s.toLowerCase().replace(/[^a-z]+/g,'-');
+const Q=r=>{if(typeof r!=='string')return r;const i=r.lastIndexOf(':');return ch(r.slice(0,i))?.qs[+r.slice(i+1)]};
+const refs=c=>c.qs.map((_,i)=>c.id+':'+i);
+const clock=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600);return (h?h+':':'')+String(Math.floor(s/60)%60).padStart(h?2:1,'0')+':'+String(s%60).padStart(2,'0')};
+const date=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const pct=(a,b)=>b?Math.round(a/b*100):0,cs=c=>c.subject==='CSAT',guide=c=>c.subject==='Exam guide',lang=c=>c.subject.startsWith('Language');
+const gsCh=()=>C.filter(c=>!cs(c)&&!guide(c)&&!lang(c));
+const next=()=>{const o=C.filter(c=>!guide(c));return o.find(c=>!P.read[c.id])||C[0]};
+
+const chRow=c=>`<a class="item" href="#ch-${c.id}"><b>${esc(c.title)}</b><span>${esc(c.sub)}</span><span class="st ${P.read[c.id]?'ok':''}">${P.best[c.id]!=null?P.best[c.id]+'%':P.read[c.id]?'Done':'Read'}</span></a>`;
+const btn=(k,b,s,r)=>`<button class="item" data-new="${esc(k)}"><b>${esc(b)}</b><span>${esc(s)}</span><span class="st">${r||'Start'}</span></button>`;
+const bar=p=>`<div class="bar"><i style="width:${p}%"></i></div>`;
+function home(){
+ const n=next(),d=C.filter(c=>P.read[c.id]).length,w=Object.keys(P.wrong).length;
+ return `${P.run?`<div class="box"><b>You have a test running: ${esc(P.run.title)}</b><a class="btn go" style="margin-top:8px" href="#test">Go back to it</a></div>`:''}
+ <div><h2>${P.name?'Sat Sri Akal, '+esc(P.name):'Sat Sri Akal'}</h2>${U.list.length>1?'<button data-who style="margin:8px 0">Change student</button>':''}<p>${d} of ${C.length} chapters done</p>${bar(pct(d,C.length))}</div>
+ <div class="half"><h2>Study now</h2><div class="items" style="margin-top:10px">${chRow(n)}${btn('quick','Quick GS test','10 mixed questions, 10 minutes')}${w?btn('wrong','Test my mistakes',w+' question'+(w>1?'s':'')+' waiting'):''}</div></div>
+ <div class="half"><h2>Subjects</h2><div class="items" style="margin-top:10px">${S.map(subRow).join('')}</div></div>`;
+}
+const subRow=s=>{const a=C.filter(c=>c.subject===s),d=a.filter(c=>P.read[c.id]).length;return `<a class="item" href="#sub-${slug(s)}"><b>${esc(s)}</b><span>${a.length} chapter${a.length>1?'s':''}, ${a.reduce((n,c)=>n+c.qs.length,0)} questions</span><span class="st ${d===a.length?'ok':''}">${d}/${a.length}</span></a>`};
+const text=c=>c._t??=(c.title+' '+c.sub+' '+c.blocks.map(b=>b.h||b.p||b.must||b.trick||(b.list||[]).join(' ')||(b.table||[]).map(r=>r.join(' ')).join(' ')).join(' ')).toLowerCase();
+function found(){const q=find.trim().toLowerCase();if(q.length<2)return S.map(subRow).join('');
+ const w=q.split(/\s+/),r=C.filter(c=>w.every(x=>text(c).includes(x))).sort((a,b)=>b.title.toLowerCase().includes(q)-a.title.toLowerCase().includes(q));
+ return r.map(chRow).join('')||'<p style="padding:14px 0">Nothing found. Try one word, such as Ghadar or inflation.</p>'}
+const learn=()=>`<h2>Learn</h2><label for="fq">Search all notes<input id="fq" type="search" value="${esc(find)}" placeholder="Article 21, Beas, repo rate"></label><div id="fl" class="items">${found()}</div>`;
+const sub=k=>{const s=S.find(x=>slug(x)===k);if(!s)return learn();const a=C.filter(c=>c.subject===s);return `<a class="btn" style="justify-self:start" href="#learn">All subjects</a><h2>${esc(s)}</h2><div class="items">${a.map(chRow).join('')}</div>${a.some(c=>c.qs.length)&&!guide(a[0])?`<div class="items">${btn('sub:'+s,'Test on this whole subject','Up to 25 mixed questions')}</div>`:''}`};
+const B=b=>b.h?`<h3>${esc(b.h)}</h3>`:b.p?`<p>${esc(b.p)}</p>`:b.list?`<ul>${b.list.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:b.table?`<div class="scroll"><table class="${b.table[0].length>3?'stack':''}">${b.table.map((r,k)=>`<tr>${r.map((c,j)=>k?`<td data-l="${esc(b.table[0][j])}">${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>`:b.trick?`<div class="box"><b>Memory trick</b>${esc(b.trick)}</div>`:`<div class="box must"><b>Exam trap</b>${esc(b.must)}</div>`;
+function chapter(id){
+ const c=ch(id);if(!c)return learn();const nx=C[C.indexOf(c)+1];
+ return `<a class="btn" style="justify-self:start" href="#sub-${slug(c.subject)}">${esc(c.subject)}</a><article class="note"><div><h2>${esc(c.title)}</h2><p class="mut">${esc(c.sub)}</p></div>${c.blocks.map(B).join('')}</article>
+ ${c.mains.length?`<div><h2>Mains practice</h2><p>Write your own answer first. Then open the model points.</p>${c.mains.map(x=>`<details><summary>${esc(x.q)}</summary><ol>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ol></details>`).join('')}</div>`:''}
+ <div class="row">${c.qs.length?`<button class="go" data-new="ch:${c.id}">Take the chapter test (${c.qs.length})</button>`:''}<button data-read="${c.id}">${P.read[c.id]?'Done. Mark as not done':'I have finished this'}</button></div>${nx?`<a class="btn" style="justify-self:start" href="#ch-${nx.id}">Next: ${esc(nx.title)}</a>`:''}`;
+}
+const tests=()=>`<h2>Tests</h2>${P.run?`<div class="box"><b>Running now: ${esc(P.run.title)}</b><a class="btn go" style="margin-top:8px" href="#test">Go back to it</a></div>`:''}
+ <div><h3>Full practice papers</h3><div class="items" style="margin-top:8px">${btn('gs100','GS Paper I practice paper','100 questions, 200 marks, 120 minutes')}${btn('gs50','Half GS paper','50 questions, 100 marks, 60 minutes')}${btn('cs80','CSAT practice paper','80 questions, 200 marks, 120 minutes. Pass: 80 marks')}</div></div>
+ <div><h3>Short tests</h3><div class="items" style="margin-top:8px">${btn('quick','Quick GS test','10 mixed questions, 10 minutes')}${btn('punjab','Punjab special','20 questions, 20 minutes')}${Object.keys(P.wrong).length?btn('wrong','Test my mistakes','Questions you got wrong before'):''}</div></div>
+ <div><h3>Endless CSAT practice</h3><p class="mut">New numbers every time, each with a worked solution.</p><div class="items" style="margin-top:8px">${CSAT.types.map(t=>btn('gen:'+t,t,'10 questions, 15 minutes')).join('')}</div></div>
+ <div><h3>By subject</h3><div class="items" style="margin-top:8px">${S.filter(s=>s!=='Exam guide').map(s=>btn('sub:'+s,s,'Up to 25 mixed questions')).join('')}</div></div>
+ ${P.res.length?`<div><h3>Last results</h3><div class="items" style="margin-top:8px">${P.res.slice(0,8).map((r,i)=>r.a?`<a class="item" href="#result-${i}"><b>${esc(r.title)}</b><span>${date(r.d)}</span><span class="st">${r.s}/${r.n}</span></a>`:`<div class="item"><b>${esc(r.title)}</b><span>${date(r.d)}</span><span class="st">${r.s}/${r.n}</span></div>`).join('')}</div></div>`:''}`;
+const spread=(list,n)=>{const g={};for(const c of list)(g[c.subject]??=[]).push(...refs(c));const a=Object.values(g).map(CSAT.mix),t=a.reduce((x,y)=>x+y.length,0),o=[];
+ a.forEach(x=>o.push(...x.splice(0,Math.floor(n*x.length/t))));const rest=CSAT.mix(a.flat());while(o.length<n&&rest.length)o.push(rest.pop());return CSAT.mix(o)};
+function make(k){
+ const G=gsCh();let t,q,sec=60,mk=2;const[a,...z]=k.split(':'),b=z.join(':');
+ if(a==='ch'){const c=ch(b);t=c.title;q=refs(c);if(cs(c)){sec=90;mk=2.5}}
+ else if(a==='sub'){t=b;q=spread(C.filter(c=>c.subject===b),25);if(b==='CSAT'){sec=90;mk=2.5}}
+ else if(a==='gen'){t='CSAT: '+b;q=CSAT.make(b,10);sec=90;mk=2.5}
+ else if(a==='gs100'){t='GS Paper I practice paper';q=spread(G,100);sec=72}
+ else if(a==='gs50'){t='Half GS paper';q=spread(G,50);sec=72}
+ else if(a==='cs80'){t='CSAT practice paper';const v=[...refs(ch('cs-verbal')),...refs(ch('lang-english')),...refs(ch('lang-punjabi')).slice(0,5)],s=CSAT.mix([...refs(ch('cs-number')),...refs(ch('cs-arith')),...refs(ch('cs-reason'))]).slice(0,20),p=[...refs(ch('cs-di'))],need=80-v.length-s.length-p.length;
+  const g=CSAT.types.map(x=>CSAT.make(x,Math.ceil(need/CSAT.types.length)));const f=[];for(let i=0;f.length<need;i++)f.push(g[i%g.length][Math.floor(i/g.length)]);q=[...v,...CSAT.mix([...s,...f]),...p];sec=90;mk=2.5}
+ else if(a==='quick'){t='Quick GS test';q=spread(G,10)}
+ else if(a==='punjab'){t='Punjab special';q=spread(C.filter(c=>c.subject==='Punjab'),20)}
+ else{t='My mistakes';q=CSAT.mix(Object.keys(P.wrong).filter(Q)).slice(0,25)}
+ return{k,title:t,q:q.filter(Q),sec,mk};
+}
+function begin(k){const r=make(k);if(!r.q.length)return toast('No questions here yet.');P.run={...r,t0:Date.now(),end:Date.now()+r.q.length*r.sec*1000,ans:{},i:0};ask=false;save();location.hash==='#test'?draw(true):location.hash='test'}
+function finish(at){const r=P.run;if(!r)return;let s=0;
+ r.q.forEach((x,i)=>{const ok=r.ans[i]===Q(x).a;if(ok){s++;if(typeof x==='string'&&P.wrong[x]&&--P.wrong[x]<=0)delete P.wrong[x]}else if(typeof x==='string')P.wrong[x]=2});
+ const e={title:r.title,k:r.k,n:r.q.length,s,mk:r.mk,d:at,u:at-r.t0,q:r.q,a:r.ans};P.res.unshift(e);P.res=P.res.slice(0,60);P.res.slice(8).forEach(x=>{delete x.q;delete x.a});
+ if(r.k.startsWith('ch:')){const id=r.k.slice(3);P.best[id]=Math.max(P.best[id]||0,pct(s,r.q.length))}
+ P.run=null;ask=false;save();history.replaceState(null,'','#result-0')}
+function test(){
+ const r=P.run;if(!r)return tests();if(Date.now()>=r.end){finish(r.end);return result(0)}
+ const i=r.i,q=Q(r.q[i]),n=r.q.length,left=n-Object.keys(r.ans).length;
+ return `<div class="row sp"><b>Question ${i+1} of ${n}</b><h2 id="clk">${clock(r.end-Date.now())}</h2></div>${bar(pct(n-left,n))}<p class="q">${esc(q.q)}</p><div class="v g">${q.o.map((o,k)=>`<button class="opt" data-pick="${k}" aria-pressed="${r.ans[i]===k}"><i>${L[k]}</i>${esc(o)}</button>`).join('')}</div>
+ <div class="row sp"><button data-go="${i-1}" ${i?'':'disabled'}>Previous</button><button class="${i<n-1?'go':''}" data-go="${i+1}" ${i<n-1?'':'disabled'}>Next</button></div>
+ <p class="mut keys">Keyboard: A to D to choose, left and right arrows to move.</p>
+ ${ask?`<div class="box"><b>${left?left+' not answered. ':''}Finish the test?</b><div class="row" style="margin-top:8px"><button class="go" data-end>Yes, finish</button><button data-no>Go back</button></div></div>`:'<button data-ask>Finish test</button>'}
+ <div class="dots">${r.q.map((_,k)=>`<button data-go="${k}" class="${r.ans[k]!=null?'d':''}" ${k===i?'aria-current="true"':''} aria-label="Question ${k+1}">${k+1}</button>`).join('')}</div>`;
+}
+const say=r=>`${P.name||'Student'}${P.roll?' (roll no. '+P.roll+')':''}\n${r.title}: ${r.s}/${r.n} right, ${r.s*r.mk}/${r.n*r.mk} marks, ${date(r.d)}\nTime used: ${clock(r.u)}`;
+function result(i){
+ const r=P.res[i];if(!r||!r.a)return tests();const by={};
+ r.q.forEach((x,k)=>{const q=Q(x);if(!q)return;const s=typeof x==='string'?(ch(x.split(':')[0]).subject==='CSAT'?ch(x.split(':')[0]).title:ch(x.split(':')[0]).subject):'CSAT sums and reasoning';(by[s]??=[0,0])[1]++;if(r.a[k]===q.a)by[s][0]++});
+ const p=pct(r.s,r.n);
+ return `<div class="row sp"><div><h2>${esc(r.title)}</h2><p class="mut">${date(r.d)}. Time used ${clock(r.u)}, ${Math.round(r.u/1000/r.n)} seconds a question</p></div><div><div class="big">${r.s}/${r.n}</div><b>${r.s*r.mk} of ${r.n*r.mk} marks</b></div></div>
+ <div class="box"><b>${p>=70?'Good. You are over 70%.':'Below 70%. Read the chapter again and retest after two days.'}</b>${p>=70?'Read the wrong ones below, then go to the next chapter.':'Start with the wrong answers below.'}</div>
+ ${Object.keys(by).length>1?`<div class="items">${Object.entries(by).map(([s,[a,b]])=>`<div class="item"><b>${esc(s)}</b><span></span><span class="st ${a/b>=.7?'ok':''}">${a}/${b}</span></div>`).join('')}</div>`:''}
+ <div class="row"><button class="go" data-new="${esc(r.k)}">New attempt</button><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(say(r))}">Send on WhatsApp</a><button data-copy="${i}">Copy result</button></div>
+ <div><h2>Solutions</h2>${r.q.map((x,k)=>{const q=Q(x);if(!q)return'';const a=r.a[k],ok=a===q.a;return `<div class="rev"><b>${k+1}. ${esc(q.q)}</b><p class="${ok?'ok':'bad'}">${ok?'Right: '+esc(q.o[q.a]):a==null?'Not answered':'Wrong. You chose: '+esc(q.o[a])}</p>${ok?'':`<p class="ok">Answer: ${esc(q.o[q.a])}</p>`}<p>${esc(q.e)}</p></div>`}).join('')}</div>`;
+}
+const deck=s=>C.filter(c=>c.subject===s).flatMap(c=>{let h='';return c.blocks.flatMap((b,bi)=>{if(b.h)h=b.h;return b.table&&b.table[0].length>1?b.table.slice(1).map((r,i)=>({id:c.id+'.'+bi+'.'+i,f:r[0],k:b.table[0][0],h:c.title+': '+h,b:r.slice(1).map((x,j)=>x&&x!=='–'?[b.table[0][j+1],x]:0).filter(Boolean)})).filter(x=>x.b.length&&x.f&&x.f!=='–'):[]})});
+const decks=()=>S.filter(s=>!['Exam guide','CSAT'].includes(s));
+function revise(){
+ const w=Object.keys(P.wrong).filter(Q);
+ return `<h2>Revise</h2><div><h3>Flash cards</h3><p class="mut">Say the answer, then tap the card.</p><div class="items" style="margin-top:8px">${decks().map(s=>{const d=deck(s),k=d.filter(x=>P.card[x.id]).length;return `<a class="item" href="#cards-${slug(s)}"><b>${esc(s)}</b><span>${d.length} cards</span><span class="st ${k===d.length?'ok':''}">${k} known</span></a>`}).join('')}</div></div>
+ <div><h3>My mistakes</h3>${w.length?`<p class="mut">A question leaves this list after two right answers.</p><button class="go" style="margin:10px 0" data-new="wrong">Test my mistakes</button>${w.slice(-40).reverse().map(x=>{const q=Q(x);return `<div class="rev"><b>${esc(q.q)}</b><p class="ok">${esc(q.o[q.a])}</p><p>${esc(q.e)}</p></div>`}).join('')}`:'<p>No mistakes saved. They come here after your tests.</p>'}</div>`;
+}
+function cards(k){
+ const s=decks().find(x=>slug(x)===k);if(!s)return revise();
+ if(!K||K.s!==s){const d=CSAT.mix(deck(s)),u=d.filter(x=>!P.card[x.id]);K={s,l:u.length?u:d,i:0,open:false,n:d.length}}
+ const c=K.l[K.i];
+ return `<a class="btn" style="justify-self:start" href="#revise">All cards</a><h2>${esc(s)}</h2>${c?`<p>${K.i+1} of ${K.l.length}</p><button class="card" data-flip aria-expanded="${K.open}"><small>${esc(c.h)}</small>${K.open?c.b.map(([h,x])=>`<span><small>${esc(h)}</small><br>${esc(x)}</span>`).join(''):`<small>${esc(c.k)}</small><strong>${esc(c.f)}</strong>`}</button><div class="two"><button data-card="0">Show again later</button><button class="go" data-card="1">I know this</button></div>`:`<p>You have gone through all the cards.</p><button class="go" style="justify-self:start" data-recard>Start again</button>`}`;
+}
+function me(){
+ return `${people()}<h2>My details</h2><div class="two"><label for="nm">Name<input id="nm" autocomplete="name" maxlength="60" value="${esc(P.name)}"></label><label for="rl">Roll number<input id="rl" maxlength="20" value="${esc(P.roll)}"></label></div>
+ <div class="row"><b>Letter size</b><button data-fs="-1" aria-label="Smaller letters">A−</button><button data-fs="1" aria-label="Bigger letters">A+</button></div>
+ ${DK==='available'||DK==='installed'?`<div class="box"><b>Computer app</b><p>Use it in its own window with its own icon.</p><button class="go" style="margin-top:8px" data-desk>${DK==='installed'?'Open the app':'Install on this computer'}</button></div>`:''}
+ <h2>My progress</h2><div class="items">${S.map(s=>{const a=C.filter(c=>c.subject===s),d=a.filter(c=>P.read[c.id]).length,b=a.filter(c=>P.best[c.id]!=null);return `<div class="item"><b>${esc(s)}</b><span>${b.length?'Best chapter tests: '+Math.round(b.reduce((n,c)=>n+P.best[c.id],0)/b.length)+'% on average':'No chapter test yet'}</span><span class="st">${d}/${a.length}</span></div>`}).join('')}</div>
+ <h2>Keep my progress safe</h2><p>Progress stays only in this browser on this phone. To move to a new phone, copy the code, send it to yourself, and paste it there.</p><div class="row"><button data-export>Copy my code</button></div><label for="im">Paste a code<textarea id="im" rows="3"></textarea></label><button style="justify-self:start" data-import>Load this code</button>
+ <p class="mut">${window.APPV?'App version '+APPV+'. New lessons come by themselves when there is internet. ':''}Notes were last checked on 25 December 2026. The PPSC notification is final for pattern, dates and rules: ppsc.gov.in. If you find a mistake, match it with your book and tell your teacher.</p>`;
+}
+const V={home,learn,tests,revise,me,test};
+function draw(top){
+ if(!C)return;const h=location.hash.slice(1);let tab=V[h]?h:'home',x;
+ if(!picked&&U.list.length>1){$('#hero').hidden=false;m.innerHTML=`<div class="v">${who()}</div>`;return}
+ if(h.startsWith('ch-')){x=chapter(h.slice(3));tab='learn'}else if(h.startsWith('sub-')){x=sub(h.slice(4));tab='learn'}else if(h.startsWith('result-')){x=result(+h.slice(7));tab='tests'}else if(h.startsWith('cards-')){x=cards(h.slice(6));tab='revise'}else x=V[tab]();
+ if(tab==='test')tab='tests';$('#hero').hidden=tab!=='home';m.innerHTML=`<div class="v${tab==='home'?' home':''}">${x}</div>`;
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(top){scrollTo(0,0);m.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>{ask=false;draw(true)});
+m.addEventListener('input',e=>{const i=e.target.id,v=e.target.value;if(i==='nm'){P.name=v.trim();U.list.find(u=>u.id===U.cur).name=P.name;saveU()}else if(i==='rl')P.roll=v.trim();else if(i==='fq'){find=v;$('#fl').innerHTML=found();return}else return;save()});
+const enc=()=>btoa(unescape(encodeURIComponent(JSON.stringify({...P,run:null,res:P.res.map(({q,a,...r})=>r)}))));
+const size=()=>document.documentElement.style.setProperty('--fs',P.fs+'px');
+m.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset,r=P.run;
+ if(d.new){if(r&&Date.now()<r.end&&!d.sure){toast('This will close the test that is running. Tap again to start.');b.dataset.sure=1;return}if(r)P.run=null;begin(d.new)}
+ else if(d.use!=null||'who' in d||'adduser' in d||'deluser' in d){
+  if(r&&Date.now()<r.end&&picked)return toast('Finish the running test first.');
+  if(d.use!=null){if(picked)save();use(d.use)}
+  else if('who' in d){save();picked=false;draw(true)}
+  else if('adduser' in d){save();const id='s'+Date.now().toString(36);U.list.push({id,name:''});use(id);location.hash='me';toast('New student added. Write the name here.')}
+  else if(del!==U.cur){del=U.cur;draw()}
+  else{try{localStorage.removeItem(key())}catch(e){}U.list=U.list.filter(u=>u.id!==U.cur);del='';picked=U.list.length<2;U.cur=U.list[0].id;saveU();P={...NEW(),...(read(key())||{})};home0()}}
+ else if(d.read){P.read[d.read]?delete P.read[d.read]:P.read[d.read]=Date.now();save();draw()}
+ else if(d.pick!=null&&r){const k=+d.pick;r.ans[r.i]===k?delete r.ans[r.i]:r.ans[r.i]=k;save();draw();$(`[data-pick="${k}"]`)?.focus({preventScroll:true})}
+ else if(d.go!=null&&r){r.i=+d.go;ask=false;save();draw();scrollTo(0,0)}
+ else if('ask' in d){ask=true;draw();$('[data-end]').focus()}
+ else if('no' in d){ask=false;draw()}
+ else if('end' in d){finish(Date.now());draw(true)}
+ else if('flip' in d){K.open=!K.open;draw();$('[data-flip]').focus()}
+ else if(d.card){const c=K.l[K.i];if(d.card==='1')P.card[c.id]=1;else delete P.card[c.id];K.i++;K.open=false;save();draw()}
+ else if('recard' in d){K=null;draw()}
+ else if(d.copy!=null)navigator.clipboard.writeText(say(P.res[+d.copy])).then(()=>toast('Copied.'),()=>toast('Copy did not work. Use the WhatsApp button.'));
+ else if('desk' in d){const no=()=>toast('It did not work. Try Install as app in the menu of this page.');(DK==='installed'&&desk.install.open?desk.install.open():desk.install.request()).then(s=>{if(s==='installed'){DK=s;draw()}else if(s==='failed'||s==='unavailable')no()},no)}
+ else if(d.fs){P.fs=Math.min(24,Math.max(14,P.fs+ +d.fs));size();save()}
+ else if('export' in d)navigator.clipboard.writeText(enc()).then(()=>toast('Code copied. Send it to yourself.'),()=>toast('Copy did not work on this phone.'));
+ else if('import' in d){try{const o=JSON.parse(decodeURIComponent(escape(atob($('#im').value.trim()))));if(!o||typeof o.read!=='object'||!Array.isArray(o.res))throw 0;P={...NEW(),...o};if(P.name){U.list.find(u=>u.id===U.cur).name=P.name;saveU()}save();size();draw(true);toast('Progress loaded.')}catch(_){toast('This code is not complete. Copy it again.')}}
+});
+setInterval(()=>{const r=P.run;if(!r||!C)return;const l=r.end-Date.now();if(l<=0){const on=location.hash==='#test';if(on){finish(r.end);draw(true);toast('Time is over. Your answers are saved.')}}else{const c=$('#clk');if(c)c.textContent=clock(l)}},500);
+async function load(){try{const r=await fetch('syllabus.json');if(!r.ok)throw 0;C=await r.json();S=[...new Set(C.map(c=>c.subject))];$('#hp').textContent=`${C.length} chapters, ${C.reduce((n,c)=>n+c.qs.length,0)} questions with solutions, Mains answers and endless CSAT practice.`;draw()}catch(e){m.innerHTML='<p>The chapters did not load. Check your internet.</p><button id="again" class="go" style="margin-top:12px">Try again</button>';$('#again').onclick=load}}
+function start(d){const u=read(KEY+'-users');if(u?.list?.length)U=u;try{picked=!!sessionStorage.getItem(KEY)}catch(e){}const o=read(key());P={...P,...(o||d?.P||{})};if(P.name&&!U.list.find(x=>x.id===U.cur).name){U.list.find(x=>x.id===U.cur).name=P.name;saveU()}size();load()}
+addEventListener('keydown',e=>{if(!P.run||location.hash!=='#test'||e.ctrlKey||e.metaKey||e.altKey||ask||/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;const k=e.key.length===1?'abcd'.indexOf(e.key.toLowerCase()):-1,b=k>=0?$(`[data-pick="${k}"]`):e.key==='ArrowRight'?m.querySelectorAll('.row [data-go]')[1]:e.key==='ArrowLeft'?$('.row [data-go]'):null;if(b&&!b.disabled){e.preventDefault();b.click()}});
+(async()=>{try{desk=await window.claude?.use?.('desktop');if(!desk)return;DK=await desk.install.state();
+ if(desk.app){const c=document.createElement('canvas');c.width=c.height=256;const i=new Image;i.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">${$('#logo').innerHTML}</svg>`);await i.decode();c.getContext('2d').drawImage(i,14,14,228,228);await desk.app.dock.setIcon(c.toDataURL('image/png'))}
+ if(location.hash==='#me'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName))draw()}catch(e){}})();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({P}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

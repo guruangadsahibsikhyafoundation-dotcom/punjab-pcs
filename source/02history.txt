@@ -1,0 +1,475 @@
+@ his-ancient1 | History of India | Stone Age, Indus Valley and Vedic Age | Sites, features, texts
+# Stone Age
+| Age | Marks | Sites
+| Palaeolithic | Hunting, rough stone tools | Bhimbetka, Soan valley, Belan valley
+| Mesolithic | Tiny tools (microliths), first animal keeping | Bagor, Adamgarh
+| Neolithic | Farming, polished tools, pots | Mehrgarh, Burzahom, Chirand
+| Chalcolithic | Copper and stone | Ahar, Jorwe, Inamgaon
+# Indus Valley Civilisation (mature phase about 2600–1900 BCE)
+Harappa was found by Daya Ram Sahni in 1921. Mohenjo-daro was found by R. D. Banerji in 1922. John Marshall announced it in 1924.
+| Site | Place | Known for
+| Harappa | Ravi, Pakistan | Granaries, cemetery
+| Mohenjo-daro | Indus, Sindh | Great Bath, dancing girl, bearded man, Pashupati seal
+| Lothal | Gujarat | Dockyard, bead factory
+| Kalibangan | Rajasthan | Ploughed field, fire altars
+| Dholavira | Kutch, Gujarat | Water system, sign board; World Heritage Site 2021
+| Rakhigarhi | Haryana | Largest site in India
+| Banawali | Haryana | Terracotta plough
+| Ropar | Punjab, Sutlej | First Harappan site dug in free India (Y. D. Sharma); dog buried with man
+| Sanghol | Punjab | Late Harappan, later Buddhist stupa
+| Surkotada | Gujarat | Horse bones (debated)
+- Grid towns, burnt bricks, covered drains, citadel and lower town.
+- Script not yet read; often written right to left. Knew cotton, bronze, weights in 16s. Did not know iron.
+- Why it ended: climate change, drying Ghaggar–Hakra, floods, fall in trade. No single accepted cause.
+# Vedic Age
+| Point | Early Vedic (about 1500–1000 BCE) | Later Vedic (about 1000–600 BCE)
+| Area | Sapta Sindhu, mostly Punjab | Ganga–Yamuna doab
+| Text | Rigveda | Sama, Yajur, Atharva Vedas
+| Work | Cattle | Farming, iron
+| Politics | Tribe (jana); sabha, samiti, vidatha | Bigger kingdoms; assemblies weaker
+| Society | Flexible; women had better status | Varna fixed; women's status fell
+| Gods | Indra, Agni, Varuna | Prajapati, Vishnu, Rudra
+- Rigveda: 10 books. Third book has the Gayatri Mantra. Tenth has the Purusha Sukta.
+- Battle of Ten Kings on the river Parushni (Ravi): Sudas of the Bharatas won.
+- Upanishads: 108. "Satyameva Jayate" is from the Mundaka Upanishad.
+| Old name | Now
+| Vitasta | Jhelum
+| Asikni | Chenab
+| Parushni | Ravi
+| Vipasa | Beas
+| Sutudri | Sutlej
+! Ropar is on the Sutlej. Kalibangan is on the Ghaggar.
+? Which Harappan site lies in Indian Punjab? :: Kalibangan | Banawali | *Ropar | Lothal :: Rupnagar, on the Sutlej. Sanghol is another.
+? The old name of the Beas is: :: Vitasta | Parushni | *Vipasa | Asikni :: Vitasta is Jhelum. Parushni is Ravi. Asikni is Chenab.
+? Consider these statements about the Harappans.\n1. They used iron tools.\n2. They grew cotton.\nWhich is/are correct? :: 1 only | *2 only | Both 1 and 2 | Neither 1 nor 2 :: It was a Bronze Age culture. Iron came later.
+? The Battle of Ten Kings was fought on the river: :: Sutlej | *Parushni | Vipasa | Saraswati :: Now the Ravi.
+? "Satyameva Jayate" comes from: :: Rigveda | *Mundaka Upanishad | Bhagavad Gita | Katha Upanishad :: It is India's national motto.
+? Which site is known for a dockyard? :: Dholavira | Harappa | *Lothal | Rakhigarhi :: Lothal is in Gujarat.
+% Describe the town planning of the Harappans. What can cities learn from it today? (150 words) :: Grid roads, citadel and lower town, standard bricks (4:2:1). ;; Drains: covered, inspection holes, house links. ;; Water: wells, Great Bath, Dholavira reservoirs. ;; Lessons: plan before building, separate waste water, rain harvesting, common standards. ;; Conclusion: 4,500 years ago civic order came before grand palaces.
+
+@ his-ancient2 | History of India | Buddhism, Jainism and the Mauryas | 600–185 BCE
+# Mahajanapadas
+There were 16 large States about 600 BCE. The list is in the Anguttara Nikaya. Magadha became strongest: iron, fertile land, elephants, rivers. Gandhara (Taxila) and Kamboja were in the north-west.
+| Dynasty of Magadha | Rulers
+| Haryanka | Bimbisara, Ajatashatru
+| Shishunaga | Shishunaga, Kalashoka
+| Nanda | Mahapadma Nanda, Dhana Nanda
+# Alexander
+- 326 BCE: beat Porus on the Jhelum (Battle of Hydaspes). His army refused to cross the Beas.
+# Buddhism and Jainism
+| Point | Buddha | Mahavira
+| Born | Lumbini, about 563 BCE | Kundagrama near Vaishali, about 540 BCE
+| Truth found | Bodh Gaya | Jrimbhikagrama
+| First sermon | Sarnath | Pava/Rajgir
+| Died | Kushinagar | Pavapuri
+| Core | Four Noble Truths, Eightfold Path, Middle Path | Five vows, Three Jewels, strict non-violence, anekantavada
+| Language | Pali | Prakrit
+| Split | Hinayana, Mahayana, Vajrayana | Digambara, Shvetambara
+- Mahavira was the 24th Tirthankara. Rishabhanatha was the first. Parshvanatha was the 23rd.
+| Buddhist Council | Place | King
+| First | Rajgir | Ajatashatru
+| Second | Vaishali | Kalashoka
+| Third | Pataliputra | Ashoka
+| Fourth | Kashmir | Kanishka
+- Tripitaka: Vinaya (rules), Sutta (talks), Abhidhamma (philosophy).
+# Mauryas (about 321–185 BCE)
+- Chandragupta beat Dhana Nanda with Chanakya's help. He beat Seleucus, 305 BCE. Megasthenes wrote Indica.
+- Bindusara: called Amitraghata.
+- Ashoka: Kalinga war 261 BCE changed him. Dhamma: respect, kindness, tolerance.
+- Edicts: Prakrit in Brahmi; Kharosthi, Greek and Aramaic in the north-west. Read by James Prinsep in 1837.
+- 13th Major Rock Edict tells of Kalinga. The Maski and Gujarra edicts name "Ashoka".
+- Arthashastra by Kautilya: State policy, Saptanga theory. Found again in 1905 by R. Shamasastry.
+- Last ruler Brihadratha, killed by Pushyamitra Shunga.
+! The third council was under Ashoka. The fourth was under Kanishka.
+? Alexander's army refused to go beyond which river? :: Jhelum | Ravi | *Beas | Sutlej :: Called Hyphasis by the Greeks.
+? Which rock edict describes the Kalinga war? :: 1st | 7th | 10th | *13th :: Ashoka expresses sorrow for the deaths.
+? The Fourth Buddhist Council was held in: :: Rajgir | Vaishali | Pataliputra | *Kashmir :: Under Kanishka, headed by Vasumitra.
+? Anekantavada belongs to: :: Buddhism | *Jainism | Ajivikas | Charvaka :: It means truth has many sides.
+? Megasthenes was the ambassador of: :: Alexander | *Seleucus | Antiochus | Ptolemy :: At the court of Chandragupta Maurya.
+? Who read the Ashokan script in 1837? :: John Marshall | Alexander Cunningham | *James Prinsep | William Jones :: He read Brahmi and Kharosthi.
+% How relevant is Ashoka's Dhamma for administrators today? (150 words) :: Not a religion but a code: tolerance, mercy, truth, care of the weak. ;; Tools: Dhamma mahamatras, edicts in local language, hospitals, wells, roads. ;; Today: secular respect, citizen welfare, open communication, animal and forest care. ;; Limits: a king's rule from above. ;; Conclusion: the lion capital and wheel remind officers that power needs ethics.
+
+@ his-ancient3 | History of India | From Shungas to Harsha and the South | 185 BCE to 750 CE
+# After the Mauryas
+| Power | Points
+| Shungas | Pushyamitra; Patanjali wrote Mahabhashya; Sanchi and Bharhut grew
+| Satavahanas | Gautamiputra Satakarni; land grants; Prakrit
+| Indo-Greeks | Menander (Milinda); capital Sagala (Sialkot); first gold coins with rulers' names; Milindapanho
+| Shakas | Rudradaman; Junagadh inscription in pure Sanskrit
+| Kushanas | Kanishka; Saka era 78 CE; capitals Purushapura (Peshawar) and Mathura; Silk Route
+- Kanishka's court: Ashvaghosha, Nagarjuna, Charaka, Vasumitra.
+- Art: Gandhara (Greek style, grey schist), Mathura (red sandstone, Indian), Amaravati (white marble). Sanghol in Punjab gave fine Mathura-style Kushana pillars.
+# Guptas (about 319–550 CE)
+| Ruler | Points
+| Chandragupta I | Gupta era 319–20
+| Samudragupta | "Napoleon of India" (V. A. Smith); Allahabad pillar by Harishena; played the veena
+| Chandragupta II | Beat the Shakas; Fa-Hien visited; nine gems; Mehrauli iron pillar
+| Kumaragupta I | Nalanda
+| Skandagupta | Beat the Hunas
+- Kalidasa: Abhijnanashakuntalam, Meghaduta. Aryabhata: Aryabhatiya. Varahamihira: Brihat Samhita. Sushruta is linked to surgery.
+- Local rule: bhukti (province), vishaya (district), village.
+- Fall: Huna attacks, weak heirs, land grants, less trade.
+# Harsha (606–647)
+- Pushyabhuti dynasty of Thanesar; later capital Kannauj.
+- Hiuen Tsang came. Banabhatta wrote Harshacharita. Harsha wrote Ratnavali, Nagananda, Priyadarshika.
+- Lost to Pulakeshin II on the Narmada.
+# The South
+| Dynasty | Points
+| Sangam: Chera, Chola, Pandya | Tamil poems; Tolkappiyam
+| Pallavas | Mahabalipuram, Kanchi Kailasanatha
+| Chalukyas of Badami | Aihole; Pulakeshin II
+| Rashtrakutas | Ellora Kailasa temple (Krishna I)
+| Cholas | Rajaraja I: Brihadishvara temple; Rajendra I: sea raid on Srivijaya; Uttaramerur inscription on village rule
+- Tripartite struggle for Kannauj: Palas, Pratiharas, Rashtrakutas.
+! Fa-Hien came under Chandragupta II. Hiuen Tsang came under Harsha.
+? The Saka era began in: :: 58 BCE | *78 CE | 319 CE | 606 CE :: 58 BCE is the Vikrama era. 319–20 CE is the Gupta era.
+? The Milindapanho is a talk between Nagasena and: :: Kanishka | *Menander | Seleucus | Rudradaman :: Menander ruled from Sagala (Sialkot).
+? Uttaramerur inscription is known for: :: Sea trade | *Village self-rule | Buddhist rules | Temple music :: It is from the Chola king Parantaka I's time.
+? Harsha was defeated by: :: Samudragupta | *Pulakeshin II | Rajendra I | Narasimhavarman I :: The Aihole inscription by Ravikirti tells of it.
+? The Allahabad pillar inscription was written by: :: *Harishena | Kalidasa | Banabhatta | Ravikirti :: It praises Samudragupta.
+% Was the Gupta period a "Golden Age"? (150 words) :: For: Sanskrit literature, Aryabhata, metal work, Ajanta, temples, peace. ;; Against: women's status fell, caste became hard, land grants cut State power, towns declined. ;; View: a golden age mostly for upper groups. ;; Conclusion: call it a classical age, with limits.
+
+@ his-medieval1 | History of India | Delhi Sultanate, Vijayanagara, Bhakti and Sufi | 712–1526
+# Early invasions
+- 712: Muhammad bin Qasim took Sindh.
+- 1001: Mahmud of Ghazni beat Jayapala of the Hindu Shahis. 1025: Somnath. Al-Biruni wrote Kitab-ul-Hind.
+- 1191: First Battle of Tarain, Prithviraj won. 1192: Second Battle, Muhammad Ghori won.
+# Five dynasties
+| Dynasty | Years | Rulers and points
+| Slave | 1206–1290 | Aibak (Qutub Minar begun); Iltutmish (silver tanka, copper jital, iqta, Forty nobles); Razia (only woman ruler); Balban (sijda, paibos, blood and iron)
+| Khalji | 1290–1320 | Alauddin: price control, dagh and chehra, land measured, half the crop as tax, Malik Kafur in the south
+| Tughlaq | 1320–1414 | Muhammad bin Tughlaq: capital to Daulatabad, token coins, Doab tax; Firoz: canals, Diwan-i-Khairat; Timur attacked 1398
+| Sayyid | 1414–1451 | Khizr Khan
+| Lodi | 1451–1526 | Bahlol; Sikandar (Agra, gaz-i-Sikandari); Ibrahim lost at Panipat 1526
+- Daulat Khan Lodi, governor of Punjab, invited Babur.
+| Department | Work
+| Diwan-i-Wizarat | Finance
+| Diwan-i-Arz | Army
+| Diwan-i-Insha | Letters
+| Diwan-i-Risalat | Religious and foreign matters
+- Amir Khusrau: poet of Khari Boli, linked to qawwali. Ibn Battuta came under Muhammad bin Tughlaq; book Rihla.
+# Vijayanagara and Bahmani
+- Vijayanagara: 1336, Harihara and Bukka. Greatest king Krishnadevaraya (Tuluva), wrote Amuktamalyada. Eight poets: Ashtadiggajas. Lost at Talikota 1565. Hampi is a World Heritage Site.
+- Bahmani: 1347. Minister Mahmud Gawan. Split into five: Bijapur, Golconda, Ahmadnagar, Berar, Bidar.
+# Bhakti
+| Saint | Note
+| Ramanuja | Vishishtadvaita
+| Shankaracharya | Advaita; earlier, 8th–9th century
+| Ramananda | Brought Bhakti north
+| Kabir | Nirguna; dohas; hymns in Sri Guru Granth Sahib
+| Guru Nanak Dev Ji | One God, equality, honest work, sharing
+| Ravidas | Equality; hymns in Sri Guru Granth Sahib
+| Namdev | Marathi saint; lived at Ghuman, Gurdaspur; 61 hymns
+| Mirabai, Surdas, Tulsidas | Saguna Bhakti
+| Chaitanya | Bengal kirtan
+| Jnaneshwar, Tukaram | Maharashtra
+# Sufi orders
+| Order | Leader
+| Chishti | Moinuddin Chishti (Ajmer), Bakhtiyar Kaki, Baba Farid (Pakpattan), Nizamuddin Auliya
+| Suhrawardi | Bahauddin Zakariya (Multan)
+| Qadiri | Mian Mir (Lahore)
+| Naqshbandi | Baqi Billah, Ahmad Sirhindi (Sirhind)
+Baba Farid's verses, 112 shloks and 4 shabads, are in Sri Guru Granth Sahib. He is called the first great poet of Punjabi.
+! First Tarain 1191: Prithviraj won. Second Tarain 1192: Ghori won.
+? Who introduced the silver tanka? :: Aibak | *Iltutmish | Balban | Firoz Tughlaq :: He also began the copper jital.
+? Baba Farid belonged to which Sufi order? :: Suhrawardi | *Chishti | Qadiri | Naqshbandi :: Nizamuddin Auliya was his disciple.
+? Bhagat Namdev spent his later life at: :: Khadur Sahib | *Ghuman | Sultanpur Lodhi | Pakpattan :: In Gurdaspur district.
+? Market control was started by: :: Balban | *Alauddin Khalji | Muhammad bin Tughlaq | Sikandar Lodi :: To keep a big army on low pay.
+? The Battle of Talikota (1565) ended the power of: :: Bahmani | *Vijayanagara | Golconda | Cholas :: The Deccan sultans joined against it.
+? Consider these statements.\n1. Diwan-i-Arz was the army department.\n2. Diwan-i-Khairat was set up by Balban.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: Firoz Tughlaq set up Diwan-i-Khairat for charity.
+% How did the Bhakti and Sufi movements shape society in Punjab? (250 words) :: Setting: caste, ritual, political unrest. ;; Ideas: one God, love, equality, local language. ;; Sufis: khanqah and langar open to all; Baba Farid's Punjabi verse. ;; Bhagats: Kabir, Ravidas, Namdev, later part of Sri Guru Granth Sahib. ;; Guru Nanak Dev Ji: sangat, pangat, work and sharing gave ideas an institution. ;; Effects: Punjabi literature, shared shrines, dignity of lower castes, status of women. ;; Limits: caste did not vanish. ;; Conclusion: Punjab's mixed culture grew from this meeting.
+
+@ his-medieval2 | History of India | Mughals, Sur Empire and Marathas | 1526–1761
+# Emperors
+| Emperor | Reign | Points
+| Babur | 1526–30 | Panipat 1526, Khanwa 1527, Chanderi 1528, Ghaghra 1529; Baburnama in Turki
+| Humayun | 1530–40, 1555–56 | Lost at Chausa 1539 and Kannauj 1540
+| Akbar | 1556–1605 | Crowned at Kalanaur (Gurdaspur, Punjab); Panipat II 1556; Haldighati 1576
+| Jahangir | 1605–27 | Chain of justice; painting; Guru Arjan Dev Ji martyred 1606; Hawkins and Thomas Roe
+| Shah Jahan | 1628–58 | Taj Mahal, Red Fort, Jama Masjid
+| Aurangzeb | 1658–1707 | Jizya back 1679; Guru Tegh Bahadur Ji martyred 1675; Deccan wars
+# Sher Shah Suri (1540–45)
+Rupiya coin; Sarak-i-Azam (Grand Trunk Road); sarais; patta and qabuliyat; land measured. He built the Rohtas fort in Punjab.
+# Akbar's system
+- Mansabdari: rank by zat (status) and sawar (horsemen). From Mongol use.
+- Land revenue: Todar Mal's Dahsala/Zabti, 1580; average of ten years; one-third share. Land classes: polaj, parauti, chachar, banjar.
+- Religion: jizya ended 1564; Ibadat Khana 1575; Mahzar 1579; Din-i-Ilahi 1582; Sulh-i-kul.
+- Nine gems: Birbal, Tansen, Abul Fazl, Faizi, Man Singh, Todar Mal and others. Abul Fazl wrote Akbarnama and Ain-i-Akbari.
+- Lahore was Akbar's capital, 1585–98.
+| Officer | Work
+| Diwan / Wazir | Revenue
+| Mir Bakshi | Army
+| Sadr-us-Sudur | Religious grants
+| Mir Saman | Royal household
+# Later Mughals and invasions
+- 1739 Nadir Shah took the Peacock Throne and Koh-i-Noor. 1748–67 Ahmad Shah Abdali attacked many times. 14 January 1761: Third Battle of Panipat, Marathas lost to Abdali.
+# Marathas
+- Shivaji (1627/30–80): crowned at Raigad, 1674. Ashtapradhan, eight ministers. Taxes: chauth (1/4) and sardeshmukhi (1/10). Guerrilla war.
+- Peshwas: Balaji Vishwanath, Baji Rao I, Balaji Baji Rao.
+! Panipat: 1526 Babur v. Ibrahim Lodi; 1556 Akbar v. Hemu; 1761 Abdali v. Marathas.
+? Akbar was crowned at: :: Lahore | Agra | *Kalanaur | Sirhind :: In today's Gurdaspur district, 14 February 1556.
+? Zat and sawar are linked to: :: Iqta | *Mansabdari | Zabti | Jagir :: Zat = personal rank. Sawar = horsemen.
+? Who built the road from Sonargaon to Peshawar? :: Akbar | *Sher Shah Suri | Babur | Firoz Tughlaq :: Now called the Grand Trunk Road.
+? Match: which is wrong? :: Khanwa – Rana Sanga | Haldighati – Maharana Pratap | *Chausa – Hemu | Second Panipat – Hemu :: At Chausa (1539) Sher Shah beat Humayun.
+? Ashtapradhan was the council of: :: Akbar | *Shivaji | Krishnadevaraya | Balban :: Eight ministers led by the Peshwa.
+% Examine the causes of the fall of the Mughal Empire. (150 words) :: Weak heirs and wars of succession; Jagirdari crisis; Deccan drain; revolts by Sikhs, Jats, Marathas, Satnamis; invasions of 1739 and after; slow in technology and navy; European trade power. ;; Avoid one-man blame: Aurangzeb sped up a deeper crisis. ;; Conclusion: regional States such as the Sikh misls grew in the space.
+
+@ his-modern1 | History of India | British expansion and 1857 | 1498–1858
+# Europeans
+| Nation | Company | First base
+| Portuguese | 1498 Vasco da Gama; Goa 1510 (Albuquerque) | Cochin
+| Dutch | 1602 | Masulipatnam 1605
+| English | 1600 | Surat 1613
+| Danes | 1616 | Tranquebar 1620
+| French | 1664 | Surat 1668; Pondicherry
+# Main wars
+| War | Result
+| Carnatic wars 1746–63 | English beat French; Wandiwash 1760
+| Plassey 23 June 1757 | Clive beat Siraj-ud-Daulah through Mir Jafar
+| Buxar 22 October 1764 | Beat Mir Qasim, Shuja-ud-Daulah, Shah Alam II
+| Treaty of Allahabad 1765 | Diwani of Bengal, Bihar, Orissa
+| Anglo-Mysore, four, 1767–99 | Tipu died at Seringapatam 1799
+| Anglo-Maratha, three, 1775–1818 | Peshwa's rule ended
+| Anglo-Sikh, two, 1845–49 | Punjab annexed 29 March 1849
+# Tools of expansion
+- Subsidiary Alliance: Wellesley, 1798. Hyderabad first. State pays for British troops.
+- Doctrine of Lapse: Dalhousie, 1848. Satara, Jaitpur, Sambalpur, Baghat, Udaipur, Jhansi, Nagpur.
+- Awadh taken in 1856 for "misrule".
+# Land systems
+| System | Who | Where
+| Permanent Settlement 1793 | Cornwallis; zamindar owner | Bengal, Bihar, Orissa
+| Ryotwari 1820 | Munro, Reed; with peasant | Madras, Bombay
+| Mahalwari 1822, 1833 | Holt Mackenzie, Bird; with village | North-West Provinces, Punjab, Central parts
+- Effects: debt, cash crops, famines, craft decline. Drain theory: Dadabhai Naoroji, Poverty and Un-British Rule in India (1901).
+# Governors-General
+| Name | Points
+| Warren Hastings | Dual government ended 1772; impeached
+| Cornwallis | Civil service, Permanent Settlement
+| Wellesley | Subsidiary Alliance
+| Bentinck | Sati banned 1829; English education 1835; thugi ended
+| Dalhousie | Railway 1853 (Bombay–Thane), telegraph, Wood's Despatch 1854, PWD
+| Canning | 1857; universities of Calcutta, Bombay, Madras; IPC 1860
+# Revolt of 1857
+- Began at Meerut, 10 May 1857. Mangal Pandey at Barrackpore, 29 March.
+| Place | Leader
+| Delhi | Bahadur Shah II, Bakht Khan
+| Kanpur | Nana Saheb, Tantia Tope
+| Lucknow | Begum Hazrat Mahal
+| Jhansi | Rani Lakshmibai
+| Bihar (Jagdishpur) | Kunwar Singh
+| Faizabad | Maulvi Ahmadullah
+| Bareilly | Khan Bahadur
+- Causes: annexations, high land tax, religious fear, pay and rank of sepoys, greased cartridges.
+- Why it failed: no common plan, few arms, many princes helped the British, South and most of Punjab stayed out.
+- In Punjab: risings at Ferozepur, Jalandhar and Ajnala. Sikh States of Patiala, Nabha and Jind sided with the British.
+- Results: Crown rule 1858; army changed; Queen's Proclamation, 1 November 1858.
+- Books: V. D. Savarkar "First War of Independence"; S. N. Sen "Eighteen Fifty-Seven"; R. C. Majumdar "neither first, nor national, nor a war of independence".
+! Plassey gave Bengal by trick. Buxar gave real power, and the Diwani in 1765.
+? Punjab was annexed on: :: 2 April 1849 | *29 March 1849 | 13 January 1849 | 9 March 1846 :: 13 January 1849 is Chillianwala. 9 March 1846 is the Treaty of Lahore.
+? Mahalwari settlement was with the: :: Zamindar | Single peasant | *Village community | Moneylender :: Used in Punjab and the North-West Provinces.
+? Who led the revolt of 1857 at Lucknow? :: Nana Saheb | *Begum Hazrat Mahal | Kunwar Singh | Khan Bahadur :: Nana Saheb led at Kanpur.
+? The first State to accept the Subsidiary Alliance was: :: Awadh | Mysore | *Hyderabad | Tanjore :: In 1798.
+? "Drain of wealth" was explained by: :: R. C. Dutt only | *Dadabhai Naoroji | M. G. Ranade | G. K. Gokhale :: R. C. Dutt later wrote the Economic History of India.
+? Which was annexed for misrule and not by lapse? :: Jhansi | Satara | Nagpur | *Awadh :: 1856, under Dalhousie.
+% "1857 was more than a sepoy mutiny but less than a national war." Comment. (150 words) :: Mutiny view: began with sepoys, cartridges. ;; Wider: peasants, artisans, princes joined; Hindu–Muslim unity. ;; Not national: limited area; old loyalties; Punjab and South mostly out; no plan for the future. ;; Effect: end of Company; later nationalists drew hope. ;; Conclusion: a popular anti-British rising before modern nationalism.
+
+@ his-modern2 | History of India | Reform movements, education, press, early nationalism | 1815–1916
+# Social and religious reform
+| Leader | Body and year | Work
+| Raja Rammohan Roy | Brahmo Samaj 1828 | Against sati; Mirat-ul-Akbar
+| Debendranath Tagore, K. C. Sen | Brahmo Samaj splits | Brahmo Marriage Act 1872
+| Atmaram Pandurang | Prarthana Samaj 1867 | Western India; Ranade
+| Dayanand Saraswati | Arya Samaj 1875, Bombay | "Back to the Vedas"; Satyarth Prakash; DAV schools (Lahore 1886)
+| Swami Vivekananda | Ramakrishna Mission 1897 | Chicago 1893
+| Jyotiba Phule | Satyashodhak Samaj 1873 | Lower castes; Gulamgiri; girls' school 1848
+| Ishwar Chandra Vidyasagar | – | Widow Remarriage Act 1856
+| Syed Ahmad Khan | MAO College, Aligarh 1875 | Modern education
+| Theosophical Society | 1875 New York; Adyar 1882 | Annie Besant
+| Sri Narayana Guru | SNDP Yogam 1903 | Kerala
+| E. V. Ramasamy | Self-Respect Movement 1925 | Tamil Nadu
+| Baba Dayal Das | Nirankari | Punjab, Anand marriage
+| Baba Ram Singh | Namdhari (Kuka) 1857 | Punjab, boycott
+| Singh Sabha | Amritsar 1873, Lahore 1879 | Sikh revival, Khalsa College 1892
+# Education and press
+- 1835 Macaulay's Minute; 1854 Wood's Despatch (Magna Carta of English education); 1882 Hunter Commission; 1904 Universities Act; 1917 Sadler; 1937 Wardha.
+- First newspaper: Bengal Gazette, J. A. Hickey, 1780. Vernacular Press Act 1878 (Lytton), repealed 1882 (Ripon).
+- Ripon: father of local self-government, 1882. Ilbert Bill 1883.
+- The Tribune: started at Lahore, 1881, by Dyal Singh Majithia.
+# Before the Congress
+Indian Association 1876 (Surendranath Banerjee), Poona Sarvajanik Sabha 1870, Madras Mahajan Sabha 1884, Bombay Presidency Association 1885.
+# Congress sessions
+| Year | Place | President | Point
+| 1885 | Bombay | W. C. Bonnerjee | First; 72 delegates; A. O. Hume
+| 1887 | Madras | Badruddin Tyabji | First Muslim president
+| 1888 | Allahabad | George Yule | First English president
+| 1905 | Banaras | G. K. Gokhale | Swadeshi
+| 1906 | Calcutta | Dadabhai Naoroji | "Swaraj"
+| 1907 | Surat | Rash Behari Ghosh | Split
+| 1916 | Lucknow | A. C. Majumdar | Reunion; pact with the League
+| 1917 | Calcutta | Annie Besant | First woman president
+| 1924 | Belgaum | M. K. Gandhi | Only time
+| 1929 | Lahore | Jawaharlal Nehru | Purna Swaraj
+| 1931 | Karachi | Vallabhbhai Patel | Fundamental Rights and economic policy
+| 1938 | Haripura | Subhas Bose | Planning committee
+| 1939 | Tripuri | Subhas Bose | Beat Sitaramayya; resigned
+# Moderates and Extremists
+- Moderates: prayer, petition. Naoroji, Gokhale, Mehta.
+- Extremists: Lal (Lajpat Rai, Punjab), Bal (Tilak), Pal (Bipin Chandra), Aurobindo.
+- Partition of Bengal: 16 October 1905 (Curzon); cancelled 1911. Swadeshi movement.
+- Muslim League: Dacca, 30 December 1906.
+- Home Rule Leagues 1916: Tilak (April), Annie Besant (September).
+! Congress first woman president: Annie Besant (1917). First Indian woman: Sarojini Naidu (1925, Kanpur).
+? The Tribune was founded by: :: Lala Lajpat Rai | *Dyal Singh Majithia | Bhai Vir Singh | Dayanand Saraswati :: Lahore, 1881.
+? Purna Swaraj was declared at which session? :: Karachi 1931 | *Lahore 1929 | Tripuri 1939 | Calcutta 1906 :: On the bank of the Ravi.
+? Satyashodhak Samaj was started by: :: M. G. Ranade | *Jyotiba Phule | Sri Narayana Guru | Dayanand Saraswati :: In 1873 at Pune.
+? Vernacular Press Act was repealed by: :: Lytton | *Ripon | Curzon | Dufferin :: 1882.
+? Which reform body is wrongly matched? :: Arya Samaj – 1875 | Brahmo Samaj – 1828 | Ramakrishna Mission – 1897 | *Prarthana Samaj – Dayanand :: Atmaram Pandurang founded it.
+% Were the 19th-century reform movements revivalist or modern? (150 words) :: Modern side: reason, women's rights, education, press. ;; Revivalist side: return to a pure past (Arya Samaj, Deoband). ;; Punjab: Singh Sabha used schools and print to renew Sikh identity. ;; Limits: mostly urban, upper groups; sharper community lines. ;; Conclusion: they used the past to argue for change.
+
+@ his-modern3 | History of India | Freedom struggle 1915–1947 | Gandhi's movements, revolutionaries, transfer of power
+# Gandhi's early work
+Back in India 9 January 1915. Champaran 1917 (indigo), Ahmedabad 1918 (mill, first fast), Kheda 1918 (revenue).
+# Time-line
+| Year | Event
+| 1919 | Rowlatt Act; Jallianwala Bagh, 13 April; Hunter Committee; Tagore gave up his knighthood
+| 1919–24 | Khilafat movement
+| 1920–22 | Non-Cooperation; stopped after Chauri Chaura, 5 February 1922
+| 1923 | Swaraj Party: C. R. Das, Motilal Nehru
+| 1925 | Kakori, 9 August; Communist Party at Kanpur; RSS
+| 1927–28 | Simon Commission; Lala Lajpat Rai hurt at Lahore 30 October, died 17 November 1928; Bardoli
+| 1928 | Nehru Report
+| 1929 | Bhagat Singh and B. K. Dutt, Assembly bomb, 8 April; Jinnah's 14 Points
+| 1930 | Dandi March 12 March–6 April; Civil Disobedience; First Round Table Conference
+| 1931 | Gandhi–Irwin Pact 5 March; Bhagat Singh, Rajguru, Sukhdev hanged 23 March; Second RTC
+| 1932 | Communal Award; Poona Pact 24 September
+| 1935–37 | 1935 Act; Congress ministries in most provinces; Unionists in Punjab
+| 1940 | Lahore Resolution 23 March; August Offer; Individual Satyagraha (Vinoba Bhave first)
+| 1942 | Cripps Mission; Quit India 8 August, "Do or Die"
+| 1943–45 | INA under Subhas Bose; Rani Jhansi Regiment; Red Fort trials
+| 1945 | Wavell Plan, Simla
+| 1946 | Naval mutiny 18 February; Cabinet Mission; Direct Action Day 16 August; Interim government 2 September
+| 1947 | Attlee's statement 20 February; Mountbatten Plan 3 June; Independence
+# Movements compared
+| Point | Non-Cooperation | Civil Disobedience | Quit India
+| Aim | Swaraj, Khilafat, Punjab wrong | Purna Swaraj | British leave now
+| Method | Boycott | Break laws | Mass, leaderless
+| New groups | Muslims, students | Women, business, NWFP (Khan Abdul Ghaffar Khan) | Underground; parallel governments in Ballia, Satara, Tamluk
+# Revolutionaries
+- Anushilan Samiti, Jugantar (Bengal). Abhinav Bharat (Savarkar).
+- Ghadar Party, San Francisco 1913: Lala Har Dayal, Sohan Singh Bhakna. Kartar Singh Sarabha hanged 1915.
+- HRA 1924; HSRA 1928: Chandrashekhar Azad, Bhagat Singh. Naujawan Bharat Sabha 1926.
+- Surya Sen: Chittagong, 18 April 1930. Udham Singh killed Michael O'Dwyer, London, 13 March 1940.
+# Peasants, workers, tribes
+- Indigo 1859–60; Deccan 1875; Pabna; Moplah 1921; Eka; Bardoli 1928; Tebhaga 1946; Telangana 1946–51; All India Kisan Sabha 1936 (Sahajanand Saraswati).
+- AITUC 1920: first president Lala Lajpat Rai.
+- Santhal 1855 (Sidhu, Kanhu); Munda 1899–1900 (Birsa).
+! O'Dwyer was Lieutenant-Governor. Dyer was the officer who ordered firing. Udham Singh killed O'Dwyer.
+? Udham Singh killed whom in 1940? :: General Dyer | *Michael O'Dwyer | Saunders | Lord Irwin :: Dyer had died in 1927.
+? First president of AITUC was: :: N. M. Joshi | *Lala Lajpat Rai | Jawaharlal Nehru | V. V. Giri :: 1920, Bombay.
+? Arrange: 1. Poona Pact 2. Dandi March 3. Simon Commission 4. Cripps Mission :: 3-2-4-1 | *3-2-1-4 | 2-3-1-4 | 2-1-3-4 :: 1927–28, 1930, 1932, 1942.
+? Who was the first individual satyagrahi in 1940? :: Jawaharlal Nehru | *Vinoba Bhave | Brahma Dutt | Vallabhbhai Patel :: Nehru was the second.
+? The headquarters of the Ghadar Party was at: :: London | Vancouver | *San Francisco | Berlin :: Yugantar Ashram.
+? Statement I: Gandhi stopped Non-Cooperation in February 1922.\nStatement II: Policemen were killed at Chauri Chaura. :: *Both are true and II explains I | Both are true but II does not explain I | I is true, II is false | I is false, II is true :: 22 policemen died. Gandhi would not accept violence.
+% What was the contribution of Punjab to India's freedom struggle? (250 words) :: Early: Kuka movement (1872 Malerkotla). ;; 1907: Pagri Sambhal Jatta, Ajit Singh, Lajpat Rai. ;; 1913–15: Ghadar; Komagata Maru 1914. ;; 1919: Rowlatt protests, Jallianwala Bagh. ;; 1920–25: Akali morchas, praised by Gandhi as a decisive win. ;; 1920s: Babbar Akalis, Naujawan Bharat Sabha, Bhagat Singh. ;; INA: large share of Punjabis; Mohan Singh. ;; Cost: Partition violence and migration. ;; Conclusion: a small province with a very large share of sacrifice.
+
+@ his-postindep | History of India | India after 1947 | Integration, wars, movements
+# Integration of States
+- About 565 princely States. Sardar Patel and V. P. Menon.
+- Junagadh: plebiscite, February 1948. Hyderabad: Operation Polo, September 1948. J&K: Instrument of Accession, 26 October 1947.
+- French areas: 1954 in practice. Goa: Operation Vijay, December 1961. Sikkim: 1975.
+# Main events
+| Year | Event
+| 1951–52 | First general election; Sukumar Sen, CEC
+| 1951 | Bhoodan begins, Pochampally, Vinoba Bhave
+| 1954 | Panchsheel with China
+| 1962 | War with China
+| 1965 | War with Pakistan; Tashkent 1966
+| 1969 | 14 banks nationalised
+| 1971 | Bangladesh war; Simla Agreement 2 July 1972
+| 1973 | Chipko movement, Chamoli
+| 1974 | Pokhran-I; JP movement
+| 1975–77 | Emergency from 25 June 1975
+| 1984 | Operation Blue Star; Indira Gandhi killed; anti-Sikh violence; Bhopal gas leak
+| 1990 | Mandal report carried out
+| 1991 | Economic reforms
+| 1998 | Pokhran-II
+| 1999 | Kargil war
+| 2005 | RTI; job guarantee Act
+| 2016–17 | Demonetisation; GST
+| 2019 | Article 370; CAA
+| 2020–21 | Three farm laws; farmers' protest led from Punjab; laws repealed November 2021
+| 2023 | Chandrayaan-3, 23 August; G20 at New Delhi
+# Movements
+Green Revolution; White Revolution (Verghese Kurien); Narmada Bachao Andolan (Medha Patkar); Dalit Panthers 1972; Anti-arrack, Andhra 1992; Appiko (Karnataka).
+! Bhoodan began at Pochampally, now in Telangana, on 18 April 1951.
+? Operation Polo was for the integration of: :: Junagadh | Goa | *Hyderabad | Sikkim :: September 1948.
+? The Simla Agreement was signed after the war of: :: 1965 | *1971 | 1962 | 1999 :: Signed 2 July 1972 by Indira Gandhi and Z. A. Bhutto.
+? The first Chief Election Commissioner was: :: *Sukumar Sen | T. N. Seshan | K. V. K. Sundaram | S. L. Shakdher :: He ran the first two general elections.
+? The three farm laws of 2020 were repealed in: :: January 2021 | *November 2021 | March 2022 | They were not repealed :: The Farm Laws Repeal Act 2021.
+% Assess Sardar Patel's role in uniting India. (150 words) :: Task: 565 States free to choose. ;; Method: Instrument of Accession, talks, privy purse, pressure, limited force. ;; Hard cases: Junagadh, Hyderabad. ;; After: merger into bigger units such as PEPSU, all-India services. ;; Others' part: V. P. Menon, Mountbatten, people's movements (Praja Mandal). ;; Conclusion: political map in two years, almost without bloodshed.
+
+@ his-culture | History of India | Art and culture | Buildings, dance, music, painting, heritage
+# Temple styles
+| Style | Marks | Examples
+| Nagara (north) | Curved shikhara, no big gateway | Khajuraho, Konark, Modhera
+| Dravida (south) | Stepped vimana, gopuram, tank | Thanjavur, Madurai
+| Vesara (Deccan) | Mix | Belur, Halebidu, Pattadakal
+- Caves: Barabar (Mauryan), Ajanta (Buddhist, painting), Ellora (Buddhist, Hindu, Jain), Elephanta (Shiva).
+- Stupas: Sanchi, Sarnath, Amaravati.
+- Indo-Islamic: arch, dome, minar, garden (charbagh), pietra dura.
+# Classical dances (8 by Sangeet Natak Akademi)
+Bharatanatyam (Tamil Nadu), Kathak (North), Kathakali and Mohiniyattam (Kerala), Kuchipudi (Andhra), Odissi (Odisha), Manipuri (Manipur), Sattriya (Assam).
+# Music
+- Hindustani: Dhrupad, Khayal, Thumri; gharanas. Patiala gharana: Bade Ghulam Ali Khan. Carnatic: Tyagaraja, Purandara Dasa.
+- Gurmat Sangeet: Sikh sacred music in 31 main ragas of Sri Guru Granth Sahib.
+# Painting
+Ajanta; Pala; Mughal; Rajasthani (Bani Thani); Pahari (Basohli, Kangra); Madhubani (Bihar); Warli (Maharashtra); Pattachitra (Odisha); Kalamkari (Andhra). Sikh school grew at Lahore and Patiala.
+# UNESCO intangible heritage
+Vedic chanting, Ramlila, Kutiyattam, Ramman, Mudiyettu, Kalbelia, Chhau, Ladakh chanting, Manipuri sankirtana, the brass and copper craft of the Thatheras of Jandiala Guru (Punjab, 2014), Yoga, Nawrouz, Kumbh Mela, Durga Puja, Garba, Deepavali (2025).
+# Classical languages
+Tamil 2004, Sanskrit 2005, Kannada and Telugu 2008, Malayalam 2013, Odia 2014, and in 2024 Marathi, Pali, Prakrit, Assamese, Bengali. Total 11.
+# Six schools of philosophy
+Samkhya (Kapila), Yoga (Patanjali), Nyaya (Gautama), Vaisheshika (Kanada), Purva Mimamsa (Jaimini), Vedanta (Badarayana).
+! Punjab's only UNESCO intangible heritage entry on its own: Thatheras of Jandiala Guru.
+? Which Punjab craft is on UNESCO's intangible heritage list? :: Phulkari | *Brass and copper work of Jandiala Guru | Jutti making | Mudwork :: Added in 2014.
+? Sattriya dance belongs to: :: Manipur | Odisha | *Assam | Kerala :: Started in the monasteries of Srimanta Sankaradeva.
+? Which is a Vesara style site? :: Khajuraho | Thanjavur | *Halebidu | Konark :: Built by the Hoysalas.
+? Vaisheshika philosophy was founded by: :: Kapila | Gautama | *Kanada | Jaimini :: Known for the atomic idea.
+? The Patiala gharana is linked with: :: Bhimsen Joshi | *Bade Ghulam Ali Khan | Ravi Shankar | M. S. Subbulakshmi :: He sang khayal and thumri.
+% Why does India need to protect its living heritage? Use a Punjab example. (150 words) :: Meaning: skills, songs, festivals, not only monuments. ;; Threats: machine goods, migration, loss of patrons. ;; Example: Thatheras of Jandiala Guru; Project Virasat; phulkari with GI tag. ;; Steps: design help, GI marketing, school clubs, craft tourism on the Amritsar route, digital archive. ;; Conclusion: heritage lives when makers earn.
+
+@ his-world | World History | World history | Renaissance to the end of the Cold War
+# Renaissance and Reformation
+- Renaissance: Italy, 14th–16th century. Humanism. Leonardo da Vinci, Michelangelo, Raphael. Printing press: Gutenberg, about 1440–50.
+- Reformation: Martin Luther, 95 Theses, 1517.
+# American Revolution
+- Causes: taxes without representation; Stamp Act 1765; Boston Tea Party 1773.
+- Declaration of Independence: 4 July 1776 (Jefferson). Yorktown 1781. Treaty of Paris 1783. Constitution 1787, in force 1789.
+# French Revolution, 1789
+- Causes: three estates, unfair tax, debt, ideas of Voltaire, Rousseau, Montesquieu.
+- 14 July 1789: Bastille. Declaration of the Rights of Man. Republic 1792. Reign of Terror 1793–94 (Robespierre). Napoleon 1799; Waterloo 1815.
+# Industrial Revolution
+Britain first, about 1760. Coal, capital, colonies, new machines: Spinning Jenny (Hargreaves), steam engine (James Watt), power loom (Cartwright). Results: factories, cities, working class, colonies as markets.
+# Unification
+- Italy 1861–70: Mazzini, Cavour, Garibaldi. Germany 1871: Bismarck, "blood and iron".
+# Russian Revolution, 1917
+- February: Tsar fell. October: Bolsheviks under Lenin. "Peace, land, bread." USSR 1922. Stalin's five-year plans.
+# World Wars
+| Point | First, 1914–18 | Second, 1939–45
+| Spark | Archduke killed at Sarajevo, 28 June 1914 | Germany attacked Poland, 1 September 1939
+| Deeper causes | Alliances, militarism, colonies, nationalism | Treaty of Versailles, slump of 1929, fascism, weak League, appeasement
+| Sides | Allies v. Central Powers | Allies v. Axis (Germany, Italy, Japan)
+| End | 11 November 1918; Versailles 28 June 1919 | Europe 8 May 1945; Japan 2 September 1945
+| After | League of Nations 1920 | UN, 24 October 1945
+Punjab gave the largest number of Indian soldiers in the First World War. The Battle of Saragarhi (1897) is a separate, earlier event.
+# Cold War
+Truman Doctrine and Marshall Plan 1947; NATO 1949; Korea 1950–53; Warsaw Pact 1955; Cuba 1962; Vietnam; Berlin Wall fell 9 November 1989; USSR ended 26 December 1991.
+# Chinese Revolution
+1911: Sun Yat-sen. 1949: Mao, People's Republic, 1 October.
+! Treaty of Versailles ended the First World War. Treaty of Paris (1783) ended the American war.
+? The Bastille fell on: :: 4 July 1776 | *14 July 1789 | 14 July 1799 | 18 June 1815 :: France keeps it as its national day.
+? "Peace, land and bread" was the slogan of: :: Jacobins | *Bolsheviks | Nazis | Chartists :: Lenin, 1917.
+? Who wrote the 95 Theses? :: John Calvin | *Martin Luther | Erasmus | Voltaire :: Wittenberg, 1517.
+? Which was NOT a cause of the Second World War? :: Treaty of Versailles | Great Depression | Rise of fascism | *Formation of NATO :: NATO came in 1949.
+? The Industrial Revolution first began in: :: France | Germany | *Britain | USA :: Coal, iron, colonies and capital helped.
+% How did the French Revolution influence India? (150 words) :: Ideas: liberty, equality, fraternity. ;; Early link: Rammohan Roy's praise; Tipu's contact with French Jacobins. ;; Nationalists used rights language. ;; Constitution: Preamble, republic. ;; Difference: India chose peaceful change and social justice through law. ;; Conclusion: ideas travelled and were remade here.

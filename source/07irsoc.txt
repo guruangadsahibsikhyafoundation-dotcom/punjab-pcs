@@ -1,0 +1,218 @@
+@ ir-policy | International Relations and Security | India's foreign policy and neighbours | Principles, borders, diaspora
+# Principles
+Article 51; Panchsheel 1954; Non-Alignment (Belgrade 1961: Nehru, Tito, Nasser, Nkrumah, Sukarno); strategic autonomy; Vasudhaiva Kutumbakam; no first use of nuclear weapons.
+| Policy | Year
+| Look East → Act East | 1991 → 2014
+| Neighbourhood First | 2014
+| SAGAR → MAHASAGAR | 2015 → 2025
+| Gujral Doctrine | 1996. I. K. Gujral lived in Jalandhar, Punjab
+# Neighbours
+| Country | Main points
+| Pakistan | J&K, terror, Simla 1972, Lahore 1999; Pahalgam attack 22 April 2025; Operation Sindoor 7 May 2025, firing stopped 10 May; Indus Waters Treaty in abeyance; Kartarpur Corridor
+| China | LAC 3,488 km; 1962; Doklam 2017; Galwan 2020; patrol deal October 2024; trade gap
+| Bangladesh | 1971; land boundary 2015; Ganga treaty 1996 (30 years; it ended on 12 December 2026 without renewal); Teesta
+| Nepal | Treaty 1950; Kalapani; open border
+| Bhutan | Hydropower; treaty 2007
+| Sri Lanka | Tamil issue; 13th Amendment; Katchatheevu; fishermen
+| Myanmar | Free movement; Kaladan project
+| Maldives | Security, tourism
+| Afghanistan | Dam, Parliament building; talks with Taliban
+# Big powers
+- USA: 123 Agreement 2008; LEMOA, COMCASA, BECA; tariffs of 2025. Russia: S-400, oil. EU: Free Trade Agreement signed 16 December 2026. Japan: bullet train. France: Rafale.
+- Middle East: IMEC corridor, Chabahar port (Iran), oil, workers.
+# Diaspora
+About 3.5 crore people. Pravasi Bharatiya Divas: 9 January. Punjabis: Canada, UK, USA, Italy, Australia. Links: money, culture, village works. Problems: visas, agents, extremism, India–Canada tension of 2023 and later repair.
+! NAM's first summit was at Belgrade, 1961. Bandung 1955 was the Asian–African conference.
+? NAM's first summit was held at: :: Bandung | *Belgrade | New Delhi | Cairo :: 1961.
+? The Gujral Doctrine is about: :: Nuclear policy | *Giving to neighbours without asking the same back | Trade with Africa | Naval power :: 1996.
+? Chabahar port is in: :: Oman | Pakistan | *Iran | UAE :: Way to Afghanistan and Central Asia.
+? The Kartarpur Corridor is over which river's area? :: Sutlej | *Ravi | Chenab | Jhelum :: Kartarpur Sahib stands near the Ravi.
+? Match: which is wrong? :: LEMOA – USA | *Kaladan – Bhutan | Teesta – Bangladesh | Doklam – Bhutan, China :: Kaladan is with Myanmar.
+% How can Punjab gain from better India–Pakistan ties? What stands in the way? (250 words) :: Gains: Attari–Wagah trade, Central Asia route, porters and transporters, food market, tourism, shared faith sites. ;; Blocks: terror, Kashmir, drones, trust, army's role in Pakistan. ;; Facts: MFN withdrawn 2019; Attari shut April 2025; corridor (services stopped in 2025; check now) as hope. ;; Path: security first; then small steps — visas for pilgrims, farm smoke and flood data, sports. ;; Conclusion: Punjab pays most for tension, so it gains most from a secure peace.
+
+@ ir-orgs | International Relations and Security | World organisations | UN, regional groups, summits
+# United Nations
+- 24 October 1945; 193 members; New York. Six main organs: General Assembly, Security Council, ECOSOC, Trusteeship Council, International Court of Justice (The Hague), Secretariat.
+- Security Council: 5 permanent with veto (China, France, Russia, UK, USA) + 10 for two years. India has served 8 times, last 2021–22. G4: India, Brazil, Germany, Japan.
+| Agency | Place
+| WHO, ILO, WIPO, ITU | Geneva
+| UNESCO | Paris
+| FAO, IFAD, WFP | Rome
+| IAEA | Vienna
+| UNICEF, UNDP | New York
+| UNEP | Nairobi
+| UPU | Bern
+# Groups
+| Group | Seat or fact
+| SAARC 1985 | Kathmandu; 8 members
+| BIMSTEC 1997 | Dhaka; 7 members
+| ASEAN 1967 | Jakarta; 11 members with Timor-Leste (2025)
+| SCO 2001 | Beijing; India joined 2017; 10 members
+| BRICS | 11 members on India's 2026 list; 18th summit New Delhi, 12–13 September 2026
+| G20 | 19 countries + EU + African Union (2023)
+| QUAD | India, USA, Japan, Australia
+| G7 | USA, UK, France, Germany, Italy, Japan, Canada
+| Commonwealth | 56; London
+| OPEC | Vienna
+| NATO | Brussels; 32
+| EU | 27
+| AU | Addis Ababa; 55
+| IORA | Mauritius
+- Export control groups: MTCR (India 2016), Wassenaar (2017), Australia Group (2018), NSG (not a member).
+- Nuclear: NPT 1968 and CTBT 1996: India has not signed.
+! ICJ (States, The Hague, 1945) and ICC (persons, The Hague, 2002) are different. India is not in the ICC.
+? How many countries are UN members? :: 189 | 191 | *193 | 195 :: South Sudan was the last, 2011.
+? The seat of UNESCO is: :: Geneva | *Paris | Vienna | Rome :: UN Educational, Scientific and Cultural Organization.
+? India is NOT a member of: :: MTCR | Wassenaar Arrangement | Australia Group | *Nuclear Suppliers Group :: India has asked to join.
+? Which became a G20 member in 2023? :: ASEAN | *African Union | Arab League | SAARC :: At the New Delhi summit.
+? The 18th BRICS summit (2026) was held at: :: Kazan | Rio de Janeiro | *New Delhi | Johannesburg :: 12–13 September 2026.
+% Why does the UN Security Council need reform? India's case? (150 words) :: Problem: world of 1945; veto blocks action (Ukraine, Gaza). ;; India: population, democracy, peacekeepers, economy, voice of the South. ;; Blocks: P5 interest, Coffee Club, Africa's demand. ;; Way: text-based talks; more elected seats first; limits on veto in mass crimes. ;; Conclusion: without reform, small groups will replace the UN.
+
+@ sec-internal | International Relations and Security | Internal security | Terror, border, Naxalism, cyber, drugs
+# Threats
+| Threat | Facts and tools
+| Terror | UAPA 1967; NIA 2008; NATGRID; NSG
+| Naxalism | From Naxalbari 1967; much reduced; Government goal was end by 31 March 2026
+| North-east | AFSPA 1958; peace accords; Manipur since May 2023
+| Cyber | CERT-In, I4C, 1930 helpline
+| Money laundering | PMLA 2002; ED; FATF (Paris)
+| Drugs | NDPS 1985; Golden Crescent (Afghanistan, Iran, Pakistan), Golden Triangle (Myanmar, Laos, Thailand)
+| Fake news | IT Rules 2021
+# Forces and borders
+| Force | Border or work
+| BSF | Pakistan, Bangladesh
+| ITBP | China
+| SSB | Nepal, Bhutan
+| Assam Rifles | Myanmar
+| CRPF | Internal
+| CISF | Industry, airports
+# Punjab
+- 553 km border; drones since 2019; heroin, pistols, small bombs.
+- 1980s–90s violence: about 20,000 or more deaths (figures differ). Attacks: Dinanagar 2015, Pathankot airbase 2 January 2016.
+- Gangs, foreign handlers. Tools: Anti-Gangster Task Force, Sadak Surakhya Force, anti-drone systems, village defence committees.
+# Good policing
+Prakash Singh case 2006: 7 directions. SMART police. Community police: Saanjh Kendras in Punjab.
+! BSF guards the Pakistan border. ITBP guards the China border.
+? Which force guards the Nepal and Bhutan borders? :: BSF | ITBP | *SSB | CISF :: Sashastra Seema Bal.
+? The Golden Crescent has: :: Myanmar, Laos, Thailand | *Afghanistan, Iran, Pakistan | India, Nepal, Bhutan | Iraq, Syria, Turkey :: Close to Punjab, so a supply risk.
+? FATF works against: :: Climate change | *Money laundering and terror funding | Cyber crime only | Child labour :: Based in Paris.
+? The Prakash Singh case is about: :: Prisons | *Police reform | Elections | Army pay :: Supreme Court, 2006.
+? The helpline for online money fraud is: :: 112 | 181 | *1930 | 1098 :: 112 emergency; 181 women; 1098 child.
+% Drones are the new challenge on Punjab's border. Suggest a plan. (250 words) :: Threat: cheap, low, night flights; drugs, arms, fake notes. ;; Gap: long river border, fields to the fence, small radar sign. ;; Now: BSF jammers, State's own system "Baaz Akh" (2025), seizures. ;; Plan: layers of radar, RF, camera, jammer, net; joint BSF–Police room; reward for farmers; law on drone sale; forensic data; attack on gang money. ;; People: jobs and sport in border villages, pay for land beyond the fence. ;; Conclusion: technology in the sky, trust on the ground.
+
+@ soc-india | Society and Ethics | Indian society | Family, caste, women, urban life, communal harmony
+# Main features
+Unity in diversity; family; caste; village; religion; language. Change came by towns, law, market, media.
+# Ideas
+| Word | Meaning
+| Sanskritisation (M. N. Srinivas) | Lower group copies the ways of a higher group
+| Dominant caste (Srinivas) | Land, number, power: Jats in Punjab
+| Westernisation | Western ways and ideas
+| Secularisation | Less hold of religion in public life
+| Social capital | Trust and networks
+# Women
+- Facts: work share of women rose to about 42% (PLFS 2023–24), but many in own farms without pay.
+- Laws: Dowry 1961, Domestic Violence 2005, POSH 2013, Maternity Benefit (26 weeks) 2017, Hindu Succession 2005 (equal share to daughters).
+- Punjab: low sex ratio, good progress; Nanhi Chhaan; Mai Bhago Vidya scheme.
+# Weaker groups
+- SC/ST (Prevention of Atrocities) Act 1989. Manual Scavenging Act 2013. Persons with Disabilities Act 2016: 21 types, 4% jobs. Transgender Persons Act 2019. Senior Citizens Act 2007.
+# Towns
+31% urban in 2011. Problems: slums, water, waste, traffic. Schemes: Smart Cities (Ludhiana, Jalandhar, Amritsar), AMRUT, PM Awas.
+# Communalism, regionalism
+- Communalism: use of religion for politics. Answers: law, education, shared history, quick justice.
+- Regionalism: good when it asks for fair share; bad when it hates others.
+# Globalisation
+Food, clothes, music (Punjabi pop is now global), jobs; loss of small crafts.
+! "Dominant caste" needs numbers + land + power, not only high ritual rank.
+? "Sanskritisation" was explained by: :: G. S. Ghurye | *M. N. Srinivas | B. R. Ambedkar | Louis Dumont :: From his study of the Coorgs.
+? Paid maternity leave under the 2017 change is: :: 12 weeks | 18 weeks | *26 weeks | 52 weeks :: For the first two children.
+? How many types of disability does the 2016 Act list? :: 7 | 14 | *21 | 28 :: The 1995 Act had 7.
+? Daughters got equal rights in Hindu family property by the change of: :: 1956 | 1986 | *2005 | 2017 :: Vineeta Sharma (2020) made it clear.
+% Migration has changed the family in Punjab. Discuss. (150 words) :: Old: joint family, land, elders. ;; Change: young people abroad, old parents alone, houses locked. ;; Women: more duty and more freedom; some deserted brides. ;; Incoming workers from UP and Bihar: new mix in villages. ;; Steps: elder-care centres, NRI marriage law help, local jobs, respect for migrant workers. ;; Conclusion: money came home, company did not.
+
+@ eth-basics | Society and Ethics | Ethics and values in public service | Terms, thinkers, probity
+# Main words
+| Word | Meaning
+| Ethics | Study of right and wrong; rules of society or work
+| Morals | A person's own idea of right
+| Values | What we hold important
+| Integrity | Same in thought, word and act, even when no one sees
+| Objectivity | Go by facts
+| Impartiality | Same for all
+| Non-partisanship | No party side
+| Empathy | Feel with the other
+| Compassion | Empathy + action
+| Conscience | Inner voice
+| Accountability | Answer for what you did
+| Emotional intelligence (Goleman) | Know self, control self, drive, empathy, social skill
+# Thinkers
+| Thinker | Idea
+| Socrates | The unexamined life is not worth living (idea)
+| Aristotle | Golden mean; virtue by habit
+| Kant | Duty; people are ends, not means
+| Bentham, Mill | Greatest good of the greatest number
+| Rawls | Justice as fairness
+| Buddha | Middle path
+| Kautilya | King's happiness lies in his people's happiness
+| Gandhi | Ends and means; talisman; seven social sins
+| Guru Nanak Dev Ji | Truth is high, truthful living higher (idea); kirat, naam, vand
+| Bhai Kanhaiya Ji | Served wounded of both sides: a model of impartial care
+| Ambedkar | Constitutional morality
+# Public service values
+- Nolan (UK, 1995): selflessness, integrity, objectivity, accountability, openness, honesty, leadership.
+- Conduct rules: Punjab Government Employees (Conduct) Rules 1966. Second ARC: Ethics in Governance.
+- Conflict of interest: say it and step aside.
+- Work culture, citizen's charter, use of public funds, whistle-blower care.
+# Attitude
+Knowledge, feeling, action. Change by example, message, reward, rule.
+! Bhai Kanhaiya Ji, who gave water to friend and enemy alike at Anandpur Sahib, is a strong Punjab example in ethics answers.
+? "Selflessness, integrity, objectivity…" are principles of the: :: Santhanam Committee | *Nolan Committee | Hota Committee | Sarkaria Commission :: UK, 1995.
+? "Treat people as ends, never only as means" is the idea of: :: Bentham | *Kant | Aristotle | Mill :: Duty-based ethics.
+? An officer steps aside when his cousin applies for a contract. This shows care about: :: Red tape | *Conflict of interest | Political neutrality | Secrecy :: He should also put it in writing.
+? Which is NOT a part of Goleman's emotional intelligence? :: Self-awareness | Empathy | *High marks | Social skill :: It is about feelings, not marks.
+% What does the example of Bhai Kanhaiya Ji teach a civil servant? (150 words) :: Story: he gave water and care to wounded of both sides; Guru Gobind Singh Ji praised and gave him balm. ;; Values: compassion, impartial care, courage against criticism, leadership that backs right acts. ;; Use: riots, disasters, prisons, hospitals. ;; Link: Red Cross idea, Article 14 and 21. ;; Conclusion: service has no side.
+
+@ eth-cases | Society and Ethics | Problem solving and case studies | GS IV method with solved cases
+# Method: F-S-V-O-D-R
+| Step | What to write
+| F – Facts | Main facts in 2 lines
+| S – Stakeholders | Who is touched
+| V – Values in conflict | Law, duty, mercy, order
+| O – Options | 3 or 4, with good and bad points
+| D – Decision | Choose; say why; steps by time
+| R – Reform | So that it does not happen again
+- Start with life and safety. Then law. Then dignity. Then long-term cure.
+- Talk before force. Force only by rules: Section 163 BNSS (old 144), warning, least force, medical help, record, inquiry.
+# Case 1: road block by farmers
+Facts: farmers sit on a national highway for sugarcane dues of ₹40 crore. An ambulance is stuck. You are the SDM.
+Solution:
+- At once: go there, ask leaders for an ambulance lane; divert traffic; water and doctor.
+- Talk: a small group; bring the cane officer and mill manager; write a payment timetable.
+- Law: High Court orders on highways; do not rush to use force.
+- After: part payment, attach mill sugar stock under law, monthly review.
+- Values: empathy, right to protest, right to life.
+# Case 2: land for a hospital
+Facts: 20 acres are needed. 60 families say no. Two leaders are misleading people.
+Solution:
+- Look for other land (common land, old Government building) first.
+- Social impact study; Gram Sabha; the 2013 law: consent rules, pay up to 4 times in villages, new homes.
+- Show the plan; list of jobs; land-for-land for smallest owners.
+- If no: change the design or place. Never forge consent.
+# Case 3: pressure from a senior
+Facts: your senior asks you by phone to clear a bill without check.
+Solution: politely ask for a written order; note the phone call on file; check the work; send facts up; use the vigilance path if pressure goes on; keep copies; do not go to the press first.
+# Case 4: dirty water and disease
+Facts: 40 people have diarrhoea in a colony.
+Solution: stop the supply, tankers, chlorine; health team, ORS; test samples; repair the pipe; list and care for patients; public message in Punjabi; fix blame later by inquiry; monthly test plan.
+# Case 5: communal rumour
+Facts: a false video spreads before a festival.
+Solution: true facts in 30 minutes; meet leaders of all faiths; more police; act against makers under BNS and IT Act; no blanket internet cut unless needed and by written order; peace walk.
+# Case 6: drug user or criminal?
+Facts: a boy of 19 is caught with 2 g for own use.
+Solution: law allows treatment (NDPS Section 64A); link to OOAT; counsel the family; find the seller; keep his name private.
+! Do not write only "I will take strict action". Write who, what, by when, under which law.
+? A crowd blocks a road and a sick person is stuck. The first thing for an SDM is to: :: Order a lathi charge | *Get a way for the ambulance through talks | Wait for the DC | Send a report :: Life comes first.
+? Your friend asks for a secret tender detail. You should: :: Give a hint | *Say no and tell your senior if he insists | Ask for a favour | Avoid his calls only :: Secrecy and fairness.
+? A clerk is late because he cares for a sick mother. The best step: :: Suspend him | Ignore it | *Warn him, offer leave or flexible time, and review | Cut pay without asking :: Rule with empathy.
+? You find that your own office gave a wrong pension order. You should: :: Hide it | *Correct it, tell the person and fix the process | Wait for a complaint | Blame a junior :: Accountability.
+% A village refuses to let a Dalit family use the common well tap. You are the BDPO. What will you do? (250 words) :: Facts and law: Article 17; SC/ST Act 1989; common land and water belong to all. ;; Now: go the same day with police support; restore water; safety for the family. ;; Hear both sides; explain the law; take the sarpanch along. ;; Act: FIR if it is denied; report to the DC; help under the Act. ;; Heal: common langar, school talks, mixed water committee. ;; Prevent: list of common places, surprise checks, helpline. ;; Values: equality, courage, fairness. ;; Conclusion: peace without justice is only silence.

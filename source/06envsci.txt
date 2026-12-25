@@ -1,0 +1,303 @@
+@ env-ecology | Environment | Ecology and biodiversity | Ecosystem, food chain, species, hotspots
+# Basic words
+| Word | Meaning
+| Habitat | Address of a species
+| Niche | Its job and role
+| Ecotone | Zone where two systems meet
+| Keystone species | Small number, big effect
+| Indicator species | Shows health (lichen: clean air)
+| Biome | Very large life zone
+# Energy and cycles
+- Food chain: producer → herbivore → carnivore → top carnivore. 10% rule (Lindeman): only 10% energy passes on.
+- Pyramid of energy is always upright.
+- Biomagnification: poison grows up the chain (DDT, mercury).
+- Cycles: carbon, nitrogen (Rhizobium, Nitrosomonas, Nitrobacter), phosphorus (no gas stage), water.
+- Succession: pioneer to climax stage.
+- Eutrophication: too many nutrients → algae → less oxygen. Seen in Punjab's village ponds and Harike.
+# Relations between species
+Mutualism (+,+), commensalism (+,0), parasitism (+,−), competition (−,−).
+# Biodiversity
+- Levels: genes, species, ecosystems.
+- India: megadiverse, about 2.4% of land, 7–8% of species. Hotspots: Himalaya, Indo-Burma, Western Ghats–Sri Lanka, Sundaland (Nicobar). Hotspot idea: Norman Myers.
+- IUCN Red List: Extinct, Extinct in Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern.
+| Status | Indian animals
+| Critically Endangered | Great Indian Bustard, gharial, pangolin (Chinese), white-rumped vulture
+| Endangered | Tiger, Asian elephant, red panda, Gangetic and Indus dolphin
+| Vulnerable | One-horned rhino, snow leopard
+- In-situ: national park, sanctuary, biosphere reserve. Ex-situ: zoo, seed bank, gene bank.
+! Great Indian Bustard is Critically Endangered. The rhino is Vulnerable, not Endangered.
+? Which pyramid is always upright? :: Number | Biomass | *Energy | All three :: Energy is lost at every step.
+? Lichens show: :: Water pollution only | *Clean air | Soil salt | Radiation :: They die where sulphur dioxide is high.
+? Which has no gas stage in its cycle? :: Carbon | Nitrogen | *Phosphorus | Oxygen :: It moves through rock, soil and water.
+? Which is NOT a hotspot area of India? :: Western Ghats | Himalaya | *Eastern Ghats | Nicobar islands :: Nicobar is part of Sundaland.
+? If plants hold 10,000 units of energy, a secondary consumer gets about: :: 1,000 | *100 | 10 | 1 :: Herbivore 1,000; then 100.
+% Why should Punjab, a farm State, care for biodiversity? (150 words) :: Loss: grasslands (birs), wetlands, vultures, sparrows, native seeds. ;; Service: pollination, pest control, soil life, water recharge. ;; Causes: one-crop farming, chemicals, burning. ;; Steps: save birs and jhiris, field-edge trees, Beas dolphin and gharial care, Biodiversity Committees, millet and pulses. ;; Conclusion: farms are stronger with wild life around them.
+
+@ env-pollution | Environment | Pollution and climate change | Air, water, gases, agreements
+# Pollution
+| Kind | Facts
+| Air | PM2.5, PM10, NOx, SO2, ozone, CO, ammonia, lead: 8 AQI pollutants. AQI 0–500. National Clean Air Programme 2019
+| Water | BOD high = dirty water. Buddha Nullah, Ludhiana; Kali Bein cleaned by Sant Balbir Singh Seechewal
+| Soil | Pesticide, heavy metals, salts
+| Noise | Decibels; night limit 45 dB in homes area
+| Plastic | Some single-use items banned 1 July 2022
+- Acid rain: SO2 + NOx, pH below 5.6. Smog: London (sulphur, winter), Los Angeles (photochemical, summer).
+- Bio-remediation, phytoremediation, EPR (maker pays).
+# Climate change
+- Greenhouse gases: CO2, methane, N2O, CFC, HFC, SF6, ozone, water vapour. Warming power over 100 years: CO2 1, methane about 28, N2O about 265.
+- Year 2024 was the first above 1.5 °C over 1850–1900.
+# Agreements in time order
+| Year | Agreement
+| 1971 | Ramsar: wetlands
+| 1972 | Stockholm; UNEP
+| 1973 | CITES: trade in species
+| 1985, 1987 | Vienna; Montreal Protocol: ozone
+| 1992 | Rio: UNFCCC, CBD, Agenda 21; UNCCD 1994
+| 1997 | Kyoto Protocol: binding for rich countries
+| 2000 | Cartagena: biosafety
+| 2010 | Nagoya: benefit sharing
+| 2015 | Paris: well below 2 °C, try 1.5 °C; NDC
+| 2016 | Kigali: cut HFC
+| 2021 | Glasgow COP26: phase-down of coal
+| 2022 | Sharm el-Sheikh: loss and damage fund; Kunming–Montreal: 30 by 30
+| 2023 | Dubai COP28: first global stocktake; move away from fossil fuels
+| 2024 | Baku COP29: 300 billion dollars a year by 2035
+| 2025 | Belém COP30
+| 2026 | Antalya COP31, 9–22 November: ended with no cover decision
+- Other treaties: Basel (waste), Rotterdam (chemical trade), Stockholm (long-life poisons), Minamata (mercury).
+# India
+- Panchamrit at COP26: net zero by 2070; 500 GW non-fossil by 2030; intensity cut 45% by 2030.
+- National Action Plan on Climate Change 2008: 8 missions. International Solar Alliance (Gurugram), CDRI, Mission LiFE, Green Hydrogen Mission.
+- Carbon Credit Trading Scheme 2023.
+! Montreal Protocol = ozone. Kyoto and Paris = climate. Nagoya = benefit sharing. Cartagena = biosafety.
+? The Montreal Protocol deals with: :: Climate | *Ozone layer | Wetlands | Mercury :: Kigali change added HFCs.
+? A high BOD tells us that water is: :: Clean | *Polluted by organic waste | Salty | Radioactive :: Microbes use much oxygen.
+? The Kali Bein river was cleaned by the effort of: :: Bhagat Puran Singh | *Sant Balbir Singh Seechewal | Sunderlal Bahuguna | Rajendra Singh :: At Sultanpur Lodhi.
+? India's net-zero year is: :: 2047 | 2050 | 2060 | *2070 :: Announced at Glasgow, 2021.
+? Match: which is wrong? :: Ramsar – wetlands | CITES – wildlife trade | Minamata – mercury | *Nagoya – ozone :: Nagoya is about sharing benefits of genetic resources.
+? Which gas from paddy fields adds to warming? :: Sulphur dioxide | *Methane | Argon | Neon :: From rotting under water.
+% Stubble burning: suggest a lasting solution. (250 words) :: Cause: 2009 water law moved sowing; 20–25 day gap; combine harvester; high-silica straw; low profit. ;; Harm: PM2.5, soil life, road accidents, share in Delhi smog in peak days. ;; Done: machines at subsidy, custom hiring, fines, Commission for Air Quality Management. ;; Trend: counted fire events have dropped; late-day fires may escape satellites. ;; Lasting: short-time varieties, other crops, straw market (CBG, pellets, packing), direct payment for not burning, co-operatives, machine sharing. ;; Conclusion: straw must earn more than it costs.
+
+@ env-law | Environment | Environment laws, protected areas and disasters | Acts, parks, Ramsar, disaster management
+# Laws
+| Year | Law
+| 1972 | Wild Life (Protection) Act; new schedules 2022
+| 1974 | Water Act; CPCB. Changed 2024
+| 1980 | Forest Conservation Act, now Van (Sanrakshan Evam Samvardhan) Adhiniyam 2023
+| 1981 | Air Act
+| 1986 | Environment (Protection) Act, after Bhopal
+| 2002 | Biological Diversity Act; changed 2023
+| 2006 | Forest Rights Act
+| 2010 | National Green Tribunal
+- EIA Notification 2006. Principles: polluter pays, precaution, public trust.
+# Protected areas
+- Project Tiger 1973 (Corbett first); Tiger census 2022: 3,682. Project Elephant 1992. Project Dolphin 2020. Cheetah: Kuno, 2022.
+- National park: strict, by State law; sanctuary: some use allowed; biosphere: core, buffer, transition. 18 biosphere reserves; first Nilgiri 1986.
+- Ramsar sites of India: 103 (November 2026). Most: Tamil Nadu 20. Punjab 6. First: Chilika and Keoladeo.
+| Park | State
+| Kaziranga | Assam
+| Gir | Gujarat
+| Keibul Lamjao | Manipur
+| Hemis | Ladakh, largest
+| Ranthambore | Rajasthan
+| Periyar | Keralam
+# Movements
+Bishnoi (Amrita Devi, Khejarli 1730), Chipko 1973, Silent Valley, Appiko 1983, Narmada.
+# Disaster management
+- Act 2005: NDMA (PM), SDMA (CM), DDMA (Deputy Commissioner). NDRF. Changed in 2025.
+- Cycle: before (reduce, prepare), during (rescue), after (relief, rebuild better).
+- Sendai Framework 2015–30: 4 priorities, 7 targets.
+| Disaster | Steps
+| Flood | Clean drains, embankments, warning, no building on river land
+| Heatwave | Heat plan, water, work hours
+| Earthquake | Codes, drills
+| Industrial | Off-site plan (Bhopal 1984; Ludhiana gas leak 2023)
+- Punjab floods: 1988, 1993, 2019, 2023, 2025.
+! NDMA head: Prime Minister. SDMA head: Chief Minister. DDMA head: Deputy Commissioner.
+? The Environment (Protection) Act was passed in: :: 1972 | 1981 | *1986 | 2002 :: After the Bhopal gas tragedy.
+? The chair of the District Disaster Management Authority is the: :: SSP | *Deputy Commissioner | MLA | Zila Parishad chair :: With the Zila Parishad chair as co-chair.
+? Keibul Lamjao, the floating national park, is in: :: Assam | *Manipur | Odisha | Mizoram :: On Loktak lake; sangai deer.
+? The Sendai Framework is about: :: Trade | *Disaster risk | Ozone | Whales :: 2015 to 2030.
+? The first biosphere reserve in India was: :: Nanda Devi | Sundarbans | *Nilgiri | Pachmarhi :: 1986.
+% Punjab faced heavy floods in 2025. Prepare a flood plan as Deputy Commissioner. (250 words) :: Before June: map low villages; clean drains and Dhussi bundhs; boats, sandbags, medicine; list of old, sick, pregnant; drills; talk with dams (BBMB) and army. ;; Warning: phone, gurdwara loudspeakers. ;; During: control room; NDRF; shelters with women's space; langar with NGOs; animal camps; rumour check. ;; After: clean water, disease watch, survey of crops with photos, quick direct payment, sand removal, school reopening. ;; Long term: free the river land, wetlands as sponge, dam rule review. ;; Conclusion: good plans in May save lives in August.
+
+@ sci-physics | Science and Technology | Physics for everyday life | Motion, energy, light, sound, electricity
+# Units
+Force newton, energy joule, power watt, pressure pascal, frequency hertz, current ampere, resistance ohm, charge coulomb, radioactivity becquerel. 7 SI base units: metre, kilogram, second, ampere, kelvin, mole, candela.
+# Motion and force
+- Newton 1: things stay as they are (jerk in a bus). Newton 2: F = ma. Newton 3: equal and opposite (rocket).
+- Weight = mg. On the Moon it is one-sixth. Mass does not change.
+- Escape speed of Earth 11.2 km/s. Geostationary orbit 35,786 km.
+- Pressure = force ÷ area. Archimedes: lost weight = weight of liquid moved. Pascal: hydraulic lift. Bernoulli: aeroplane wing.
+- Surface tension: round drops. Capillary: water in soil and wick. Viscosity: honey.
+# Heat
+Conduction, convection, radiation. Water is densest at 4 °C. Pressure cooker: higher boiling point. Black takes in heat; shiny sends it back.
+# Light
+| Effect | Example
+| Reflection | Mirror. Concave: shaving, headlight. Convex: rear view
+| Refraction | Bent pencil, twinkling stars
+| Total internal reflection | Diamond, optical fibre, mirage
+| Dispersion | Rainbow
+| Scattering | Blue sky, red sunset
+- Eye defects: myopia → concave lens; hypermetropia → convex; presbyopia → bifocal.
+- Speed of light 3 × 10^8 m/s. Red has the longest wavelength.
+# Sound
+Needs a medium; fastest in solids. 20 Hz–20,000 Hz can be heard. Ultrasound: SONAR, scan. Doppler effect: siren.
+# Electricity and magnetism
+V = IR. Power = VI. 1 unit = 1 kWh. Fuse: low melting point. Transformer works on AC. LED saves power. Generator: motion to current; motor: current to motion.
+# Atom
+Fission: reactor, atom bomb. Fusion: Sun, hydrogen bomb. Moderator: heavy water, graphite. Control rod: cadmium, boron. Carbon-14: age of old things. Cobalt-60: cancer.
+! A geyser of 2 kW used 3 hours = 6 units.
+? A 1,000 W heater runs 5 hours a day for 30 days. Units used: :: 15 | 50 | *150 | 500 :: 1 kW × 5 × 30 = 150 kWh.
+? Optical fibre works on: :: Refraction | *Total internal reflection | Scattering | Dispersion :: Light stays inside.
+? A driver's rear-view mirror is: :: Plane | Concave | *Convex | Cylindrical :: It shows a wider area.
+? The control rods of a reactor are made of: :: Uranium | Graphite | *Cadmium or boron | Heavy water :: They take in neutrons.
+? Myopia is corrected with: :: *Concave lens | Convex lens | Bifocal lens | Cylindrical lens :: The person cannot see far things.
+? Sound travels fastest in: :: Vacuum | Air | Water | *Steel :: Particles are close together.
+% Explain the science behind LED, induction cooktop and optical fibre, and their public value. (150 words) :: LED: light from a semiconductor; low heat; UJALA scheme. ;; Induction: changing magnetic field heats the pot; no smoke. ;; Fibre: total internal reflection; BharatNet to villages. ;; Value: less power, cleaner air, equal access. ;; Conclusion: small science gives big public savings.
+
+@ sci-chem | Science and Technology | Chemistry for everyday life | Matter, acids, metals, common chemicals
+# Matter and atom
+- States: solid, liquid, gas, plasma, Bose–Einstein condensate. Sublimation: camphor, dry ice.
+- Atom: proton, neutron, electron. Isotope: same protons. Isobar: same mass.
+- Mixtures: distillation, chromatography, centrifuge (cream).
+# Acids and bases
+| Thing | Acid or base inside
+| Lemon | Citric
+| Vinegar | Acetic
+| Curd | Lactic
+| Ant sting | Formic
+| Tamarind | Tartaric
+| Stomach | Hydrochloric
+| Soap | Sodium hydroxide salts
+- pH: 7 neutral; blood 7.4; below 7 acid. Antacid: magnesium hydroxide.
+# Common names
+| Name | Formula or use
+| Washing soda | Na2CO3·10H2O
+| Baking soda | NaHCO3
+| Bleaching powder | CaOCl2
+| Plaster of Paris | CaSO4·½H2O
+| Gypsum | CaSO4·2H2O
+| Slaked lime | Ca(OH)2
+| Dry ice | Solid CO2
+| Laughing gas | N2O
+| Marsh gas | CH4
+# Metals
+- Rust needs water and oxygen; stop by paint, zinc coat (galvanising).
+| Alloy | Made of
+| Brass | Copper + zinc
+| Bronze | Copper + tin
+| Stainless steel | Iron + chromium + nickel
+| Solder | Lead + tin
+- Thatheras of Jandiala Guru use brass and copper.
+# Carbon and fuels
+Allotropes: diamond, graphite, fullerene, graphene. LPG: propane, butane; smell from ethyl mercaptan. CNG: methane. Biogas: methane + CO2. Ethanol blend: E20 reached in 2025.
+# Farm chemicals
+Urea 46% N. DAP 18-46-0. Nano urea (IFFCO). NPK best ratio 4:2:1; Punjab uses far more nitrogen. Bordeaux mix: fungicide.
+# Health chemicals
+Aspirin (pain), penicillin (Fleming), chlorine (clean water), iodine salt (goitre).
+! Baking soda = bicarbonate. Washing soda = carbonate.
+? Brass is made of copper and: :: Tin | *Zinc | Nickel | Lead :: Copper + tin is bronze.
+? The smell of LPG comes from: :: Methane | Butane | *Ethyl mercaptan | Propane :: Added to warn of leaks.
+? Which is the chemical name of baking soda? :: Sodium carbonate | *Sodium bicarbonate | Calcium sulphate | Sodium chloride :: NaHCO3.
+? Curd has: :: Citric acid | Tartaric acid | *Lactic acid | Oxalic acid :: Made by Lactobacillus.
+? Rusting of iron needs: :: Only oxygen | Only water | *Both oxygen and water | Nitrogen :: Salt makes it faster.
+% Over-use of urea in Punjab: effects and answers. (150 words) :: Why: cheap price, habit, wheat–paddy. ;; Effects: soil out of balance, nitrate in water, N2O gas, pests, cost to budget. ;; Answers: soil card doses, leaf colour chart, neem coat, green manure, pulses, price reform with cash help. ;; Conclusion: feed the soil, not only the crop.
+
+@ sci-bio | Science and Technology | Biology, health and disease | Cell, body, nutrition, disease
+# Cell
+Robert Hooke 1665. Mitochondria: energy. Ribosome: protein. Lysosome: suicide bag. Chloroplast: only plants. DNA: Watson and Crick 1953. Humans have 46 chromosomes. Har Gobind Khorana, born in Raipur village (Punjab before Partition), won the Nobel Prize 1968 for the genetic code.
+# Human body
+| System | Facts
+| Digestion | Liver: largest gland, bile. Pancreas: insulin. Small intestine: food taken in
+| Blood | Red cells: oxygen, 120 days. White: defence. Platelets: clot
+| Groups | O negative gives to all; AB positive takes from all. Rh factor
+| Heart | 4 chambers; normal BP 120/80; pacemaker SA node
+| Kidney | Nephron
+| Brain | Cerebrum: thought. Cerebellum: balance. Medulla: breath
+| Glands | Pituitary: master. Thyroid: iodine. Adrenal: fear
+| Bones | 206; femur longest; stapes smallest
+# Vitamins
+| Vitamin | Lack causes
+| A | Night blindness
+| B1 | Beriberi
+| B3 | Pellagra
+| B12, folic acid | Anaemia
+| C | Scurvy
+| D | Rickets
+| E | Weak fertility
+| K | No clotting
+Iron: anaemia. Protein: kwashiorkor. All food: marasmus.
+# Diseases
+| Cause | Diseases
+| Virus | Dengue, HIV, polio, rabies, hepatitis B, COVID-19, measles
+| Bacteria | TB, typhoid, cholera, leprosy, tetanus
+| Protozoa | Malaria (female Anopheles), kala-azar, amoebic dysentery
+| Fungus | Ringworm
+| Worm | Filaria
+- Not spread: diabetes, cancer, heart. By genes: haemophilia, thalassaemia, sickle cell.
+- Vaccines: BCG (TB), DPT, OPV. Jenner: smallpox. mRNA vaccine: teaches cells to make a harmless protein.
+- Antibiotics act on bacteria, not on viruses. Wrong use → resistance (AMR).
+# Public health in India
+National Health Policy 2017; NTEP for TB; Mission Indradhanush; Ayushman Bharat; Article 47; Mental Healthcare Act 2017. HPV vaccine drive for girls.
+# Plants
+Photosynthesis; auxin; gibberellin; ethylene ripens fruit. Mendel: peas.
+! Dengue spreads by Aedes, which bites by day. Malaria spreads by female Anopheles.
+? Which is caused by a virus? :: Typhoid | Cholera | *Dengue | Tuberculosis :: The others are bacterial.
+? Lack of Vitamin C causes: :: Rickets | *Scurvy | Beriberi | Pellagra :: Lemon and amla help.
+? Insulin is made in the: :: Liver | Kidney | *Pancreas | Thyroid :: By beta cells.
+? Har Gobind Khorana won the Nobel Prize for work on: :: Cell theory | *Genetic code | Penicillin | Insulin :: 1968, with Nirenberg and Holley.
+? Antibiotics do not work against: :: Bacteria | *Viruses | Both | Neither :: So they do not cure a common cold.
+? Universal blood donor (red cells) is: :: A positive | AB positive | *O negative | B negative :: It has no A, B or Rh antigens.
+% Lifestyle diseases are rising in Punjab. What should the State do? (150 words) :: Facts: high rates of obesity, blood pressure, diabetes in surveys (NFHS-5, ICMR). ;; Why: rich food, less farm labour, alcohol, stress, chemicals. ;; Steps: yearly test at 30+, clinics with free medicine, food labels, school sports, village walks, salt and sugar advice, cancer screening in Malwa. ;; Conclusion: prevention is cheaper than hospitals.
+
+@ sci-tech | Science and Technology | Space, IT, biotech, defence and new technology | ISRO, AI, gene tools, missiles
+# Space
+| Mission | Year | Point
+| Aryabhata | 1975 | First satellite
+| Rohini by SLV-3 | 1980 | Own launch
+| Chandrayaan-1 | 2008 | Water signs
+| Mangalyaan | 2013–14 | Mars at first try
+| Chandrayaan-3 | 23 August 2023 | First near lunar south pole; National Space Day
+| Aditya-L1 | 2 September 2023 | Sun
+| SpaDeX | January 2025 | Docking; India 4th
+| NISAR | 30 July 2025 | NASA–ISRO radar
+| Shubhanshu Shukla | June–July 2025 | First Indian on the ISS
+| Gaganyaan G1 | Not flown yet | Government told Parliament on 23 December 2026: target early 2027
+- Rockets: PSLV, GSLV, LVM3, SSLV. IN-SPACe (private firms). NavIC. Vikram Sarabhai: father of Indian space work; Satish Dhawan studied in Lahore (Punjab).
+- Orbits: low (to 2,000 km), polar, geostationary.
+# Computers and IT
+- Hardware, software; RAM (goes when power is off), ROM. Bit, byte. IPv4, IPv6.
+- AI: machine learning, deep learning, large language models. IndiaAI Mission 2024.
+- Blockchain, cloud, Internet of Things, quantum computing (qubit; National Quantum Mission 2023), 5G, semiconductor mission; SCL Mohali (Punjab) makes chips.
+- Cyber: phishing, ransomware, deepfake. CERT-In. IT Act 2000. DPDP Act 2023 (rules November 2025). Helpline 1930.
+# Biotechnology
+| Tool | Use
+| Recombinant DNA | Insulin
+| Bt cotton | Only GM crop grown in India by law, 2002. Punjab: whitefly 2015, pink bollworm
+| CRISPR-Cas9 | Gene editing; Nobel 2020; two edited rice types in 2025
+| Stem cells | Repair
+| Cloning | Dolly 1996; NDRI Karnal buffalo
+| DNA test | Crime, family
+# Nanotechnology
+1–100 nm. Drug delivery, nano urea, water filter.
+# Defence
+| Item | Kind
+| Prithvi, Agni | Surface to surface
+| Akash, Trishul | Surface to air
+| Nag | Anti-tank
+| BrahMos | Cruise; India–Russia
+| INS Vikrant | Indian carrier, 2022
+| Tejas | Light fighter
+| S-400 | Air defence, bought from Russia
+- Kalam: missile man. DRDO 1958.
+# Scientists of the region
+Yash Pal, Ruchi Ram Sahni, Birbal Sahni, Har Gobind Khorana, Satish Dhawan, Narinder Singh Kapany (fibre optics, born at Moga).
+! Narinder Singh Kapany, father of fibre optics, was born at Moga, Punjab. National Space Day is 23 August.
+? National Space Day is on: :: 15 August | *23 August | 2 September | 28 February :: 28 February is National Science Day.
+? The "father of fibre optics" from Moga is: :: Yash Pal | *Narinder Singh Kapany | Birbal Sahni | Satish Dhawan :: Padma Vibhushan 2021, after his death.
+? The Semi-Conductor Laboratory is in: :: Bengaluru | Hyderabad | *Mohali | Pune :: SAS Nagar, Punjab.
+? CRISPR-Cas9 is used for: :: Making chips | *Editing genes | Cleaning water | Launching rockets :: It cuts DNA at a chosen place.
+? Which is a cruise missile? :: Agni-V | Prithvi | *BrahMos | Akash :: Named from Brahmaputra and Moskva.
+? Consider these statements.\n1. SpaDeX tested docking in space.\n2. Aditya-L1 studies the Moon.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: Aditya-L1 studies the Sun.
+% How can AI help farmers and officers in Punjab? Mention dangers. (250 words) :: Farm: pest photo advice in Punjabi, water timing, yield forecast, price alerts. ;; Office: grievance sorting, land record checks, tax fraud signals, traffic. ;; Health: TB and cancer screening. ;; Dangers: bias, job loss, privacy, false images, over-trust. ;; Rules: human final decision, open data, Punjabi language data, DPDP Act, staff training. ;; Conclusion: AI should help judgement, not replace it.

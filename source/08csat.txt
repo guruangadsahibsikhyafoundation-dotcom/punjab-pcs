@@ -1,0 +1,182 @@
+@ cs-number | CSAT | Numbers, LCM, HCF, percentage, ratio, average | Formulas and solved questions
+# Number system
+- 1 is neither prime nor composite. 2 is the only even prime. There are 25 primes up to 100.
+| Divide by | Test
+| 3 | Sum of digits divisible by 3
+| 4 | Last two digits by 4
+| 6 | By 2 and 3
+| 8 | Last three digits by 8
+| 9 | Sum of digits by 9
+| 11 | Sum of odd places − sum of even places = 0 or multiple of 11
+- Sum of 1 to n = n(n+1)/2. Sum of squares = n(n+1)(2n+1)/6.
+- Unit digit of powers repeats in 4: for 7: 7, 9, 3, 1.
+Solved: Unit digit of 7^95. 95 ÷ 4 leaves 3. Third in 7, 9, 3, 1 is 3. Answer 3.
+# LCM and HCF
+- LCM × HCF = product of two numbers.
+- "Ring together / meet again" → LCM. "Largest size / greatest number that divides" → HCF.
+Solved: Bells ring every 12, 18 and 24 minutes. LCM = 72. They ring together again after 72 minutes.
+Solved: Least number that leaves 3 when divided by 5, 6, 8. LCM = 120. Answer 123.
+# Percentage
+- x% of y = y% of x. Up a% then b%: a + b + ab/100.
+- If price rises r%, cut use by r/(100 + r) × 100 to keep the cost same.
+Solved: Price rises 25%. Cut use by 25/125 × 100 = 20%.
+Solved: Salary +20% then −20%: 20 − 20 − 4 = −4%. Loss of 4%.
+| Fraction | Percent
+| 1/3 | 33.33
+| 1/6 | 16.67
+| 1/7 | 14.28
+| 1/8 | 12.5
+| 1/9 | 11.11
+| 1/12 | 8.33
+# Ratio and mixture
+- a:b = 2:3, b:c = 4:5 → a:b:c = 8:12:15.
+- Alligation: cheap : dear = (dear price − mean) : (mean − cheap price).
+Solved: Rice at ₹30 and ₹40 mixed to get ₹34. Ratio = (40 − 34):(34 − 30) = 6:4 = 3:2.
+# Average
+- New value = change in average × new count + old average.
+Solved: Average age of 24 students is 15. With the teacher it is 16. Teacher = 15 + 25 × 1 = 40.
+# Ages
+Solved: Father is 4 times his son. After 20 years he is twice. 4x + 20 = 2(x + 20) → x = 10. Father 40.
+! In "up x% then down x%" there is always a loss of x²/100 percent.
+? What is the unit digit of 3^50? :: 1 | 3 | 7 | *9 :: Cycle 3, 9, 7, 1. 50 ÷ 4 leaves 2. Second is 9.
+? The HCF of two numbers is 12 and the LCM is 360. One number is 60. The other is: :: 48 | *72 | 84 | 96 :: 12 × 360 ÷ 60 = 72.
+? A number is increased by 10% and then by 20%. Total rise: :: 30% | 31% | *32% | 33% :: 10 + 20 + 2 = 32.
+? A gets 20% more than B. B gets how much percent less than A? :: 20% | *16.67% | 25% | 15% :: 20/120 × 100 = 16.67.
+? ₹1,350 is shared in the ratio 2:3:4. The largest share is: :: ₹300 | ₹450 | *₹600 | ₹675 :: 1350 ÷ 9 = 150. 150 × 4 = 600.
+? The average of 5 numbers is 20. A sixth number 32 is added. New average: :: 21 | *22 | 24 | 26 :: (100 + 32) ÷ 6 = 22.
+? The least number divisible by 15, 20 and 36 is: :: 120 | *180 | 240 | 360 :: 15 = 3×5, 20 = 4×5, 36 = 4×9. LCM = 4 × 9 × 5 = 180.
+? In a village 60% are farmers. Of the farmers 30% are women. If women farmers are 540, the population is: :: 2,000 | 2,700 | *3,000 | 3,600 :: 0.6 × 0.3 = 0.18. 540 ÷ 0.18 = 3,000.
+? Milk and water are 4:1 in 40 litres. How much water makes it 2:1? :: 4 L | 6 L | *8 L | 10 L :: Milk 32, water 8. Needed water 16. Add 8.
+? Which number is divisible by 11? :: 12345 | *86416 | 52314 | 70521 :: 8+4+6 = 18 and 6+1 = 7. 18 − 7 = 11.
+
+@ cs-arith | CSAT | Profit, interest, work, speed, area | Formulas and solved questions
+# Profit and loss
+- Profit % = profit ÷ cost × 100. SP = CP × (100 + P)/100. Discount is on marked price.
+- Two equal selling prices, one +x% and one −x%: loss of x²/100%.
+Solved: Marked 40% above cost, discount 20%. 100 → 140 → 112. Profit 12%.
+Solved: A cheat uses 900 g for 1 kg at cost price. Profit = 100/900 × 100 = 11.11%.
+# Interest
+- Simple = PRT/100. Compound amount = P(1 + R/100)^n.
+- CI − SI for 2 years = P(R/100)². 
+Solved: ₹10,000 at 10% for 2 years. SI 2,000. CI 2,100. Gap 100.
+# Time and work
+- A in a days, B in b days: together ab/(a + b).
+- M1 D1 H1 ÷ W1 = M2 D2 H2 ÷ W2.
+Solved: A 12 days, B 24 days. 12×24/36 = 8 days.
+Solved: 15 men do a work in 20 days. 25 men: 300/25 = 12 days.
+- Pipes: filling +, emptying −.
+# Speed
+- km/h to m/s: × 5/18. Average speed for equal distance: 2xy/(x + y).
+- Train passes a pole: own length. Passes a platform: own + platform length.
+Solved: 150 m train at 54 km/h passes a pole. 54 × 5/18 = 15 m/s. 150/15 = 10 s.
+Solved: Goes at 40, returns at 60. Average = 4800/100 = 48 km/h.
+- Boat: down = b + s, up = b − s. b = (down + up)/2.
+# Area and volume
+| Shape | Area or volume
+| Rectangle | l × b
+| Triangle | ½ × base × height
+| Circle | πr²; round 2πr
+| Cylinder | πr²h
+| Cone | ⅓πr²h
+| Sphere | 4/3 πr³; surface 4πr²
+| Cuboid | lbh
+- If side rises 10%, area rises 21%.
+- 1 acre = 4,840 sq yards = 8 kanal. 1 kanal = 20 marla. 1 hectare = 2.47 acres.
+# Counting and chance
+- nPr = n!/(n−r)!; nCr = n!/(r!(n−r)!). Handshakes of n people = n(n−1)/2.
+Solved: 10 people shake hands once each: 45.
+! Average speed is not (40 + 60)/2 = 50. It is 48.
+? Bought for ₹800, sold for ₹920. Profit percent: :: 12% | *15% | 13% | 20% :: 120 ÷ 800 × 100 = 15.
+? A shopkeeper gives 10% and then 20% discount. The single equal discount is: :: 30% | *28% | 25% | 32% :: 0.9 × 0.8 = 0.72. So 28%.
+? Simple interest on ₹5,000 at 8% for 3 years: :: ₹1,000 | *₹1,200 | ₹1,250 | ₹1,500 :: 5000 × 8 × 3 ÷ 100 = 1,200.
+? The gap between CI and SI on ₹8,000 for 2 years at 5% is: :: ₹10 | *₹20 | ₹40 | ₹50 :: 8000 × 0.0025 = 20.
+? A can do a work in 10 days and B in 15 days. Together: :: 5 days | *6 days | 7.5 days | 12.5 days :: 150 ÷ 25 = 6.
+? A pipe fills a tank in 6 hours. A leak empties it in 12 hours. With both open it fills in: :: 9 h | 10 h | *12 h | 18 h :: 1/6 − 1/12 = 1/12.
+? A 200 m train crosses a 300 m platform in 25 s. Speed in km/h: :: 60 | *72 | 80 | 90 :: 500 ÷ 25 = 20 m/s. 20 × 18/5 = 72.
+? A boat goes 12 km/h down and 8 km/h up. Speed of the stream: :: 1 km/h | *2 km/h | 4 km/h | 10 km/h :: (12 − 8)/2 = 2.
+? A field is 60 m by 40 m. A path 2 m wide runs inside along the border. Area of the path: :: 200 sq m | 368 sq m | *384 sq m | 400 sq m :: 2400 − 56 × 36 = 2400 − 2016 = 384.
+? How many teams of 2 can be made from 8 players? :: 16 | *28 | 56 | 64 :: 8 × 7 ÷ 2 = 28.
+
+@ cs-reason | CSAT | Reasoning | Series, codes, direction, blood relation, syllogism, seating
+# Types and methods
+| Type | Method
+| Series | Look at gaps; gaps of gaps; squares, cubes; two mixed series
+| Coding | Write A = 1 to Z = 26. Opposite letters add to 27
+| Direction | Draw. Face north; right is east. Use a² + b² = c²
+| Blood relation | Draw a tree; + for man, − for woman
+| Ranking | Total = left rank + right rank − 1
+| Clock | Angle = 30H − 5.5M (take the positive value)
+| Calendar | Odd days: normal year 1, leap year 2
+| Syllogism | Draw circles; check every possible picture
+| Venn | A or B = A + B − both
+| Seating | Fix the sure person first
+# Solved
+Series: 2, 6, 12, 20, 30, ? Gaps 4, 6, 8, 10, 12. Answer 42.
+Code: CAT = DBU (each +1). DOG = EPH.
+Direction: Walks 3 km north, turns right 4 km. Distance from start = √(9 + 16) = 5 km.
+Rank: Aman is 12th from left and 18th from right. Total = 12 + 18 − 1 = 29.
+Clock: at 3:30, 30×3 − 5.5×30 = 90 − 165 = −75. Angle 75°.
+Blood: "He is the son of my mother's only brother." He is a cousin.
+Syllogism: All cats are animals. Some animals are black. Does "some cats are black" follow? No. The black animals may be others.
+# Statement and assumption
+- Assumption: a hidden thing that must be true. Conclusion: follows fully from the text. Course of action: useful, possible, not extreme.
+! In syllogism use only the given lines. Forget real life.
+? Next in 3, 5, 9, 17, 33, ? :: 49 | 57 | *65 | 66 :: Gaps 2, 4, 8, 16, 32. 33 + 32 = 65.
+? Next in 1, 4, 27, 16, 125, ? :: 25 | *36 | 216 | 49 :: Odd terms are cubes (1, 27, 125). Even terms are squares: 4 = 2², 16 = 4², next 6² = 36.
+? If MANGO is written as NBOHP, then APPLE is: :: BQQKF | *BQQMF | ZOOKD | BRQMF :: Each letter moves one ahead.
+? A walks 6 km east, turns left and walks 8 km. How far is he from the start? :: 2 km | 7 km | *10 km | 14 km :: √(36 + 64) = 10.
+? Angle between the hands at 4:20 is: :: 0° | *10° | 20° | 30° :: 120 − 110 = 10.
+? In a class of 60, 35 like Hindi and 40 like Punjabi. All like at least one. How many like both? :: 10 | *15 | 20 | 25 :: 35 + 40 − 60 = 15.
+? Pointing to a lady, a man says, "She is the daughter of my grandfather's only son." She is his: :: Mother | Aunt | *Sister | Cousin :: Grandfather's only son is his father.
+? All roses are flowers. All flowers are plants.\nI. All roses are plants. II. All plants are roses. :: *Only I follows | Only II follows | Both follow | Neither follows :: The reverse is not true.
+? If 15 August 2026 is a Saturday, 15 August 2027 is a: :: Saturday | *Sunday | Monday | Friday :: No leap day falls between. One odd day.
+? Five friends sit in a row. B is between A and C. D is at the right end. E is next to D. A is at the left end. Who is in the middle? :: A | B | *C | E :: Order: A B C E D.
+
+@ cs-di | CSAT | Data interpretation | Tables, bar, pie, line, with solutions
+# How to do it
+- Read title, unit and year first. Round off when options are far apart.
+- Share = part ÷ total × 100. Growth = change ÷ old × 100. Pie: 1% = 3.6°.
+# Table for practice (sample data): wheat bought in thousand tonnes
+| Mandi | 2022 | 2023 | 2024
+| Khanna | 80 | 100 | 120
+| Moga | 60 | 75 | 90
+| Patiala | 100 | 90 | 108
+| Bathinda | 60 | 60 | 81
+| Total | 300 | 325 | 399
+Solved 1: Growth of Khanna from 2022 to 2024 = 40/80 = 50%.
+Solved 2: Share of Patiala in 2022 = 100/300 = 33.3%.
+Solved 3: Average of Moga = (60 + 75 + 90)/3 = 75.
+Solved 4: Pie angle of Moga in 2022 = 60/300 × 360 = 72°.
+# Growth and points
+From 20% to 25% is a rise of 5 percentage points, but 25 percent.
+! Percentage point and percent are not the same.
+? From the table: growth of Bathinda from 2023 to 2024 is: :: 21% | 25% | 30% | *35% :: 21 ÷ 60 × 100 = 35.
+? From the table: in 2023 which mandi fell against 2022? :: Khanna | Moga | *Patiala | Bathinda :: 100 to 90.
+? From the table: ratio of Khanna to Moga in 2024: :: 3:2 | *4:3 | 5:4 | 6:5 :: 120:90.
+? From the table: total growth from 2022 to 2024 is: :: 30% | *33% | 36% | 39% :: 99 ÷ 300 = 33%.
+? A family's budget pie: food 126°. The share of food is: :: 30% | *35% | 40% | 42% :: 126 ÷ 3.6 = 35.
+? Literacy rose from 60% to 75%. The rise in percent (not points) is: :: 15% | 20% | *25% | 30% :: 15 ÷ 60.
+
+@ cs-verbal | CSAT | Comprehension, communication and decisions | English and Punjabi passages, interpersonal skill
+# How to read a passage
+1. Read the questions first. 2. Read once fully. 3. Mark "but, however, therefore". 4. Answer only from the passage. 5. Drop options with "always, never, only" unless the text says so.
+# Passage 1 (English)
+"Groundwater is a bank account shared by a whole village. Each farmer draws from it alone, yet the balance belongs to all. When power is free, the cost of one more hour of pumping looks like zero. The true cost is paid later, by the next well, which must go deeper. Rules can slow the loss, but only shared records of water use make each farmer see the common balance."
+# Passage 2 (ਪੰਜਾਬੀ)
+"ਪੁਸਤਕ ਚੰਗਾ ਮਿੱਤਰ ਹੈ, ਪਰ ਇਹ ਉਸੇ ਦਾ ਸਾਥ ਦਿੰਦੀ ਹੈ ਜੋ ਇਸਨੂੰ ਖੋਲ੍ਹਦਾ ਹੈ। ਪਿੰਡ ਦੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਕਿਤਾਬਾਂ ਦੀ ਘਾਟ ਨਹੀਂ ਸੀ, ਪਾਠਕਾਂ ਦੀ ਸੀ। ਜਦੋਂ ਅਧਿਆਪਕ ਨੇ ਹਰ ਸ਼ਾਮ ਇੱਕ ਕਹਾਣੀ ਉੱਚੀ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਣੀ ਸ਼ੁਰੂ ਕੀਤੀ, ਤਾਂ ਬੱਚੇ ਆਪ ਕਿਤਾਬਾਂ ਮੰਗਣ ਲੱਗੇ।"
+# Communication
+- Steps: sender → message → channel → receiver → feedback. Noise: any block.
+- 7 Cs: clear, concise, concrete, correct, coherent, complete, courteous.
+- Active listening: eye contact, no cutting in, repeat the main point.
+- Types: verbal, written, body language; upward, downward, sideways, grapevine.
+# Decisions
+Steps: find the problem → facts → options → choose → act → review. Choose the option that saves life, follows law, is fair to weak people and solves the root.
+! Do not use outside knowledge in comprehension. The passage is the only witness.
+? Passage 1: the main idea is that: :: Farmers are careless | *Groundwater is a shared resource and needs shared information | Free power must stop today | Wells are too deep :: The last line gives the answer of the writer.
+? Passage 1: "the true cost is paid later" means: :: Bills come late | *Future users face deeper and costlier water | Banks charge interest | Power is never free :: "The next well must go deeper."
+? Passage 1: what does the writer think of rules? :: They are useless | *They help but are not enough | They are the best answer | They harm farmers :: "Rules can slow the loss, but…"
+? ਪੈਰਾ 2: ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਕਿਸ ਦੀ ਘਾਟ ਸੀ? :: ਕਿਤਾਬਾਂ ਦੀ | *ਪਾਠਕਾਂ ਦੀ | ਅਧਿਆਪਕਾਂ ਦੀ | ਕਮਰਿਆਂ ਦੀ :: "ਪਾਠਕਾਂ ਦੀ ਸੀ" ਸਾਫ਼ ਲਿਖਿਆ ਹੈ।
+? ਪੈਰਾ 2: ਬੱਚੇ ਕਿਤਾਬਾਂ ਕਿਉਂ ਮੰਗਣ ਲੱਗੇ? :: ਇਨਾਮ ਕਰਕੇ | ਡਰ ਕਰਕੇ | *ਕਹਾਣੀਆਂ ਸੁਣ ਕੇ ਰੁਚੀ ਜਾਗੀ | ਇਮਤਿਹਾਨ ਕਰਕੇ :: ਅਧਿਆਪਕ ਨੇ ਉੱਚੀ ਪੜ੍ਹ ਕੇ ਸੁਣਾਇਆ।
+? In a meeting two members argue angrily. As chair you should: :: Shout at both | Support your friend | *Calm them, let each speak in turn and return to the topic | End the meeting for ever :: Fair and useful.
+? A message is not understood because of a noisy road. This block is called: :: Feedback | *Noise | Channel | Encoding :: Any disturbance is noise.
+? News that moves by gossip in an office is: :: Downward | Upward | *Grapevine | Formal :: It is fast but often wrong.

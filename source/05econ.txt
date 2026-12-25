@@ -1,0 +1,261 @@
+@ eco-basic | Economy | Basics and national income | GDP, GNP, sectors, growth
+# Basic words
+- Microeconomics: one person or firm. Macroeconomics: the whole economy.
+- Demand falls when price rises. Supply rises when price rises. They meet at equilibrium price.
+- Opportunity cost: the next best thing given up.
+- Economies: capitalist, socialist, mixed (India).
+# National income
+| Term | Meaning
+| GDP | Value of all final goods and services made inside the country in a year
+| GNP | GDP + net factor income from abroad
+| NDP | GDP − depreciation
+| NNP at factor cost | National income
+| GVA | Output − inputs used. GDP = GVA + taxes on products − subsidies on products
+| Nominal | At current prices
+| Real | At base-year prices
+| GDP deflator | Nominal ÷ real × 100
+- Base year now 2022–23 (new series released on 27 February 2026). It was 2011–12.
+- Three ways to measure: production, income, spending. Spending: C + I + G + (X − M).
+- Made by the National Statistics Office.
+- First estimate in India: Dadabhai Naoroji, 1868. First scientific: V. K. R. V. Rao, 1931–32.
+- Real growth: 2024–25 6.5%; 2025–26 7.4% (first advance estimate, old series).
+# Sectors
+Primary (farm, fish), secondary (industry), tertiary (services). Services give over half of GVA; farming gives about 18% but about 45% of jobs.
+# Growth and development
+- Growth: more output. Development: better life.
+- HDI (UNDP): long life, schooling, income. India was 130th in the 2025 report (check latest). Punjab is above the national average.
+- Other tools: Gini and Lorenz curve (inequality), Multidimensional Poverty Index, Gender Inequality Index, Kuznets curve.
+! GDP counts place. GNP counts people (nationals).
+? GDP + net factor income from abroad = :: NDP | *GNP | GVA | NNP :: Income of Indians abroad is added; that of foreigners here is taken out.
+? The base year of India's new GDP series is: :: 2011–12 | 2017–18 | *2022–23 | 2024–25 :: Released in February 2026.
+? GDP deflator is: :: *Nominal GDP ÷ Real GDP × 100 | Real ÷ Nominal × 100 | GDP − depreciation | CPI ÷ WPI :: It covers all goods and services.
+? The Lorenz curve shows: :: Inflation | *Inequality | Growth | Unemployment :: Gini is calculated from it.
+? Consider: Punjab's young person works in Canada and earns there. This income is part of: :: India's GDP | *Canada's GDP | Both | Neither :: GDP follows place of production.
+% "Growth is necessary but not enough." Discuss for Punjab. (150 words) :: Growth gives money and jobs. ;; Punjab was richest State per head in the 1980s–90s; still above average but fell in rank. ;; Gaps: health in Malwa, drugs, youth jobs, water, gender. ;; Need: quality schools, clean water, skilled work, crop change. ;; Conclusion: count well-being, not only output.
+
+@ eco-money | Economy | Money, banking and inflation | RBI, policy rates, NPA, CPI
+# Money
+- Functions: exchange, measure, store, later payment.
+- M1 = cash with public + demand deposits. M3 = M1 + time deposits (broad money).
+- ₹1 note is issued by the Government; other notes by the RBI.
+- e₹: RBI's digital currency, pilot 2022.
+# RBI
+- Set up 1 April 1935 (Hilton Young Commission). Nationalised 1949. Act of 1934.
+- Work: issues notes, banker to Government and banks, lender of last resort, controls credit, keeps forex.
+# Monetary policy
+| Tool | To cut inflation
+| Repo rate (RBI lends) | Raise
+| Reverse repo, SDF (RBI takes money) | Raise
+| CRR (cash with RBI) | Raise
+| SLR (gold, cash, bonds with bank) | Raise
+| Open market operations | Sell bonds
+- Monetary Policy Committee: 6 members, 3 from RBI; Governor has a casting vote. Meets at least 4 times a year.
+- Target: CPI 4% ± 2%, kept till 31 March 2031.
+- Repo rate was cut to 5.25% in December 2025. Check the latest rate.
+# Banks
+- Nationalised: 14 in 1969, 6 in 1980. Narasimham Committees 1991, 1998.
+- Types: commercial, co-operative, regional rural (1975), small finance, payments banks (no loans; deposit limit ₹2 lakh).
+- NABARD 1982 (Shivaraman). SIDBI 1990. MUDRA 2015. EXIM Bank 1982.
+- Priority sector: 40% of loans. Farming 18%.
+- NPA: no payment for more than 90 days. Tools: SARFAESI 2002, IBC 2016, NARCL (bad bank).
+- Deposit insurance: up to ₹5 lakh (DICGC).
+- Basel III: capital, supervision, open data.
+- UPI: NPCI, 2016. Jan Dhan: 2014.
+# Money market and capital market
+Money market: up to 1 year (T-bills, call money, commercial paper). Capital market: long (shares, bonds). SEBI: 1988, statutory 1992.
+# Inflation
+| Kind | Cause
+| Demand-pull | Too much demand
+| Cost-push | Costlier inputs
+| Core | Without food and fuel
+| Stagflation | Prices up, growth low
+| Deflation | Prices fall
+| Disinflation | Inflation slows
+- CPI: by NSO; base 2024 now; food and beverages weight 36.75% (was 45.9%). WPI: by the Office of Economic Adviser; no services; base 2022–23 now.
+! CPI is by the NSO (MoSPI). WPI is by the Economic Adviser in DPIIT. RBI follows CPI.
+? If the RBI wants to cut inflation, it will: :: Lower the repo rate | Buy bonds | *Raise the CRR | Lower the SLR :: More money stays with the RBI.
+? The new CPI series has the base year: :: 2012 | 2020 | 2022–23 | *2024 :: Released on 12 February 2026.
+? A loan becomes an NPA when payment is late by more than: :: 30 days | 60 days | *90 days | 180 days :: For farm loans it is linked to crop seasons.
+? Which cannot give loans? :: Small finance bank | Regional rural bank | *Payments bank | Co-operative bank :: It can take deposits up to ₹2 lakh.
+? The inflation target of India till March 2031 is: :: 2% ± 2% | *4% ± 2% | 5% ± 1% | 6% ± 2% :: Renewed by a notification of 25 March 2026.
+? Which index does NOT include services? :: CPI | *WPI | GDP deflator | All include :: WPI covers goods only.
+% How does inflation targeting work in India? Has it helped? (150 words) :: Law: RBI Act change 2016; target set by Government with RBI every 5 years. ;; Body: MPC. ;; Gains: lower average inflation, clear rules. ;; Limits: food and oil shocks; rate changes reach borrowers slowly. ;; New CPI has a smaller food weight. ;; Conclusion: keep the target, fix food supply.
+
+@ eco-fiscal | Economy | Budget, tax and fiscal policy | Deficits, GST, direct tax, Finance Commission
+# Parts of the budget
+| Part | Examples
+| Revenue receipts | Tax, dividend, fees
+| Capital receipts | Loans, disinvestment, loan recovery
+| Revenue spending | Salary, interest, subsidy
+| Capital spending | Roads, machines, loans given
+# Deficits
+| Deficit | Formula
+| Revenue | Revenue spending − revenue receipts
+| Effective revenue | Revenue deficit − grants for capital assets
+| Fiscal | Total spending − receipts except borrowing
+| Primary | Fiscal deficit − interest
+- FRBM Act 2003. N. K. Singh Committee 2017: debt goal 60% of GDP (Centre 40, States 20). The Centre now follows a falling debt-to-GDP path.
+- Crowding out: Government borrows much, private loans become dear.
+# Taxes
+| Direct | Indirect
+| Income tax, corporate tax, capital gains | GST, customs, excise on fuel and tobacco
+- Progressive tax: rate rises with income. Regressive: weighs more on the poor. Laffer curve: very high rates cut revenue.
+- Income-tax Act 2025 in force from 1 April 2026; uses "tax year". Under the new regime, income up to ₹12 lakh has no tax through rebate (Budget 2025).
+# GST
+- 1 July 2017, 101st Amendment. Destination tax. CGST, SGST, IGST.
+- From 22 September 2025: main rates 5% and 18%, and 40% for luxury and harmful goods.
+- Outside GST: petrol, diesel, crude, natural gas, ATF; alcohol for drinking.
+- Punjab lost the purchase tax on grain when GST came. Compensation ended in June 2022.
+# Kinds of budget
+Zero-based, performance, outcome, gender (India 2005–06).
+# Subsidy and State finance
+Merit goods, public goods. Punjab: power subsidy above ₹15,000 crore. 16th Finance Commission raised Punjab's share to 1.996% (from 1.807%).
+! Primary deficit = fiscal deficit − interest. Zero primary deficit means loans are used only to pay interest.
+? If the fiscal deficit is ₹100 and interest is ₹70, the primary deficit is: :: ₹170 | *₹30 | ₹70 | ₹100 :: 100 − 70 = 30.
+? Which is a capital receipt? :: Income tax | Dividend | *Disinvestment money | Fees :: It cuts the Government's assets.
+? Which is outside GST at present? :: Cement | Mobile phones | *Diesel | Restaurants :: Five fuels and drinking alcohol are outside.
+? GST is a: :: Origin-based tax | *Destination-based tax | Direct tax | Wealth tax :: The State where it is used gets the money.
+? Punjab's share in central taxes under the 16th Finance Commission: :: Fell sharply | Stayed equal | *Rose to about 2% | Became zero :: From 1.807% to 1.996%.
+% Suggest a plan to bring Punjab's finances back to health. (250 words) :: Problem: debt about 45% of GSDP; 72% of revenue goes to pay, pension, interest; power subsidy. ;; Causes: old debt, low growth, slow own taxes, wide free schemes, border costs. ;; Income steps: GST compliance, property and excise reform, mining, land use, power theft cut. ;; Spending steps: direct subsidy to needy farmers, meter with cash back, merge schemes, outcome checks. ;; Growth steps: food processing, MSME, IT at Mohali, tourism. ;; Centre: refinance help, border package. ;; Conclusion: slow, fair and steady repair.
+
+@ eco-external | Economy | Trade and world economy | BoP, exchange rate, IMF, WTO
+# Balance of Payments
+- Current account: goods, services, income, transfers (remittance). Capital account: FDI, FPI, loans.
+- FDI: long stay, control. FPI: shares, can leave fast. FDI limit examples: insurance 100% (2025 law), defence 74% automatic.
+- India gets the world's largest remittances.
+- Forex reserve: foreign currency assets, gold, SDR, IMF position.
+# Exchange rate
+- Fixed, floating, managed float (India). Depreciation: market makes the rupee cheaper. Devaluation: Government does it (1949, 1966, 1991).
+- A weak rupee helps exports and makes imports dear.
+- NEER, REER. Full convertibility on current account (1994); partial on capital account (Tarapore Committees).
+# World bodies
+| Body | Place | Point
+| IMF | Washington, 1944–45 | BoP help; SDR; World Economic Outlook
+| World Bank | Washington | IBRD, IDA, IFC, MIGA, ICSID. India is not in ICSID
+| WTO | Geneva, 1995 | Trade rules; boxes: green, blue, amber; peace clause 2013
+| ADB | Manila, 1966 |
+| AIIB | Beijing, 2016 |
+| NDB (BRICS) | Shanghai, 2015 |
+- WTO agreements: TRIPS, TRIMS, GATS, AoA, SPS.
+# India's trade pacts
+UAE CEPA 2022, Australia ECTA 2022, EFTA pact (in force 1 October 2025), UK CETA (signed July 2025), EU FTA (signed 16 December 2026).
+# 1991 reforms
+Crisis: forex for only two weeks. LPG: liberalisation, privatisation, globalisation. P. V. Narasimha Rao, Manmohan Singh. Rupee devalued; licence raj cut.
+! Remittances are in the current account. FDI is in the capital account.
+? Money sent home by Punjabis in Canada is counted in: :: Capital account | *Current account | Fiscal account | Not counted :: As transfers.
+? Which World Bank arm gives soft loans to poor countries? :: IBRD | *IDA | IFC | MIGA :: IDA = International Development Association.
+? Devaluation of the rupee makes: :: Imports cheaper | *Exports cheaper for foreigners | No change | Forex fall at once :: So exports may rise.
+? The office of the New Development Bank is in: :: Beijing | New Delhi | *Shanghai | Moscow :: BRICS bank.
+? MSP support for food crops is argued in WTO under: :: TRIPS | GATS | *Agreement on Agriculture | TRIMS :: It is an amber box item with a 10% limit; the peace clause protects India.
+% What did the reforms of 1991 change, and what is still undone? (150 words) :: Crisis: BoP, gold pledge, high deficit. ;; Change: licence end, lower duty, FDI, banks, stock market. ;; Gains: growth, services, less poverty. ;; Undone: farm markets, land, courts, factories, jobs. ;; Punjab: farm State gained less; needs agri-business. ;; Conclusion: next step is reform for jobs.
+
+@ eco-sectors | Economy | Agriculture, industry and infrastructure | MSP, food security, MSME, power, roads
+# Agriculture
+- MSP: announced for 22 crops + FRP for sugarcane. CACP advises; the Cabinet Committee on Economic Affairs approves. Cost terms: A2, A2+FL, C2. Swaminathan Commission: C2 + 50%.
+- Food Corporation of India, 1965: buys, stores, moves. Shanta Kumar Committee 2015.
+- National Food Security Act 2013: covers up to 67% of people; free grain now till end of 2028 (PMGKAY).
+- PM-KISAN: ₹6,000 a year. PM Fasal Bima Yojana: insurance; Punjab is not part of it. Kisan Credit Card. e-NAM. Soil Health Card. PM-KUSUM solar pumps.
+- Land reform: zamindari ended, tenancy, ceiling, consolidation (chakbandi: Punjab did it best).
+- Revolutions: Green (grain), White (milk), Blue (fish), Yellow (oilseed), Golden (honey, fruit), Pink (meat, onion).
+- Three farm laws 2020: repealed 2021.
+# Industry
+| Year | Policy
+| 1948, 1956 | State leads; 17 industries for State (1956)
+| 1991 | Licence ended for most
+| 2014 | Make in India
+| 2020 | Production Linked Incentive
+- MSME limits since April 2025: micro ₹2.5 crore investment and ₹10 crore turnover; small ₹25 and ₹100 crore; medium ₹125 and ₹500 crore.
+- Maharatna, Navratna, Miniratna: ranks of public firms.
+- Four Labour Codes: Wages, Industrial Relations, Social Security, Safety; in force from 21 November 2025.
+- IIP: base 2022–23 now. Core industries are now nine.
+# Infrastructure
+- National Infrastructure Pipeline, PM Gati Shakti, Bharatmala, Sagarmala, UDAN, dedicated freight corridors.
+- PPP models: BOT, HAM, EPC, TOT.
+- Digital: BharatNet, 5G, ONDC.
+# Food processing
+Low share of farm goods processed. Mega Food Parks: Fazilka, Ladhowal (Ludhiana), Kapurthala in Punjab.
+! CACP only suggests MSP. The Cabinet decides. MSP is not a legal right today.
+? MSP is recommended by: :: FCI | NABARD | *CACP | NITI Aayog :: Commission for Agricultural Costs and Prices.
+? The Swaminathan Commission asked for MSP at: :: A2 + 50% | A2+FL + 50% | *C2 + 50% | C2 + 10% :: C2 has rent and interest on own land and money.
+? Yellow Revolution is about: :: Milk | *Oilseeds | Fish | Eggs :: Launched as a mission in 1986.
+? A2+FL cost means: :: *Paid cost + family labour | Paid cost + land rent | Total cost with interest | Only seed cost :: This is what the Government uses for 50% margin.
+? The four Labour Codes came into force on: :: 1 April 2021 | 15 August 2024 | *21 November 2025 | They are not in force :: They replace 29 laws.
+% Should MSP be a legal guarantee? (250 words) :: For: price risk, small farmers, fair income, only few crops and States gain now. ;; Against: cost, storage, private buyers may leave, WTO, more wheat–paddy. ;; Middle ways: price gap payment; guarantee for pulses, oilseeds, maize; area-based plan; income support; FPOs. ;; Punjab: guarantee must reward low-water crops. ;; Conclusion: protect the farmer's income, not only the crop's price.
+
+@ eco-social | Economy | Planning, poverty, jobs and schemes | Plans, poverty lines, unemployment, welfare
+# Planning
+- Visvesvaraya plan 1934; Bombay Plan 1944; People's Plan (M. N. Roy); Gandhian Plan; Sarvodaya Plan 1950.
+| Plan | Focus
+| 1st 1951–56 | Farming, dams (Harrod–Domar); Bhakra work
+| 2nd 1956–61 | Heavy industry (Mahalanobis)
+| 3rd 1961–66 | Self-reliance; two wars
+| Plan holiday 1966–69 | Green Revolution
+| 4th | Growth with stability
+| 5th 1974–78 | Garibi Hatao
+| 6th 1980–85 | Poverty; end of Nehru model
+| 7th | Jobs, food
+| 8th 1992–97 | Human development; after LPG
+| 9th, 10th, 11th, 12th | Justice; 8% growth; inclusive growth; faster, more inclusive, sustainable
+- Ended 2017. NITI Aayog: 2015.
+# Poverty
+- Lines: Dandekar–Rath, Alagh, Lakdawala 1993, Tendulkar 2009 (21.9% in 2011–12), Rangarajan 2014 (29.5%).
+- National MPI: health, education, living; 12 indicators. India 11.28% in 2022–23 (NITI estimate). Punjab is low.
+- World Bank line: $3.00 a day since June 2025.
+# Unemployment
+| Type | Meaning
+| Structural | Skills do not match
+| Cyclical | Slump
+| Frictional | Between jobs
+| Seasonal | Farm off-season
+| Disguised | More people than needed
+- PLFS: usual, weekly, daily status; monthly data since 2025.
+# Big schemes
+| Scheme | Point
+| VB-G RAM G Act 2025 | From 1 July 2026 in place of MGNREGA; 125 days' work guarantee to a rural household
+| Ayushman Bharat PM-JAY | ₹5 lakh a family; all people aged 70+
+| PM Awas, Jal Jeevan, Swachh Bharat, Ujjwala | House, tap, toilet, gas
+| POSHAN 2.0, ICDS, PM POSHAN | Nutrition
+| NRLM, Lakhpati Didi | Women's groups
+| PM Vishwakarma 2023 | Craft workers
+| Atal Pension, PM-SYM | Pension
+# Sustainable Development Goals
+17 goals, 169 targets, by 2030. SDG India Index by NITI Aayog.
+! MGNREGA (100 days) was replaced by the VB-G RAM G Act (125 days) on 1 July 2026. Older books are out of date.
+? The VB-G RAM G Act guarantees how many days of work? :: 90 | 100 | *125 | 150 :: It came into force on 1 July 2026.
+? The Second Plan was based on the model of: :: Harrod–Domar | *P. C. Mahalanobis | V. K. R. V. Rao | Manmohan Singh :: Heavy industry first.
+? More workers on a farm than needed is: :: Structural | Cyclical | *Disguised | Frictional unemployment :: Their extra work adds nothing.
+? The 2011–12 poverty share of 21.9% came from the method of: :: Rangarajan | *Tendulkar | Lakdawala | Alagh :: Rangarajan gave 29.5%.
+? How many Sustainable Development Goals are there? :: 8 | 12 | *17 | 21 :: 8 was for the older MDGs.
+% Compare MGNREGA with the VB-G RAM G Act 2025. (150 words) :: Common: legal wage work for rural homes. ;; Changes: 100 to 125 days; new cards; link to village plans and long-life assets; pause in peak farm season; new fund sharing with States; fixed State allotments. ;; Hopes: better assets, more days, digital checks. ;; Worries: demand-led right may weaken; load on States; exclusion by technology. ;; Punjab: high farm wages, low use; could build water works. ;; Conclusion: judge it by work days and assets on the ground.
+
+@ eco-stats | Economy | Statistics for GS III | Averages, spread, correlation, index, graphs
+# Kinds of data
+Primary (first hand), secondary (used again). Methods: census (all), sample (some). Samples: simple random, stratified, systematic, cluster, quota.
+# Measures of centre
+| Measure | How | Best when
+| Mean | Sum ÷ number | No extreme values
+| Median | Middle value in order | Income data
+| Mode | Most common | Shoe size
+Example: 4, 6, 6, 8, 11. Mean = 35 ÷ 5 = 7. Median = 6. Mode = 6. For skewed data: mode ≈ 3 median − 2 mean.
+# Spread
+- Range = highest − lowest = 7 above.
+- Variance = average of squared gaps from the mean. Gaps: −3, −1, −1, 1, 4. Squares: 9, 1, 1, 1, 16 = 28. Variance = 28 ÷ 5 = 5.6. Standard deviation = √5.6 ≈ 2.37.
+- Coefficient of variation = SD ÷ mean × 100 = 33.8%. Lower means more steady.
+# Correlation and regression
+- r is from −1 to +1. +1 moves together. −1 moves opposite. 0 no straight-line link.
+- Correlation does not prove cause. Regression gives a line for forecasting.
+# Index numbers
+- Laspeyres: old quantities as weights. Paasche: new quantities. Fisher: square root of both; called ideal.
+- Price index example: old price ₹50, new ₹65: 65 ÷ 50 × 100 = 130.
+# Graphs
+Bar (compare), pie (share: percent × 3.6°), histogram (class data, no gaps), ogive (running total, gives median), line (time), scatter (link).
+# Probability
+Favourable ÷ total. One card is a king: 4 ÷ 52 = 1/13. Two coins, at least one head: 3/4. Bell curve: 68% within 1 SD, 95% within 2.
+! One very rich person changes the mean a lot but hardly the median. So income is shown by the median.
+? Find the median of 7, 3, 9, 5, 11, 1. :: 5 | *6 | 7 | 9 :: Order: 1, 3, 5, 7, 9, 11. Middle two are 5 and 7. Mean = 6.
+? The mean of 5 numbers is 18. One number is removed and the mean becomes 16. The removed number is: :: 20 | 22 | *26 | 34 :: 5 × 18 = 90. 4 × 16 = 64. 90 − 64 = 26.
+? In a pie chart, 15% is shown by an angle of: :: 15° | 45° | *54° | 60° :: 15 × 3.6 = 54.
+? Which index is called "ideal"? :: Laspeyres | Paasche | *Fisher | Consumer :: Square root of Laspeyres × Paasche.
+? If r = −0.9, the two things: :: Have no link | Have a weak link | *Move strongly in opposite directions | Move strongly together :: The sign gives direction. The size gives strength.
+? A die is thrown once. Chance of a number above 4 is: :: 1/6 | *1/3 | 1/2 | 2/3 :: 5 and 6: 2 ÷ 6.
+% Two villages have mean income ₹20,000 a month. SDs are ₹3,000 and ₹12,000. What does this tell an officer? (150 words) :: Same mean hides different spread. ;; CV: 3,000 ÷ 20,000 = 15%; 12,000 ÷ 20,000 = 60%. ;; Village 1: near equal; general schemes work. ;; Village 2: unequal; target the poor; check land and jobs. ;; Also see the median and a histogram. ;; Conclusion: never plan from an average alone.
