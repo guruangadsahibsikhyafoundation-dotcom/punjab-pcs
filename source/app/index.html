@@ -239,14 +239,16 @@ const good=c=>Array.isArray(c)&&c.length>50&&c.every(x=>x&&x.id&&x.title&&Array.
 const show=(c,redraw)=>{C=c;S=[...new Set(C.map(x=>x.subject))];K=null;$('#hp').textContent=`${C.length} chapters, ${C.reduce((n,x)=>n+x.qs.length,0)} questions with solutions, Mains answers and endless CSAT practice.`;if(redraw!==false)draw()};
 const grab=async u=>{const a=new AbortController,t=setTimeout(()=>a.abort(),20000);try{const x=await fetch(u,{cache:'no-store',signal:a.signal});if(!x.ok)throw 0;return await x.text()}finally{clearTimeout(t)}};
 const LK='gassf-pcs-lessons',PK='gassf-pcs-page';let LV=window.APPV||0;
-async function update(){ // 1 = new, 0 = already newest; throws when offline
+async function update(press){ // 1 = new, 0 = already newest; throws when offline
  if(!window.APPV){const t=await grab('syllabus.json'),c=JSON.parse(t);if(!good(c))throw 0;const same=JSON.stringify(c.map(x=>[x.id,x.qs.length,x.blocks.length]))===JSON.stringify(C.map(x=>[x.id,x.qs.length,x.blocks.length]));show(c);return same?0:1}
- for(const b of BASES)try{const i=JSON.parse(await grab(b+'version.json?t='+Date.now()));if(!(i.v>LV))return 0;
+ // GitHub shows the old main files for up to 5 minutes. On a button press, ask for the newest commit and read that directly.
+ let bs=BASES;if(press)try{const x=await fetch('https://api.github.com/repos/guruangadsahibsikhyafoundation-dotcom/punjab-pcs/commits/main',{cache:'no-store',headers:{Accept:'application/vnd.github.sha'},signal:AbortSignal.timeout?.(8000)}),h=(await x.text()).trim();if(x.ok&&/^[0-9a-f]{40}$/.test(h))bs=[BASES[0].replace(/main\/$/,h+'/'),...BASES]}catch(e){}
+ for(const b of bs)try{const i=JSON.parse(await grab(b+'version.json?t='+Date.now()));if(!(i.v>LV))return 0;
   if(location.protocol==='file:'){const h=await grab(b+'index.html?v='+i.v);if(h.length!==i.page)continue;localStorage.setItem(PK,JSON.stringify({v:i.v,h}));LV=i.v;if(!P.run)setTimeout(()=>location.reload(),900);return 1}
   const t=await grab(b+'syllabus.json?v='+i.v);if(t.length!==i.lessons)continue;const c=JSON.parse(t);if(!good(c))continue;localStorage.setItem(LK,JSON.stringify({v:i.v,c}));LV=i.v;show(c);return 1}catch(e){}
  throw 0}
 let up=false;async function reloadNow(){if(up)return;up=true;const bs=document.querySelectorAll('.rl');bs.forEach(b=>b.setAttribute('aria-busy','true'));
- try{toast(await update()?'New lessons added.':'You already have the newest lessons.')}catch(e){toast(navigator.onLine===false?'No internet. Try again when you are online.':'Could not check now. Try again after a few minutes.')}
+ try{toast(await update(true)?'New lessons added.':'You already have the newest lessons'+(LV?' (version '+LV+').':'.'))}catch(e){toast(navigator.onLine===false?'No internet. Try again when you are online.':'Could not check now. Try again after a few minutes.')}
  bs.forEach(b=>b.removeAttribute('aria-busy'));up=false}
 document.querySelectorAll('[data-reload]').forEach(b=>b.onclick=reloadNow);
 async function load(){try{let c=JSON.parse(await grab('syllabus.json'));if(window.APPV){const o=read(LK);if(o?.v>APPV&&good(o.c)){c=o.c;LV=o.v}else if(o)try{localStorage.removeItem(LK)}catch(e){}}show(c);if(window.APPV&&location.protocol==='file:')update().then(n=>n&&toast('New lessons added.'),()=>{})}catch(e){m.innerHTML='<p>The chapters did not load. Check your internet.</p><button id="again" class="go" style="margin-top:12px">Try again</button>';$('#again').onclick=load}}
