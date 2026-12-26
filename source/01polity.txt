@@ -139,6 +139,68 @@ Preamble: Democratic, Republic. Republic means the head of State is elected, not
 ? Rule by a small group of people is called: :: Monarchy | Democracy | *Oligarchy | Anarchy :: Anarchy means no government at all.
 % Why is democracy called the best form of government in spite of its faults? (150 words) :: Meaning: rule by the people through free elections. ;; Merits: answerable rulers, rights, peaceful change, equal dignity, chance to correct mistakes. ;; Faults: delay, money power, populism, caste and religion in votes. ;; Compare: a quick dictator can be quickly wrong, with no way to remove him. ;; India: peaceful transfers of power since 1952; Emergency corrected by the 1977 vote. ;; Conclusion: its faults need more democracy — informed voters, clean funds, strong local bodies.
 
+@ pol-b4 | Indian Polity | Basics 4: Key elements of a democratic government | Participation, accountability, equality and justice
+# Four key elements
+| Element | Simple meaning | Articles
+| Participation | People take part in choosing and guiding the government | 19, 326
+| Accountability | The government must explain its work to the people | 75(3), 164(2)
+| Equality | The law treats all people with equal respect | 14–18
+| Justice | Each person gets what is fair | Preamble; 38, 39A
+# Participation through elections
+- Voters choose representatives. Representatives decide for them, but they are servants of the people, not rulers.
+- Term of the Lok Sabha: five years from its first meeting, unless dissolved sooner. Article 83(2).
+- Term of a Vidhan Sabha: the same rule. Article 172(1).
+- During a National Emergency, Parliament can extend the term by law, one year at a time. It must end within six months after the Emergency ends.
+- The Rajya Sabha is permanent. It is never dissolved. One-third of its members retire every second year.
+- The 42nd Amendment (1976) made the term six years. The 44th Amendment (1978) made it five again.
+- Regular elections limit power, because leaders know they must face the voters again.
+# Participation between elections
+| Way | Right behind it
+| Speech, newspapers, TV, social media | Article 19(1)(a)
+| Rally, dharna, march | Article 19(1)(b): peacefully and without arms
+| Union, association, social movement | Article 19(1)(c)
+| Asking for government records | Right to Information Act, 2005
+| Speaking in the village meeting | Gram Sabha, Article 243A
+- These rights are not unlimited. The State can put reasonable restrictions by law, Article 19(2) to (4).
+- There is no Fundamental Right to strike. The Supreme Court said this in T.K. Rangarajan v. State of Tamil Nadu (2003), about government employees.
+# Social movements
+People who are not heard, such as Dalits, Adivasis, women and minorities, often join together to ask for change.
+| Movement | Place and time | Demand
+| Pagri Sambhal Jatta | Punjab, 1907 | Withdraw unfair farm and canal laws of the British
+| Chipko | Uttarakhand hills (then Uttar Pradesh), 1973 | Save trees
+| Right to Information | Rajasthan, 1990s | Open records of public money
+| Farmers' protest | Punjab, Haryana and Delhi borders, 2020–21 | Withdraw three farm laws; repealed in 2021
+# Accountability inside Parliament
+- The Council of Ministers is together responsible to the Lok Sabha, Article 75(3). If it loses a no-confidence vote, it must resign.
+- Question Hour, debates and committees also make ministers explain their work.
+- Voters cannot call back an MP or MLA before the term ends. India has no right to recall for them.
+# Equality and justice go together
+- Same treatment for people in very different conditions can be unfair. So the Constitution allows special help.
+| Article | Special help for
+| 15(3) | Women and children
+| 15(4) | Socially and educationally backward classes, SCs, STs; added by the 1st Amendment, 1951
+| 15(6), 16(6) | Economically weaker sections; added by the 103rd Amendment, 2019
+| 16(4) | Backward classes not well represented in State jobs
+| 39A | Free legal aid; added by the 42nd Amendment, 1976
+| 243D | Seats for SCs, STs and women in Panchayats
+- Punjab gives women 50% of Panchayat seats by a State law of 2017. The Constitution asks for at least one-third.
+- Preamble: Justice is social, economic and political. Equality is of status and of opportunity.
+# An example from the world: South Africa
+Apartheid was a system that separated people by race. Non-white people had no equal vote. After a long struggle, led by the African National Congress and Nelson Mandela, all adults voted together for the first time in April 1994.
+! "The Lok Sabha always lasts five years" is wrong. Five years is the maximum in normal times; it can be dissolved sooner. "People elect leaders to rule over them" is also wrong: leaders represent the people.
+~ PAEJ = Participation, Accountability, Equality, Justice.
+? The five-year term of the Lok Sabha is counted from: :: The day of voting | The day results are declared | *The date of its first meeting | The day the Prime Minister takes oath :: Article 83(2) says five years from the date appointed for its first meeting, unless dissolved sooner.
+? Which House cannot be dissolved? :: *Rajya Sabha | Lok Sabha | Punjab Vidhan Sabha | Haryana Vidhan Sabha :: The Rajya Sabha is permanent. One-third of its members retire every second year.
+? A peaceful dharna without arms is protected mainly by: :: Article 17 | Article 19(1)(b) with no limits at all | Article 21A | *Article 19(1)(b), with reasonable restrictions :: The right is to assemble peacefully and without arms. Article 19(3) allows reasonable restrictions.
+? Consider these statements.\n1. The right to strike is a Fundamental Right written in Article 19.\n2. The right to form associations or unions is a Fundamental Right.\nWhich is/are correct? :: 1 only | *2 only | Both 1 and 2 | Neither 1 nor 2 :: Article 19(1)(c) protects unions. It does not give a right to strike.
+? The Council of Ministers at the Centre is collectively responsible to the: :: President | Rajya Sabha | *Lok Sabha | Supreme Court :: Article 75(3).
+? Match the Article with its subject.\nA. 15(3)   B. 39A   C. 326\n1. Adult franchise   2. Women and children   3. Free legal aid :: *A-2, B-3, C-1 | A-1, B-2, C-3 | A-3, B-1, C-2 | A-2, B-1, C-3 :: 15(3) women and children, 39A free legal aid, 326 adult franchise.
+? Assertion: The State can make special provisions for backward classes.\nReason: Equal treatment of people in very unequal conditions may not give justice. :: Both are true but the reason does not explain it | *Both are true and the reason explains the assertion | The assertion is true, the reason is false | The assertion is false, the reason is true :: This is the idea behind Articles 15(4) and 16(4).
+? Which amendment brought the term of the Lok Sabha back from six years to five? :: 1st | 42nd | 61st | *44th :: The 42nd (1976) made it six years. The 44th (1978) made it five again.
+? Consider these ways of taking part.\n1. Voting in an election\n2. Speaking in the Gram Sabha\n3. Asking for records under the RTI Act\n4. Recalling an MP before the term ends\nHow many are open to a voter in India? :: Only one | Only two | *Only three | All four :: Voters have no right to recall an MP.
+? Pagri Sambhal Jatta (1907) was a movement of: :: Mill workers of Bombay | *Farmers of Punjab | Students of Bengal | Forest people of Uttarakhand :: It opposed British farm and canal laws. Ajit Singh was a main leader.
+% "Voting once in five years is not enough for a democracy." Discuss. (150 words) :: Elections matter: they choose leaders, limit power and allow peaceful change. ;; Limit: between elections a government may forget weak groups. ;; Other ways: free press, peaceful protest, RTI, Gram Sabha, public hearings, courts. ;; Examples: the RTI movement of Rajasthan; Pagri Sambhal Jatta, 1907; the farmers' protest, 2020–21. ;; Balance: protest must be peaceful and must respect the rights of others; reasonable restrictions under Article 19. ;; Conclusion: a vote starts democracy; daily participation keeps it alive.
+
 @ pol-making | Indian Polity | Making of the Constitution | British Acts, Constituent Assembly, committees, dates
 # British Acts that shaped the Constitution
 | Act | What it did

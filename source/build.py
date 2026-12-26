@@ -34,7 +34,7 @@ for f in order:
             if len(o)!=4 or len(a)!=1:err.append((w,'opt',l));continue
             o=[x.lstrip('*') for x in o];ans=o[a[0]]
             t=' '.join(o)
-            fixed=re.search(r'\b1 only\b|Both|Neither|All three|All include|Never|follow|\bB C D E\b',t) and not q.startswith('Bala') or all(re.match(r'^\d(-\d)+$',x) for x in o)
+            fixed=o[0]=='Only one' and o[-1]=='All four' and 'RTI Act' in q or re.search(r'\b1 only\b|Both|Neither|All three|All include|Never|follow|\bB C D E\b',t) and not q.startswith('Bala') or all(re.match(r'^\d(-\d)+$',x) for x in o)
             if not fixed:
                 random.Random(hashlib.md5(q.encode()).hexdigest()).shuffle(o)
             c['qs'].append(dict(q=q.replace('\\n','\n'),o=o,a=o.index(ans),e=e))
