@@ -1,0 +1,244 @@
+@ re-series | Reasoning | Analogy, classification, series, alphabet and time | Find the rule, then use it
+# Letters and numbers
+| A 1 | B 2 | C 3 | D 4 | E 5 | F 6 | G 7
+| H 8 | I 9 | J 10 | K 11 | L 12 | M 13 | N 14
+| O 15 | P 16 | Q 17 | R 18 | S 19 | T 20 | U 21
+| V 22 | W 23 | X 24 | Y 25 | Z 26 | – | –
+~ EJOTY = 5, 10, 15, 20, 25. The opposite of a letter = 27 − its number. A–Z, B–Y, C–X.
+# Analogy
+An analogy is a pair of things with the same link as another pair.
+| Kind | Example
+| Worker : tool | Carpenter : saw as Tailor : needle
+| Country : capital | Nepal : Kathmandu as Japan : Tokyo
+| Animal : young | Cow : calf as Dog : puppy
+| Number : square | 5 : 25 as 8 : 64
+| Number : cube + 1 | 2 : 9 as 3 : 28
+Say the link in a sentence. Then use the same sentence for the other pair.
+# Classification (odd one out)
+Look for one rule in three items: use, place, prime, square, multiple. Example: 11, 13, 17, 21. Three are prime; 21 = 3 × 7 is odd.
+# Series
+| Rule | Example | Next
+| Add the same | 3, 7, 11, 15 | 19
+| Growing gap | 2, 3, 5, 8, 12 | 17
+| Multiply | 3, 6, 12, 24 | 48
+| Square | 1, 4, 9, 16 | 25
+| Square + 1 | 2, 5, 10, 17 | 26
+| Two series mixed | 1, 10, 2, 20, 3, 30 | 4
+| Sum of last two | 1, 1, 2, 3, 5 | 8
+Wrong number: 2, 6, 12, 20, 32, 42. Gaps should be 4, 6, 8, 10, 12, so 32 is wrong; it must be 30.
+# Alphabet test
+- Letter that is 5th to the right of the 8th from the left: 8 + 5 = 13th = M.
+- From the right: place from left = 27 − place from right.
+# Time sequence
+- Minute hand: 6° in a minute. Hour hand: ½° in a minute.
+- Angle = |30 × hours − 5½ × minutes|. At 3:20: |90 − 110| = 20°.
+- Mirror time = 11:60 − time. The mirror of 3:15 is 8:45.
+! In a mixed series look at every second number.
+? 4 is to 16 as 9 is to: :: 18 | 27 | *81 | 72 :: Number and its square.
+? Next: 2, 5, 10, 17, 26, ? :: 35 | *37 | 36 | 39 :: Square + 1: 36 + 1.
+? Odd one out: 11, 13, 17, 21 :: 11 | 13 | 17 | *21 :: 21 is not prime.
+? Which letter is 5th to the right of the 8th letter from the left? :: L | *M | N | K :: 8 + 5 = 13 = M.
+? Find the wrong number: 2, 6, 12, 20, 32, 42 :: 12 | 20 | *32 | 42 :: It must be 30.
+? Next: AZ, BY, CX, ? :: EV | *DW | DV | EW :: First letter goes ahead and the second goes back.
+? The mirror time of 3:15 is: :: 9:15 | 8:15 | *8:45 | 9:45 :: 11:60 − 3:15.
+? The angle between the hands at 3:20 is: :: 0° | 10° | *20° | 30° :: 110 − 90.
+? Carpenter is to saw as tailor is to: :: Cloth | Shop | *Needle | Shirt :: Worker and tool.
+? Next: 3, 6, 12, 24, ? :: 30 | 36 | 42 | *48 :: Each is double.
+? Next: 1, 10, 2, 20, 3, 30, ? :: 40 | *4 | 5 | 31 :: Two series are mixed.
+? Next: 1, 8, 27, 64, ? :: 100 | *125 | 81 | 216 :: Cubes.
+
+@ re-code | Reasoning | Coding–decoding and inequality | Letter shift, words, signs
+# Coding kinds
+| Kind | Example
+| Shift ahead | CAT → DBU (+1 each)
+| Shift back | DOG → CNF (−1 each)
+| Opposite letters | BAD → YZW
+| Reverse | RAMA → AMAR
+| Numbers | CAB → 3 + 1 + 2 = 6
+| Word code | Compare two lines and find the common word
+# Word code, solved
+"sky is blue" = "pa na ta". "sea is deep" = "ka na ma". Only "is" is common, and only "na" is common. So "is" = "na".
+# Inequality
+| Sign | Meaning
+| A > B | A is greater
+| A < B | A is smaller
+| A ≥ B | Greater or equal
+| A ≤ B | Smaller or equal
+Join the signs that go the same way.
+| Chain | Surely true
+| A > B ≥ C | A > C
+| A ≥ B ≥ C | A ≥ C
+| A > B < C | No link between A and C
+| A = B < C | A < C
+One strong sign (> or <) in the path makes the answer strong.
+# Solved
+P ≥ Q > R = S. Is P > S? Path: P ≥ Q > R = S. All go one way and one is strong. So P > S is true.
+# Either–or
+If both "A > C" and "A = C" are given and we know A ≥ C, then one of the two must be true: either–or.
+! When the signs face each other (A > B < C), nothing can be said about A and C.
+? If CAT is DBU, then DOG is: :: EPG | *EPH | FPH | CNF :: Add 1 to each letter.
+? If BAD is YZW, then CAB is: :: *XZY | XYZ | WZY | XZX :: Opposite letters.
+? If A = 1, B = 2, then BED = ? (sum) :: 10 | *11 | 12 | 13 :: 2 + 5 + 4.
+? "sky is blue" = "pa na ta", "sea is deep" = "ka na ma". The code of "is": :: pa | ta | *na | ma :: The common word.
+? If PUNJAB is written as BAJNUP, then DELHI is: :: *IHLED | IHELD | EDLHI | HILED :: Written in reverse.
+? Statement: A > B ≥ C. Which is surely true? :: A = C | A < C | *A > C | C > B :: One sign is strong.
+? Statement: P > Q < R. What about P and R? :: P > R | P < R | P = R | *Nothing can be said :: Signs face each other.
+? Statement: M ≥ N ≥ O. Which is surely true? :: M > O | *M ≥ O | M = O | M < O :: No strong sign.
+? Statement: X = Y < Z. Which is true? :: X > Z | *X < Z | X = Z | Z < Y :: Go along the path.
+? If 5 × 3 means 16 and 4 × 2 means 9, then 6 × 5 means: :: 30 | *31 | 32 | 36 :: Product + 1.
+? If ROAD is 18-15-1-4, then CAR is: :: 3-1-17 | *3-1-18 | 3-2-18 | 4-1-18 :: Places in the alphabet.
+
+@ re-relation | Reasoning | Blood relation, direction and ranking | Draw first, then answer
+# Blood relation words
+| Phrase | Relation
+| Father's or mother's father | Grandfather
+| Father's sister | Aunt (bhua)
+| Mother's brother | Uncle (mama)
+| Son's wife | Daughter-in-law
+| Brother's son | Nephew
+| Sister's daughter | Niece
+| Husband's or wife's brother | Brother-in-law
+| Only son of my father | Myself (if I am a man)
+Draw: + for man, − for woman, = for husband and wife, a line down for a child.
+Solved: "She is the only daughter of my mother's father," says Raj. The only daughter of his grandfather is his mother.
+# Direction
+- North up, South down, East right, West left.
+- Facing north: right is east, left is west.
+- Morning shadow falls to the west. Evening shadow falls to the east.
+- Shortest way = √(a² + b²).
+Solved: A walks 3 km north and then 4 km east. Distance from the start = √(9 + 16) = 5 km, in the north-east.
+# Ranking
+| Asked | Rule
+| Total | Rank from top + rank from bottom − 1
+| Other rank | Total − rank + 1
+| Persons between (no crossing) | Total − (left place + right place)
+Solved: Ravi is 7th from the top and 28th from the bottom. Total = 7 + 28 − 1 = 34.
+! In "Pointing to a photo", start from the end of the sentence.
+? A walks 6 km north and then 8 km east. How far is he from the start? :: 14 km | *10 km | 2 km | 12 km :: √(36 + 64).
+? You face north and turn right, then right again. You now face: :: East | West | *South | North :: Right twice is a half turn.
+? Ravi is 7th from the top and 28th from the bottom. How many are in the class? :: 33 | *34 | 35 | 36 :: 7 + 28 − 1.
+? In a row of 40, Simran is 11th from the left. Her place from the right is: :: 28th | 29th | *30th | 31st :: 40 − 11 + 1.
+? My mother's brother's father is my: :: Uncle | Father | *Grandfather | Cousin :: He is also my mother's father.
+? "She is the only daughter of my mother's father." She is my: :: Sister | Aunt | *Mother | Cousin :: The only daughter is mother.
+? In the morning Amar's shadow falls to his left. He faces: :: East | *North | South | West :: The shadow is in the west; west is on the left when facing north.
+? A is B's father. C is B's sister. A is C's: :: Brother | *Father | Uncle | Son :: B and C have the same father.
+? A walks 5 km east, 5 km south and 5 km west. He is now how far from the start? :: 0 km | *5 km | 10 km | 15 km :: East and west cancel; 5 km south is left.
+? My father's only son's wife is my (I am a man): :: Sister | Mother | *Wife | Aunt :: My father's only son is myself.
+? P is taller than Q. R is taller than P. Who is the tallest? :: P | Q | *R | Cannot say :: R > P > Q.
+
+@ re-seating | Reasoning | Sitting arrangement and puzzles | Row, circle, floor and day
+# In a row
+- Facing north: your left is their left. Facing south: it is the other way.
+- Start with the clue that fixes a place, such as "at the end" or "in the middle".
+# In a circle
+| Facing | Right side | Left side
+| Centre | Anticlockwise | Clockwise
+| Outside | Clockwise | Anticlockwise
+In a circle of 8 the person opposite is 4 places away. With an odd number nobody is exactly opposite.
+# Puzzle in steps
+1. Write the places (1 to 5, or Monday to Friday). 2. Fill sure clues. 3. Then clues joined with them. 4. Make two cases if needed. 5. Cross out the case that breaks a clue.
+# Solved 1: a row
+Five friends A, B, C, D, E sit in a row facing north. C is in the middle. A is at the left end. B is just right of C. E is not at an end.
+Places: A at 1, C at 3, B at 4. E is not at 5, so E is at 2. D is at 5. Row: A E C B D.
+# Solved 2: floors
+P, Q, R, S live on floors 1 to 4. P lives on 4. R lives just below P. Q does not live on 1. So R is on 3, Q on 2, S on 1.
+# Solved 3: a circle
+Six friends A–F sit facing the centre. B is opposite A. C is just right of A. D is opposite C. E is just left of A. So F is opposite E and sits between B and C.
+~ Facing the centre: Right is Anticlockwise. Think "RAC".
+! "Second to the right" is not the same as "two persons between".
+? In solved row 1 (A E C B D), who sits second from the left? :: A | *E | C | B :: The order is A E C B D.
+? In solved row 1 (A E C B D), who sits at the right end? :: B | C | *D | E :: The last place is 5.
+? In solved floors 2 (P 4, R 3, Q 2, S 1), who lives on the lowest floor? :: P | Q | R | *S :: Floor 1.
+? People in a circle face the centre. Your right side goes: :: Clockwise | *Anticlockwise | Up | Nowhere :: Outside it is the other way.
+? In a circle of 8, the person opposite you is how many places away? :: 3 | *4 | 5 | 8 :: Half of 8.
+? A, B, C, D sit in a row facing north. B is just right of A. C is at the right end. D is at the left end. The order is: :: A B C D | *D A B C | D B A C | C A B D :: D at 1, C at 4, then A and B.
+? Five tests are on Monday to Friday. Maths is on Wednesday. English is the day after Maths. Hindi is on Monday. Punjabi is not on Friday. Punjabi is on: :: Monday | *Tuesday | Thursday | Friday :: Only Tuesday and Friday are left.
+? P, Q, R, S, T have different heights. T is taller than only P. Q is the tallest. R is shorter than S. Who is in the middle? :: S | *R | T | Q :: Order: Q, S, R, T, P.
+? Six friends sit in a circle facing the centre. A is opposite D. B is just right of A. Who is B's opposite if C is between B and D and E is just left of A? :: C | *F | E | D :: Going right from A: A, B, C, D, F, E. Three places after B comes F.
+? Which clue is best to start with? :: A is not near B | *C is in the middle | D is taller than E | A likes tea :: It fixes a place.
+
+@ re-syllogism | Reasoning | Syllogism and input–output | Venn circles, steps of a machine
+# Syllogism: four kinds of lines
+A syllogism is a set of two or more lines from which you find what surely follows.
+| Line | Picture
+| All A are B | A inside B
+| No A is B | Two circles apart
+| Some A are B | Circles cross
+| Some A are not B | A part of A is outside B
+# What follows?
+| Two lines | Follows
+| All A are B; All B are C | All A are C; Some C are A
+| All A are B; No B is C | No A is C
+| Some A are B; All B are C | Some A are C
+| Some A are B; Some B are C | Nothing about A and C
+| All A are B; Some B are C | Nothing about A and C
+| No A is B; All C are B | No A is C
+# One line turned round
+| Single line | Turned round
+| All A are B | Some B are A
+| Some A are B | Some B are A
+| No A is B | No B is A
+| Some A are not B | Nothing
+Either–or: "Some A are B" and "No A is B" make a pair. One of them must be true.
+Use only the lines given, even if they sound false in life.
+# Input–output
+A machine changes a line step by step. Compare two steps to find the rule.
+Input: 42 17 85 29. Rule: smallest number goes to the left in each step.
+Step 1: 17 42 85 29. Step 2: 17 29 42 85. It is now in order, so step 2 is the last.
+! "Some" can also mean all in logic. But never say "all" from "some".
+? All pens are books. All books are bags. So: :: No pen is a bag | *All pens are bags | All bags are pens | Some pens are not bags :: Pen inside book inside bag.
+? Some boys are players. Some players are singers. So: :: Some boys are singers | All boys are singers | No boy is a singer | *Nothing follows about boys and singers :: Some + some gives nothing.
+? All cats are dogs. No dog is a cow. So: :: *No cat is a cow | Some cats are cows | All cows are cats | Nothing follows :: Cats are inside dogs.
+? "All A are B" turned round gives: :: All B are A | *Some B are A | No B is A | Nothing :: Only a part of B is sure.
+? "No A is B" turned round gives: :: Some B are A | All B are A | *No B is A | Nothing :: The circles are apart.
+? Some teachers are writers. All writers are readers. So: :: *Some teachers are readers | All teachers are readers | No teacher is a reader | All readers are writers :: The common part goes inside readers.
+? The pair "Some A are B" and "No A is B" gives: :: Both true | Both false | *Either–or | Nothing :: One must be true.
+? Input: 42 17 85 29. Smallest goes left in each step. Step 1 is: :: 17 29 42 85 | *17 42 85 29 | 42 17 29 85 | 85 42 29 17 :: Only one number moves.
+? Input: 9 4 7 2. Smallest goes left in each step. How many steps to finish? :: 1 | *3 | 4 | 5 :: 2 9 4 7, then 2 4 9 7, then 2 4 7 9.
+? All roses are flowers. Some flowers are red. So: :: All roses are red | Some roses are red | No rose is red | *Nothing follows about roses and red :: The red part may be outside roses.
+
+@ re-statement | Reasoning | Statements, assumptions, arguments and data sufficiency | Six kinds with a clear method
+# Kinds and what to ask yourself
+| Kind | Ask
+| Assumption | Did the speaker take this as true without saying it?
+| Conclusion | Must it be true from the line?
+| Course of action | Will it help, and can it be done?
+| Argument | Is the reason strong and to the point?
+| Cause and effect | Which came first?
+# Assumption, solved
+Statement: "Use our app to pass the exam," says an advertisement. Assumption 1: People want to pass the exam. Assumption 2: No other app is good. Only 1 is taken as true.
+# Course of action, solved
+Statement: Many people fell ill after drinking tap water. Action 1: Test and clean the water at once. Action 2: Stop water supply for ever. Only 1 follows. It must solve the problem and not be too hard.
+# Arguments
+| Strong | Weak
+| Gives a real reason | "Because others do it"
+| On the main point | On a small point
+| True and can be seen | Only a feeling
+Statement: Should mobile phones be stopped in class? Yes, because they break attention: strong. No, because phones are costly: weak.
+# Data sufficiency
+| Answer | Meaning
+| Only 1 | Line 1 alone is enough
+| Only 2 | Line 2 alone is enough
+| Either | Each one alone is enough
+| Both | Both are needed together
+| Neither | Even both are not enough
+Do not find the full answer. Only see if it can be found.
+Solved: What is Ravi's age? 1: Ravi is 5 years older than Sham. 2: Sham is 12. Both are needed. Ravi is 17.
+# Data analysis
+Read the table heading and units first. Work with rounded numbers. Check what is asked: number, difference or percent.
+| Test | Students | Passed
+| A | 50 | 40
+| B | 80 | 56
+| C | 60 | 45
+Pass rate: A 80%, B 70%, C 75%.
+! An assumption is hidden. If the line says it openly, it is not an assumption.
+? Statement: "Carry an umbrella; the sky is dark." The assumption is: :: Umbrellas are cheap | *It may rain | It is night | Everyone has an umbrella :: Dark sky points to rain.
+? Statement: Fog has caused many road accidents. The best action is: :: Close all roads for ever | *Ask drivers to go slow and use fog lights | Ban all cars | Do nothing :: It helps and can be done.
+? Should there be a library in each village? Which argument is strong? :: Yes, cities have them | *Yes, it gives books to those who cannot buy them | No, books are heavy | No, I do not like it :: It gives a real reason.
+? What is x? 1: x + 3 = 10. 2: x is a number less than 9. :: *Only 1 is enough | Only 2 is enough | Both are needed | Neither is enough :: x = 7 from line 1.
+? What is Ravi's age? 1: He is 5 years older than Sham. 2: Sham is 12. :: Only 1 is enough | Only 2 is enough | *Both are needed | Neither is enough :: 12 + 5 = 17.
+? Is n even? 1: n is a multiple of 4. 2: n is a multiple of 6. :: Only 1 is enough | Only 2 is enough | *Each one alone is enough | Neither is enough :: Multiples of 4 and of 6 are all even.
+? What is the area of a rectangle? 1: Its length is 10 cm. 2: Its perimeter is 30 cm. :: Only 1 is enough | Only 2 is enough | *Both are needed | Neither is enough :: Breadth = 5, area = 50.
+? In the table (A 50 and 40, B 80 and 56, C 60 and 45), which test has the lowest pass rate? :: A | *B | C | All are the same :: 56 out of 80 is 70%.
+? Effect: The ground is wet and roads are full of water. The likely cause is: :: *Heavy rain | Strong sun | A holiday | A fair :: Rain comes first.
+? "Because everyone does it" is: :: A strong argument | *A weak argument | A fact | An assumption :: It gives no real reason.

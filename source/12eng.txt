@@ -1,0 +1,582 @@
+@ en-tense | English | Tense and verb | Twelve tenses, active verb forms, signals
+# Twelve tenses with one verb
+| Tense | Simple | Continuous | Perfect | Perfect continuous
+| Present | I write | I am writing | I have written | I have been writing
+| Past | I wrote | I was writing | I had written | I had been writing
+| Future | I will write | I will be writing | I will have written | I will have been writing
+# Which tense when?
+| Signal | Tense
+| Every day, always, a truth | Simple present
+| Now, at this moment, look! | Present continuous
+| Just, already, yet, ever, never | Present perfect
+| Since, for (still going on) | Present perfect continuous
+| Yesterday, ago, last, in 2010 | Simple past
+| While, when (going on in the past) | Past continuous
+| Before or after another past act | Past perfect for the first act
+| Tomorrow, next, soon | Future
+| By this time tomorrow, by 2030 | Future perfect
+# Rules asked most
+- He, she, it + verb + s: She teaches. After does and did, use the first form: She does not teach.
+- Time and condition: If it rains, I will stay. Not "if it will rain".
+- Two past acts: The train had left before I reached.
+- "It is time" + past: It is time we left.
+- "I wish" + were: I wish I were rich.
+- No -ing for know, like, have (own), see, hear: I know him. Not "I am knowing".
+# Verbs
+A verb is a word that shows an action or a state.
+| Kind | Example
+| Main | eat, go, write
+| Helping | is, have, do
+| Modal | can, may, must, should
+| Transitive (needs an object) | She reads a book
+| Intransitive | Birds fly
+# Three forms of the verb
+| First | Second | Third
+| go | went | gone
+| begin | began | begun
+| drink | drank | drunk
+| lie (rest) | lay | lain
+| lay (put) | laid | laid
+| rise | rose | risen
+| cut | cut | cut
+| teach | taught | taught
+! "I have seen him yesterday" is wrong. A past time word needs the simple past: I saw him yesterday.
+? She ____ to school every day. :: go | *goes | going | gone :: A daily habit with she.
+? I ____ him yesterday. :: have met | meet | *met | had meet :: Yesterday takes the simple past.
+? They ____ here since 2019. :: live | are living | *have been living | lived :: Since shows it is still going on.
+? The patient ____ before the doctor came. :: dies | has died | *had died | was dying :: The first of two past acts.
+? If it ____, we will not play. :: will rain | *rains | rained | would rain :: No "will" after if.
+? By next March, he ____ the course. :: finishes | will finish | *will have finished | has finished :: By + future time.
+? The third form of "drink" is: :: drank | *drunk | drinked | drunken :: drink, drank, drunk.
+? Choose the correct sentence. :: I am knowing him. | *I know him. | I have knowing him. | I was know him. :: Know has no -ing form here.
+? Look! The baby ____. :: cries | *is crying | cried | has cry :: Look shows it is happening now.
+? It is time we ____ home. :: go | *went | will go | gone :: "It is time" takes the past form.
+? He did not ____ the letter. :: wrote | *write | written | writes :: After did, use the first form.
+
+@ en-sva | English | Sentence structure and subject–verb agreement | Kinds of sentences, parts, 15 rules
+# Parts of a sentence
+Subject + verb + object. "The boy (subject) kicked (verb) the ball (object)."
+| Kind by use | Example
+| Statement | He is honest.
+| Question | Is he honest?
+| Order or request | Shut the door.
+| Exclamation | What a goal!
+| Wish | May you live long!
+# Simple, compound, complex
+| Kind by clauses | Example
+| Simple (one clause) | He worked hard.
+| Compound (two equal clauses) | He worked hard and he passed.
+| Complex (one main, one dependent) | He passed because he worked hard.
+# Rules of agreement
+| Rule | Example
+| Two subjects with and → plural | Ram and Sham are here
+| One person with two posts → singular | The poet and singer is dead
+| Each, every, either, neither, everyone → singular | Each of the girls has a pen
+| Or, nor, but also → nearest subject | Neither he nor his friends are here
+| As well as, with, along with → first subject | The teacher, with his pupils, is going
+| One of the + plural noun → singular | One of the boys is absent
+| One of those who → plural | He is one of those who work hard
+| A number of → plural | A number of men were there
+| The number of → singular | The number of men was small
+| Many a → singular | Many a man has tried
+| Money, time, distance as one → singular | Ten miles is a long way
+| News, maths, physics → singular | The news is true
+| Scissors, trousers → plural | My scissors are sharp
+| The + adjective (the poor) → plural | The poor need help
+| Half of, most of → look at the noun | Most of the water is clean; most of the books are new
+! "The poet and the singer are dead": two articles mean two persons.
+? Each of the players ____ a cap. :: have | *has | are | were :: Each is singular.
+? Neither the teacher nor the students ____ present. :: was | is | *were | has :: The verb follows the nearest subject.
+? The captain, along with his men, ____ coming. :: are | were | *is | have :: The first subject decides.
+? A number of books ____ missing. :: is | was | *are | has :: A number of is plural.
+? The number of cars ____ grown. :: have | are | *has | were :: The number is singular.
+? Many a soldier ____ killed. :: were | *was | have | are :: Many a takes a singular verb.
+? The news ____ good. :: are | were | *is | have :: News is singular.
+? Bread and butter ____ my breakfast. :: are | *is | were | have :: It is one dish.
+? "He passed because he worked hard" is a: :: Simple sentence | Compound sentence | *Complex sentence | Question :: Because starts a dependent clause.
+? One of my friends ____ in Canada. :: live | *lives | are living | have lived :: One is the subject.
+? The rich ____ not always happy. :: is | *are | was | has :: The rich means rich people.
+
+@ en-voice | English | Active and passive voice | Changes for each tense, special forms
+# How to change
+1. Object becomes subject. 2. Use the right form of be. 3. Use the third form of the verb. 4. Put by + doer if needed.
+| Tense | Active | Passive
+| Simple present | He writes a letter | A letter is written by him
+| Present continuous | He is writing a letter | A letter is being written by him
+| Present perfect | He has written a letter | A letter has been written by him
+| Simple past | He wrote a letter | A letter was written by him
+| Past continuous | He was writing a letter | A letter was being written by him
+| Past perfect | He had written a letter | A letter had been written by him
+| Simple future | He will write a letter | A letter will be written by him
+| Future perfect | He will have written a letter | A letter will have been written by him
+| Modal | He can write a letter | A letter can be written by him
+# Special forms
+| Active | Passive
+| Shut the door | Let the door be shut
+| Please help me | You are requested to help me
+| Do not smoke | You are asked not to smoke
+| Who broke the glass? | By whom was the glass broken?
+| Did he help you? | Were you helped by him?
+| He gave me a pen | I was given a pen by him
+| People say that he is rich | It is said that he is rich
+| I know him | He is known to me
+Some verbs do not take by: known to, pleased with, surprised at, contained in, married to.
+There is no passive for perfect continuous tenses, or for verbs without an object (go, sleep).
+! Do not change the tense when you change the voice.
+? Passive of "She sings a song": :: A song was sung by her. | *A song is sung by her. | A song is sang by her. | A song has been sung by her. :: Simple present: is + third form.
+? Passive of "They are building a bridge": :: A bridge is built by them. | *A bridge is being built by them. | A bridge was being built by them. | A bridge has been built by them. :: Continuous needs being.
+? Passive of "He has done the work": :: *The work has been done by him. | The work is done by him. | The work had been done by him. | The work was done by him. :: Present perfect: has been + third form.
+? Passive of "Open the window": :: The window is open. | *Let the window be opened. | The window was opened. | Window should open. :: For an order use Let.
+? Passive of "Who wrote this book?": :: By who this book was written? | *By whom was this book written? | Whom wrote this book? | By whom this book is written? :: Who becomes by whom.
+? Passive of "I know her": :: She is known by me. | *She is known to me. | She was known to me. | She has known me. :: Know takes to.
+? Passive of "We must obey the rules": :: The rules must obeyed by us. | *The rules must be obeyed by us. | The rules are obeyed by us. | The rules must been obeyed. :: Modal + be + third form.
+? Active of "A tree was cut by him": :: He cuts a tree. | *He cut a tree. | He has cut a tree. | He had cut a tree. :: Was cut is simple past.
+? Which sentence cannot be made passive? :: He eats a mango. | *She sleeps well. | They won the match. | I saw a tiger. :: Sleep has no object.
+
+@ en-narration | English | Narration: direct and indirect speech | Tense, person, time words, questions, orders
+# Tense change (when "said" is in the past)
+| Direct | Indirect
+| is, am, are | was, were
+| has, have | had
+| write, writes | wrote
+| wrote | had written
+| was writing | had been writing
+| will, shall | would
+| can, may | could, might
+| must | had to (or must)
+No change for a truth: He said that the Earth moves round the Sun. No change when the first verb is says or will say.
+# Time and place words
+| Direct | Indirect
+| now | then
+| today | that day
+| tomorrow | the next day
+| yesterday | the day before
+| here | there
+| this, these | that, those
+| ago | before
+| last night | the night before
+# Person change: SON
+| First person changes with | Subject
+| Second person changes with | Object
+| Third person | No change
+# Kinds of sentences
+| Kind | Verb | Joining word | Example
+| Statement | said, told | that | He said that he was ill
+| Yes–no question | asked | if, whether | He asked if I was ill
+| Wh- question | asked | the same wh- word | He asked where I lived
+| Order, request | ordered, requested, advised | to, not to | He told me to sit down
+| Exclamation | said with joy or sorrow | that | He said with joy that they had won
+| Wish | wished, prayed | that | He prayed that I might live long
+| Let us | suggested | that … should | He suggested that they should go
+! In an indirect question the order is subject + verb: He asked where I lived, not "where did I live".
+? He said, "I am tired." :: He said that I was tired. | *He said that he was tired. | He said that he is tired. | He told that he was tired. :: am becomes was; I becomes he.
+? She said to me, "Do you play?" :: She asked me do I play. | She asked me that I played. | *She asked me if I played. | She told me if I played. :: Yes–no question takes if.
+? He said, "Where do you live?" :: He asked where do I live. | *He asked me where I lived. | He asked me where did I live. | He said where I lived. :: Subject comes before the verb.
+? The teacher said, "The Sun rises in the east." :: The teacher said that the Sun rose in the east. | *The teacher said that the Sun rises in the east. | The teacher told the Sun rises. | The teacher said that the Sun had risen in the east. :: No change for a truth.
+? He said, "I will come tomorrow." Here "tomorrow" becomes: :: that day | today | *the next day | the day before :: Tomorrow → the next day.
+? Mother said to me, "Do not run." :: Mother said me to not run. | *Mother told me not to run. | Mother told me do not run. | Mother asked if I ran. :: Order with not → not to.
+? He said, "Hurrah! We have won." :: He said that hurrah they won. | *He exclaimed with joy that they had won. | He asked if they had won. | He told that we won. :: Hurrah shows joy.
+? "He says, 'I like tea.'" becomes: :: He says that he liked tea. | *He says that he likes tea. | He said that he likes tea. | He says that I like tea. :: Says does not change the tense.
+? "Now" becomes: :: today | *then | there | ago :: Here becomes there.
+? "Let us play," he said. :: He ordered to play. | *He suggested that they should play. | He requested to play us. | He asked let us play. :: Let us → suggested.
+
+@ en-noun | English | Noun, pronoun, adjective and articles | Kinds, plurals, degrees, a, an, the
+# Noun
+A noun is the name of a person, place, thing or idea.
+| Kind | Example
+| Proper | Amritsar, Harpreet
+| Common | city, girl
+| Collective | team, army, herd
+| Material | gold, milk
+| Abstract | honesty, joy
+No plural with s: information, advice, furniture, luggage, equipment, scenery, bread. Same in both: sheep, deer, series.
+| Singular | Plural
+| child | children
+| criterion | criteria
+| datum | data
+| wife | wives
+| mouse | mice
+| son-in-law | sons-in-law
+# Pronoun
+A pronoun is a word used in place of a noun.
+| Kind | Example
+| Personal | I, he, they
+| Possessive | mine, hers
+| Reflexive | myself, themselves
+| Relative | who, which, that
+| Demonstrative | this, those
+| Indefinite | someone, none
+| Interrogative | who?, what?
+- Between you and me (not I). He is taller than I (am).
+- Order of good manners: you, he, I. In a fault: I, he, you.
+- Who for the doer. Whom for the object. Whose for owning.
+- Each other for two. One another for more than two.
+# Adjective
+An adjective is a word that tells more about a noun.
+| Positive | Comparative | Superlative
+| good | better | best
+| bad | worse | worst
+| little | less | least
+| many, much | more | most
+| tall | taller | tallest
+- Than after a comparative. To after senior, junior, superior, inferior, prior.
+- The before a superlative: the tallest boy.
+- Few and many with things you can count. Little and much with things you cannot.
+- A few means some. Few means almost none.
+- Never two degrees: "more better" is wrong.
+# Articles
+| Article | Use | Example
+| a | Before a consonant sound | a university, a one-rupee coin
+| an | Before a vowel sound | an hour, an honest man, an MLA
+| the | Known or only one | the Sun, the Ganga, the Bible, the rich
+| No article | Names, meals, languages, games | He plays cricket; he speaks Punjabi
+! Look at the sound, not the letter: a European, an hour.
+? He is ____ honest man. :: a | *an | the | no article :: The h is silent.
+? She studies in ____ university. :: *a | an | no article | some :: The first sound is "yu".
+? ____ Ganga is a holy river. :: A | An | *The | No article :: Rivers take the.
+? The plural of "criterion" is: :: criterions | *criteria | criterias | criterium :: Like phenomenon, phenomena.
+? He gave me ____ advice. :: an | many | *some | few :: Advice has no plural and no a or an.
+? This is between you and ____. :: I | *me | mine | myself :: After a preposition use me.
+? He is senior ____ me. :: than | *to | from | of :: No than after senior.
+? "Honesty" is a: :: Common noun | Material noun | Collective noun | *Abstract noun :: It cannot be touched.
+? The two sisters love ____. :: one another | *each other | themself | every one :: Each other for two.
+? This is the ____ of the two books. :: best | *better | good | most good :: For two use the comparative.
+? There is ____ milk in the glass, so I cannot make tea. :: few | a few | *little | many :: Milk cannot be counted; little means almost none.
+? The boy ____ I met is my cousin. :: which | who | *whom | whose :: He is the object of "met".
+
+@ en-prep | English | Preposition, conjunction, adverb and connectors | Fixed prepositions, pairs, place of adverbs
+# Prepositions of time and place
+A preposition is a word that shows the link of a noun with other words: in, on, at, to.
+| Word | Time | Place
+| at | at 5 o'clock, at night | at the door, at Nabha
+| on | on Monday, on 26 January | on the table
+| in | in May, in 2026 | in the box, in India
+- Since + point, for + period. By + last time: by Friday.
+- Between two. Among more than two. Beside means near. Besides means also.
+- In (rest) and into (moving in). On and upon.
+# Fixed prepositions
+| Word | Takes
+| afraid, fond, proud, full, jealous | of
+| good, bad, angry (at a thing) | at
+| angry (with a person), pleased, satisfied | with
+| depend, insist, rely | on
+| married, addicted, used, similar | to
+| interested, believe, succeed | in
+| famous, wait, apologise | for
+| different, prevent, suffer, abstain | from
+| die (of illness), die (from wound) | of, from
+No preposition after: discuss, enter, reach, resemble, marry, order, attack. "We discussed the plan."
+# Conjunctions that go in pairs
+A conjunction is a word that joins words or sentences: and, but, or, because.
+| Pair | Example
+| either … or | Either he or she
+| neither … nor | Neither he nor she
+| both … and | Both he and she
+| not only … but also | Not only wise but also kind
+| so … that | So weak that he fell
+| no sooner … than | No sooner did I sit than it rang
+| hardly, scarcely … when | Hardly had I sat when it rang
+| though … yet | Though poor, yet he is honest
+| lest … should | Run lest you should miss the bus
+| as … as | As tall as
+# Adverbs
+An adverb is a word that tells more about a verb, an adjective or another adverb.
+| Kind | Example
+| Manner | slowly, well
+| Time | now, yesterday
+| Place | here, there
+| Degree | very, too, enough
+| Frequency | often, never
+- Never, often, always go before the main verb: He always comes late.
+- Enough comes after the adjective: tall enough.
+- Hard means with effort. Hardly means almost not.
+- Do not use two negatives: "I do not know nothing" is wrong.
+# Sentence connectors
+| Use | Words
+| Add | moreover, besides, also
+| Opposite | however, but, on the other hand
+| Result | therefore, so, thus
+| Reason | because, as, since
+| Condition | if, unless
+| Example | for example, such as
+! Unless already has "not" in it. "Unless you do not work" is wrong.
+? He is fond ____ music. :: with | in | *of | at :: Fond takes of.
+? She has been ill ____ Monday. :: for | *since | from | by :: Monday is a point of time.
+? We discussed ____ the matter. :: about | on | over | *no preposition :: Discuss takes no preposition.
+? No sooner did he see me ____ he ran away. :: when | then | *than | that :: No sooner … than.
+? Hardly had I slept ____ the phone rang. :: than | *when | then | that :: Hardly … when.
+? Work hard ____ you should fail. :: unless | *lest | until | if :: Lest … should.
+? He is angry ____ me. :: at | *with | on | from :: With a person.
+? He was ill; ____, he came to school. :: therefore | because | *however | so that :: It shows the opposite.
+? He is ____ to reach the shelf. :: enough tall | *tall enough | too tall | so tall :: Enough comes after the adjective.
+? He insisted ____ going. :: in | at | *on | for :: Insist on.
+? The money was shared ____ the four brothers. :: between | *among | beside | in :: More than two.
+? I will not go ____ you come. :: if | *unless | lest | because :: Unless means if not.
+
+@ en-verbal1 | English | Reading, cloze test and fillers | Methods with solved passages
+# Reading comprehension
+1. Read the questions first. 2. Read the passage once without stopping. 3. Find the line for each question. 4. Cut wrong options. 5. Do not use your own knowledge.
+| Question asks | What to do
+| Main idea or title | Look at the first and last lines
+| Fact | Go back and find it
+| Meaning of a word | Put each option in the line
+| "It can be inferred" | Not said, but surely true
+| Tone | Look at the adjectives
+Passage: "Punjab once had thousands of village ponds. They held rain water, gave water to cattle and filled the wells. When tube wells came, people forgot the ponds. Many were filled with waste. Today the water below the ground is falling, and some villages are cleaning their ponds again. The old wisdom is slowly coming back."
+# Cloze test
+Read all the text first. Look at the words on both sides. See grammar, then meaning. Fill the easy ones first.
+Text: "Reading is a good (1)____. It gives us knowledge (2)____ joy. A person who reads daily (3)____ better."
+Answers: 1 habit (noun after good). 2 and (joins two nouns). 3 writes (singular, present).
+# Fillers
+| Look for | Example
+| Grammar sign | He has ____ (third form)
+| Opposite sign: but, though | Though rich, he is humble
+| Same sign: and, also | Wise and learned
+| Fixed pair | aware of, capable of
+# Match the columns
+Join the first half with the second half so that both grammar and sense are right.
+| Column A | Column B
+| If you heat ice, | it melts.
+| Although he was tired, | he went on working.
+| She is so kind | that all love her.
+# Word replacement
+Change the marked word with a word that fits better. "He made (committed) a crime."
+| Wrong pair | Right pair
+| make a crime | commit a crime
+| do a mistake | make a mistake
+| give an exam | take an exam
+| say a lie | tell a lie
+| strong rain | heavy rain
+| see a dream | have a dream
+? In the passage on ponds, why did people forget the ponds? :: Rain stopped | *Tube wells came | Cattle were sold | Ponds were too deep :: The third sentence says it.
+? In the passage on ponds, which is the best title? :: Life of cattle | *The return of the village pond | Tube wells for all | How to dig a well :: The last lines speak of ponds coming back.
+? In the passage on ponds, "wisdom" is nearest to: :: Money | Water | *Good knowledge | Machine :: Old wisdom means what elders knew.
+? Fill: Though he is poor, he is ____. :: greedy | *generous | weak | ill :: Though needs an opposite idea.
+? Fill: She is capable ____ doing it. :: to | for | *of | in :: Capable of.
+? Choose the right words: He ____ a crime. :: made | *committed | did up | told :: Commit goes with crime.
+? Choose the right words: There was ____ rain last night. :: strong | big | *heavy | hard :: Heavy rain is the natural pair.
+? "It can be inferred" means: :: It is written there | *It is surely true from what is written | It is the title | It is false :: You must work it out.
+? Match: "Although he was tired, ____" :: so he slept. | *he went on working. | because he worked. | and tired. :: Although shows an opposite.
+? In a cloze test, first you should: :: Fill the first blank | *Read the whole text | Look at the options only | Guess :: The full sense helps.
+
+@ en-verbal2 | English | Sentence and para jumbles, improvement, summary | Order, odd one out, completion
+# Sentence jumbles
+Find the subject and verb. Join the fixed words. Put time and place last.
+Example: (P) in the morning (Q) the farmer (R) goes to his field (S) early → Q R S P: The farmer goes to his field early in the morning.
+# Para jumbles
+| Clue | Meaning
+| A name comes first, he or she later | Order of noun and pronoun
+| a … the | First "a pond", then "the pond"
+| But, therefore, also | Not the first line
+| First, then, at last | Order of time
+Example: P. He planted it near the gate. Q. Ravi bought a small mango plant. R. Now it gives fruit to the whole street. S. He gave it water each day. → Q P S R.
+# Odd one out
+Four lines are given. Three are on one topic. Example: A. Bees make honey. B. Bees help flowers. C. Bees live in groups. D. Honey is sold in glass jars. D is odd, as the rest are on the life of bees.
+# Sentence improvement
+| Wrong | Better
+| He is more cleverer | He is cleverer
+| I look forward to meet you | I look forward to meeting you
+| One must do his duty | One must do one's duty
+| He is too weak that he cannot walk | He is so weak that he cannot walk
+| Unless you do not hurry | Unless you hurry
+| He denied to go | He refused to go
+| She avoided to meet me | She avoided meeting me
+| I prefer tea than coffee | I prefer tea to coffee
+# Paragraph completion
+The last line must follow from the text. It should bring no new topic. Keep the same tone.
+# Summary of a paragraph
+Take the main idea and leave out examples. Use your own words. One-third length or less.
+Text: "Trees give shade, fruit and clean air. They hold the soil and call the rain. Yet we cut them for roads and houses." Summary: Trees help us in many ways, but we are losing them to building work.
+! After "look forward to" and "used to (habit now)" use -ing: I am used to walking.
+? Arrange: (P) to school (Q) every day (R) she (S) walks. :: P Q R S | *R S P Q | S R P Q | R P S Q :: She walks to school every day.
+? Arrange: P. He opened it slowly. Q. A boy found an old box. R. Inside was a map. S. It was locked with a rope. :: P Q R S | *Q S P R | Q R S P | S Q P R :: Box first, rope next, then opening, then the map.
+? Which word mostly cannot start a paragraph? :: Once | *Therefore | India | Many :: It needs something before it.
+? Improve: I look forward to meet you. :: *to meeting | to met | for meet | meet :: To here is a preposition.
+? Improve: He is too weak that he cannot walk. :: very weak that | *so weak that | too weak as | much weak that :: So … that.
+? Odd one out: A. Milk has calcium. B. Milk builds bones. C. Milk is good for children. D. Milkmen come early. :: A | B | C | *D :: The rest are on the value of milk.
+? Improve: One must keep his word. :: *one's | their | your | our :: One … one's.
+? Improve: She avoided to answer. :: to answering | *answering | answer | answered :: Avoid takes -ing.
+? A summary should have: :: All the examples | *The main idea in fewer words | New ideas | The same words :: Leave out examples.
+? Improve: I prefer milk than tea. :: over than | from | *to | for :: Prefer … to.
+
+@ en-vocab1 | English | Synonyms, antonyms, confused words and spelling | Lists to learn
+# Synonyms
+| Word | Same meaning
+| abandon | leave
+| abundant | plenty
+| brave | bold, valiant
+| candid | frank
+| cautious | careful
+| commence | begin
+| diligent | hard-working
+| eminent | famous
+| feeble | weak
+| generous | kind, giving
+| hostile | unfriendly
+| huge | enormous
+| lucid | clear
+| obstinate | stubborn
+| prudent | wise
+| rapid | quick
+| scarce | rare
+| tranquil | calm
+| vacant | empty
+| wrath | anger
+# Antonyms
+| Word | Opposite
+| accept | reject
+| ancient | modern
+| artificial | natural
+| bitter | sweet
+| expand | contract
+| fertile | barren
+| humble | proud
+| import | export
+| include | exclude
+| maximum | minimum
+| optimist | pessimist
+| permanent | temporary
+| rigid | flexible
+| success | failure
+| transparent | opaque
+| victory | defeat
+| virtue | vice
+| voluntary | compulsory
+# Words often confused
+| Pair | Meaning
+| accept, except | take; leave out
+| advice, advise | noun; verb
+| affect, effect | verb; result
+| beside, besides | near; also
+| canvas, canvass | cloth; ask for votes
+| cite, site, sight | quote; place; view
+| complement, compliment | completes; praise
+| council, counsel | group; advice
+| dairy, diary | milk place; daily book
+| desert, dessert | sandy land; sweet dish
+| device, devise | tool; to plan
+| eligible, illegible | fit to be chosen; cannot be read
+| emigrate, immigrate | leave a country; come into one
+| lose, loose | not win; not tight
+| principal, principle | head; rule
+| quiet, quite | silent; fully
+| stationary, stationery | not moving; paper and pens
+| weather, whether | rain and sun; if
+# Spellings asked most
+accommodation, achievement, beginning, believe, calendar, committee, definitely, embarrass, environment, February, government, grammar, guarantee, humorous, immediately, independent, maintenance, millennium, necessary, noticeable, occasion, occurrence, parliament, privilege, questionnaire, receive, recommend, restaurant, rhythm, separate, successful, surprise, tomorrow, Wednesday.
+~ StationEry has E for Envelope. StationAry has A for At rest.
+? Synonym of "candid": :: secret | *frank | sweet | proud :: A candid person speaks openly.
+? Synonym of "commence": :: end | command | *begin | comment :: Think of commencement.
+? Antonym of "transparent": :: clear | thin | *opaque | bright :: Opaque does not let light pass.
+? Antonym of "virtue": :: truth | *vice | value | power :: Vice is a bad habit.
+? Choose the right word: He gave me good ____. :: advise | *advice | advices | advising :: Advice is the noun.
+? Choose the right word: The bus was ____. :: stationery | *stationary | stationry | station :: It did not move.
+? Which spelling is correct (it means "apart")? :: seperate | *separate | separete | saperate :: There is "a rat" in separate.
+? Which spelling is correct (a group of members)? :: comittee | committe | *committee | commitee :: Two m, two t, two e.
+? His handwriting is ____. :: eligible | *illegible | elligible | intelligible not :: It cannot be read.
+? Synonym of "obstinate": :: soft | *stubborn | quick | honest :: One who does not change his mind.
+? Antonym of "fertile": :: green | wet | *barren | rich :: Nothing grows on barren land.
+? Which spelling is correct (something that happens)? :: occurence | ocurrence | *occurrence | occurrance :: Two c, two r.
+
+@ en-vocab2 | English | One-word substitution, idioms and phrasal verbs | Lists to learn
+# One word for many
+| Meaning | Word
+| One who does not believe in God | Atheist
+| One who can use both hands | Ambidextrous
+| One who knows everything | Omniscient
+| One who is present everywhere | Omnipresent
+| One who eats everything | Omnivorous
+| One who cannot be corrected | Incorrigible
+| One who loves books | Bibliophile
+| One who looks at the dark side | Pessimist
+| One who speaks many languages | Polyglot
+| One who does not drink alcohol | Teetotaller
+| One who collects stamps | Philatelist
+| One who leaves his country to live in another | Emigrant
+| A child whose parents are dead | Orphan
+| A woman whose husband is dead | Widow
+| A place for dead bodies in a hospital | Mortuary
+| A place where birds are kept | Aviary
+| A place where bees are kept | Apiary
+| Killing of a king | Regicide
+| Fear of water, of heights | Hydrophobia, acrophobia
+| That which cannot be avoided | Inevitable
+| That which cannot be heard | Inaudible
+| That which can be eaten | Edible
+| That which lasts a short time | Ephemeral
+| A paper with no name of the writer | Anonymous
+| Rule by one person | Autocracy
+| Rule by a few | Oligarchy
+| Study of the past | History
+| Study of living things | Biology
+| Study of the mind | Psychology
+| Medicine against poison | Antidote
+# Idioms
+An idiom is a group of words with a special meaning.
+| Idiom | Meaning
+| a piece of cake | very easy
+| a bolt from the blue | a sudden shock
+| a hard nut to crack | a difficult problem
+| apple of one's eye | very dear
+| beat about the bush | not come to the point
+| bell the cat | take a risky first step
+| break the ice | start a talk
+| burn one's fingers | suffer for a mistake
+| by hook or by crook | by any means
+| cry over spilt milk | be sad about what is past
+| get cold feet | lose courage
+| hit the nail on the head | say the exact thing
+| leave no stone unturned | try everything
+| let the cat out of the bag | tell a secret
+| nip in the bud | stop at the start
+| once in a blue moon | very rarely
+| red-handed | in the act
+| see eye to eye | agree
+| spill the beans | tell a secret
+| under the weather | ill
+# Phrasal verbs
+A phrasal verb is a verb joined with a small word such as up, off or out. The meaning changes.
+| Phrase | Meaning
+| break down | stop working
+| break out | start suddenly (war, fire)
+| bring up | raise a child
+| call off | cancel
+| call on | visit
+| carry on | continue
+| carry out | do, follow
+| come across | meet by chance
+| cut down | reduce
+| find out | discover
+| get over | recover
+| give in | yield
+| give up | stop, leave
+| look after | take care of
+| look down upon | think low of
+| look for | search
+| look into | examine
+| make out | understand
+| make up for | fill a loss
+| pass away | die
+| put off | delay
+| put out | make a fire stop
+| put up with | bear
+| run out of | have no more
+| set up | start
+| take after | be like (a parent)
+| take off | leave the ground; remove
+| turn down | refuse
+| turn up | come
+! Put off is to delay. Call off is to cancel.
+? One who does not believe in God is: :: Theist | *Atheist | Pessimist | Hermit :: Theist believes.
+? A place where bees are kept is an: :: Aviary | *Apiary | Aquarium | Armoury :: Aviary is for birds.
+? One who speaks many languages: :: Linguist only | *Polyglot | Bilingual | Orator :: Poly means many.
+? "Bell the cat" means: :: Help an animal | *Take a risky first step | Ring a bell | Tell a secret :: From the story of the mice.
+? "Nip in the bud" means: :: Cut flowers | *Stop at the start | Grow plants | Finish late :: Stop it before it grows.
+? "To let the cat out of the bag" is to: :: Lose a pet | *Tell a secret | Buy something | Be free :: Spill the beans is the same.
+? "Put off" means: :: Wear | Cancel | *Delay | Throw :: Call off means cancel.
+? "Look after" means: :: Search | *Take care of | Examine | Follow :: Look for means search.
+? War ____ in 1939. :: broke down | *broke out | broke up | broke in :: Break out is to start suddenly.
+? "Put up with" means: :: Build | Lift | *Bear | Hang :: I cannot put up with this noise.
+? That which cannot be heard is: :: Invisible | *Inaudible | Illegible | Inedible :: Audio has the same root.
+? She takes ____ her mother. :: *after | up | off | on :: Take after is to be like.
+? Fear of water is: :: Acrophobia | *Hydrophobia | Claustrophobia | Pyrophobia :: Hydro means water.

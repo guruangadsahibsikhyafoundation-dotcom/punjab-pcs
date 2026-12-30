@@ -1,0 +1,605 @@
+@ comp-intro | Computer | Introduction and generations of computers | What a computer is, history, five generations, types
+# What is a computer?
+A computer is a machine that takes data, works on it and gives a result. Input → Process → Output → Storage.
+- Good points: speed, accuracy, storage, does not get tired, does many jobs.
+- Limits: no mind of its own, no feeling. Wrong input gives wrong output (GIGO).
+- Charles Babbage is the father of the computer. Alan Turing is called the father of computer science and AI.
+- Ada Lovelace is called the first programmer.
+# Early machines
+| Machine | Year | By
+| Abacus | Very old | China in the usual account
+| Pascaline | 1642 | Blaise Pascal
+| Difference Engine | 1822 | Charles Babbage
+| Analytical Engine | 1837 | Charles Babbage
+| ENIAC | 1946 | Eckert and Mauchly; first general electronic computer
+| UNIVAC | 1951 | First sold for business in the USA
+# Five generations
+| Generation | Years (about) | Main part | Language
+| First | 1940–56 | Vacuum tube | Machine language
+| Second | 1956–63 | Transistor | Assembly, COBOL, FORTRAN
+| Third | 1964–71 | Integrated circuit (IC) | High-level languages
+| Fourth | 1971 to now | Microprocessor (VLSI) | C, C++, Java
+| Fifth | Now and next | Artificial intelligence (ULSI) | AI tools
+# Types
+| By size | Use
+| Supercomputer | Weather, space; PARAM is Indian (1991)
+| Mainframe | Banks, railways
+| Minicomputer | Small offices
+| Microcomputer | PC, laptop, phone
+By work: analog, digital and hybrid.
+~ Order of parts: V-T-I-M-A (Vacuum tube, Transistor, IC, Microprocessor, AI).
+! The IC belongs to the third generation. The microprocessor belongs to the fourth.
+? Who is the father of the computer? :: Alan Turing | *Charles Babbage | Blaise Pascal | Bill Gates :: He made the Analytical Engine plan.
+? The main part of the first generation was the: :: Transistor | IC | *Vacuum tube | Microprocessor :: These machines were big and hot.
+? Transistors were used in the: :: First generation | *Second generation | Third generation | Fourth generation :: They were smaller than tubes.
+? IC stands for: :: Internal Circuit | *Integrated Circuit | Input Card | Internet Code :: Third generation.
+? ENIAC was made in: :: 1822 | 1936 | *1946 | 1971 :: In the USA.
+? India's first supercomputer series is: :: ENIAC | UNIVAC | *PARAM | Deep Blue :: Made by C-DAC, Pune in 1991.
+? GIGO means: :: Good In, Good Out | *Garbage In, Garbage Out | Go In, Go Out | Get Input, Get Output :: Wrong data gives a wrong result.
+? Artificial intelligence is linked with the: :: Second generation | Third generation | Fourth generation | *Fifth generation :: It is still growing.
+? Who is called the first programmer? :: Grace Hopper | *Ada Lovelace | Alan Turing | John Mauchly :: She worked with Babbage's design.
+? A computer that has both analog and digital parts is: :: Mini | Micro | *Hybrid | Mainframe :: Used in hospitals.
+
+@ comp-org | Computer | Organisation of a computer and memory | CPU, RAM, ROM, units
+# Parts inside
+| Part | Work
+| CPU | Brain of the computer
+| ALU | Sums and logic
+| Control Unit (CU) | Gives orders to all parts
+| Registers | Very small and fastest memory in the CPU
+| Motherboard | Main board that joins all parts
+| SMPS | Gives power
+CPU = ALU + CU + registers. CPU speed is measured in GHz.
+# Primary memory
+| RAM | ROM
+| Random Access Memory | Read Only Memory
+| Lost when power goes (volatile) | Stays (non-volatile)
+| Holds work now going on | Holds the start-up program (BIOS)
+| SRAM, DRAM | PROM, EPROM, EEPROM
+Cache is fast memory between the CPU and RAM.
+# Secondary memory
+| Device | Kind
+| Hard disk (HDD) | Magnetic
+| SSD, pen drive, memory card | Flash
+| CD (about 700 MB), DVD (4.7 GB), Blu-ray (25 GB) | Optical
+| Magnetic tape | Reads in order only
+# Speed order, fast to slow
+Registers → Cache → RAM → SSD → Hard disk → Optical disk → Tape.
+# Units
+| Unit | Equal to
+| 1 nibble | 4 bits
+| 1 byte | 8 bits
+| 1 KB | 1,024 bytes
+| 1 MB | 1,024 KB
+| 1 GB | 1,024 MB
+| 1 TB | 1,024 GB
+| 1 PB | 1,024 TB
+# Number systems
+| System | Base | Digits
+| Binary | 2 | 0, 1
+| Octal | 8 | 0–7
+| Decimal | 10 | 0–9
+| Hexadecimal | 16 | 0–9 and A–F
+Example: 13 in binary is 1101, because 8 + 4 + 0 + 1 = 13.
+! RAM is volatile. ROM is non-volatile.
+? 1 byte is equal to: :: 4 bits | *8 bits | 16 bits | 1,024 bits :: 4 bits make a nibble.
+? Which memory is lost when the power goes? :: ROM | Hard disk | *RAM | Pen drive :: It is volatile.
+? Sums are done by the: :: CU | *ALU | RAM | SMPS :: Arithmetic Logic Unit.
+? The fastest memory is: :: RAM | Cache | Hard disk | *Register :: It is inside the CPU.
+? 1 GB is equal to: :: 1,024 KB | *1,024 MB | 1,024 TB | 1,000 bytes :: 1 TB is 1,024 GB.
+? The binary form of 13 is: :: 1011 | *1101 | 1110 | 1001 :: 8 + 4 + 1.
+? The base of hexadecimal is: :: 2 | 8 | 10 | *16 :: It uses 0–9 and A–F.
+? The start-up program is kept in: :: RAM | *ROM | Cache | Printer :: It is called BIOS.
+? Which is optical storage? :: Pen drive | Hard disk | *DVD | SSD :: A laser reads it.
+? The order small to big is: :: MB, KB, GB, TB | KB, GB, MB, TB | *KB, MB, GB, TB | TB, GB, MB, KB :: Each is 1,024 times the last.
+
+@ comp-devices | Computer | Peripheral devices | Input, output and both
+# Input devices
+| Device | Use
+| Keyboard | Typing; 12 function keys
+| Mouse, trackball, joystick | Pointing
+| Scanner | Picture of paper to file
+| Microphone | Sound
+| Webcam | Video
+| OMR | Reads filled circles in an answer sheet
+| OCR | Turns printed letters into text
+| MICR | Reads magnetic ink on cheques
+| Bar code and QR reader | Shops, payments
+| Biometric reader | Finger, eye
+# Output devices
+| Device | Use
+| Monitor (LCD, LED) | Soft copy
+| Printer | Hard copy
+| Plotter | Big maps and plans
+| Speaker | Sound
+| Projector | Big screen
+# Both input and output
+Touch screen, modem, headset with mic, digital camera in many books, network card.
+# Printers
+| Impact (touches paper) | Non-impact
+| Dot matrix, daisy wheel, line printer | Inkjet, laser, thermal
+Printer quality is in DPI (dots per inch). A pixel is the smallest dot on a screen.
+# Ports
+USB, HDMI (picture and sound), VGA (picture), Ethernet RJ-45 (network), audio jack.
+! OMR reads marks. OCR reads letters. MICR reads cheque ink.
+? The answer sheets of exams are read by: :: OCR | *OMR | MICR | Plotter :: Optical Mark Reader.
+? Cheques are read by: :: OMR | OCR | *MICR | QR :: Magnetic Ink Character Recognition.
+? Which is an output device? :: Scanner | Mouse | *Plotter | Microphone :: It draws big maps.
+? Which is both input and output? :: Keyboard | *Touch screen | Speaker | Scanner :: You touch it and also see on it.
+? A laser printer is: :: Impact | *Non-impact | Daisy wheel | Line printer :: It does not strike the paper.
+? DPI is linked with: :: Sound | Speed of CPU | *Print quality | Memory :: Dots per inch.
+? Hard copy means: :: A hard disk | *Output on paper | A locked file | A CD :: Soft copy is on the screen.
+? The smallest dot on a screen is a: :: Byte | *Pixel | Port | Node :: Short for picture element.
+? Which cable carries both picture and sound? :: VGA | *HDMI | RJ-45 | PS/2 :: VGA carries only picture.
+
+@ comp-software | Computer | Computer software and languages | System, application, utility, operating system
+# Hardware and software
+Hardware can be touched. Software is a set of programs. Firmware is software fixed in hardware.
+# Kinds of software
+| Kind | Examples
+| System software | Operating system, device drivers, language translators
+| Application software | MS Word, Excel, browser, Tally
+| Utility software | Antivirus, disk clean-up, backup, WinZip
+| Open source | Linux, LibreOffice, Firefox
+| Freeware | Free to use, code not open
+| Shareware | Free for some days
+# Operating system
+It runs the computer and joins the user, the hardware and other software.
+| OS | By
+| Windows | Microsoft
+| macOS, iOS | Apple
+| Android | Google (on a Linux base)
+| Linux | Linus Torvalds, 1991
+| BOSS | C-DAC, India
+Work: memory, files, devices, security, many jobs at once. Starting a computer is booting. Cold boot is from off. Warm boot is a restart.
+# Languages
+| Level | Example
+| Machine language | 0 and 1
+| Assembly language | Short words (mnemonics)
+| High-level language | C, Java, Python
+# Translators
+| Translator | Work
+| Assembler | Assembly to machine code
+| Compiler | Whole program at once
+| Interpreter | Line by line
+# File types
+| Ending | File
+| .docx | Word
+| .xlsx | Excel
+| .pptx | PowerPoint
+| .pdf | Document that looks the same everywhere
+| .jpg, .png | Picture
+| .mp3 | Sound
+| .mp4 | Video
+| .exe | Program
+! MS Word is application software, not system software.
+? Which is system software? :: MS Word | *Windows | Tally | Chrome :: It is an operating system.
+? Antivirus is: :: Hardware | Firmware | *Utility software | A language :: It keeps the system healthy.
+? A compiler translates: :: Line by line | *The whole program at once | Only pictures | Only assembly :: An interpreter goes line by line.
+? Linux was made by: :: Bill Gates | *Linus Torvalds | Steve Jobs | Tim Berners-Lee :: In 1991.
+? BOSS is an operating system from: :: USA | China | *India | Japan :: Made by C-DAC.
+? Restarting a computer that is on is called: :: Cold boot | *Warm boot | Log in | Format :: Cold boot is from off.
+? The computer understands directly: :: English | C | *Machine language | Python :: Only 0 and 1.
+? The ending .xlsx belongs to: :: Word | *Excel | PowerPoint | Paint :: A workbook.
+? Which is open source? :: Windows | MS Office | *Linux | macOS :: Its code can be seen and changed.
+
+@ comp-word | Computer | MS Word | Tabs, tools, page setup, mail merge
+# Main facts
+- Word is for letters, reports and books (word processing). File ending: .docx.
+- The strip of tools at the top is the Ribbon. The bar at the bottom is the Status bar.
+- The first file is called Document1.
+- Default font: Aptos in new versions; Calibri in older ones. Size 11 or 12.
+# Tabs
+| Tab | Tools
+| Home | Font, paragraph, copy, paste, find and replace
+| Insert | Table, picture, shape, header, footer, page number, link
+| Design | Themes, watermark, page border
+| Layout | Margins, portrait or landscape, columns
+| References | Table of contents, footnote
+| Mailings | Mail merge, labels
+| Review | Spelling, comments, track changes, word count
+| View | Zoom, ruler, print layout
+# Words to know
+| Word | Meaning
+| Mail merge | One letter to many people with their own names
+| Thesaurus | Words with the same meaning
+| Drop cap | Big first letter
+| Gutter | Extra margin for binding
+| Superscript | x² above the line
+| Subscript | H₂O below the line
+| Portrait and landscape | Tall page and wide page
+| Red line under a word | Spelling mistake
+| Alignment | Left, centre, right, justify
+# Steps for mail merge
+Main letter → list of names → insert fields → preview → finish.
+! Watermark and page border are in the Design tab in new versions, not in Insert.
+? MS Word is: :: An operating system | *A word processor | A browser | A language :: It is for documents.
+? One letter to many people is made with: :: Drop cap | *Mail merge | Watermark | Macro only :: It is in the Mailings tab.
+? H₂O uses: :: Superscript | *Subscript | Drop cap | Bold :: The 2 is below the line.
+? A wide page is called: :: Portrait | *Landscape | Gutter | Justify :: Portrait is tall.
+? A red line under a word shows a: :: Link | *Spelling mistake | Comment | New page :: Right click for help.
+? The tab for table and picture is: :: Home | *Insert | Review | View :: Header and footer are also there.
+? The extra margin for binding is the: :: Footer | Ruler | *Gutter | Column :: Used in books.
+? Words with the same meaning are found in: :: Spelling | *Thesaurus | Word count | Find :: In the Review tab.
+? Text even on both sides is: :: Left aligned | Centred | *Justified | Indented :: Shortcut Ctrl + J.
+
+@ comp-excel | Computer | MS Excel | Cells, formulas, charts
+# Main facts
+- Excel is a spreadsheet program. File ending: .xlsx. A file is a workbook. It has worksheets.
+- A cell is where a row and a column meet. Its address is like B5.
+| Point | Number
+| Rows in a sheet | 1,048,576
+| Columns in a sheet | 16,384
+| Last column | XFD
+# Formulas
+Each formula starts with =.
+| Formula | Work
+| =SUM(A1:A5) | Adds
+| =AVERAGE(A1:A5) | Average
+| =MAX(A1:A5), =MIN(A1:A5) | Biggest, smallest
+| =COUNT(A1:A5) | Counts cells with numbers
+| =COUNTA(A1:A5) | Counts cells that are not empty
+| =IF(A1>=40,"Pass","Fail") | Choice
+| =TODAY() | Date of today
+| =VLOOKUP(…) | Finds a value in a table
+| =ROUND(A1,2) | Two decimals
+# Solved
+A1 = 10, A2 = 20, A3 = 30. =SUM(A1:A3) gives 60. =AVERAGE(A1:A3) gives 20. =A1+A2*2 gives 50, because × comes before +.
+# References
+| Kind | Looks like | When copied
+| Relative | A1 | Changes
+| Absolute | $A$1 | Does not change
+| Mixed | $A1 or A$1 | One part changes
+F4 changes the kind of reference.
+# Errors
+| Error | Reason
+| ##### | Column is not wide enough
+| #DIV/0! | Divided by zero
+| #NAME? | Wrong name of a formula
+| #REF! | Cell was deleted
+| #VALUE! | Wrong kind of data
+# Tools
+Sort, Filter, Freeze Panes, Chart (column, bar, pie, line), Pivot Table, Conditional Formatting, Fill Handle.
+! COUNT counts only numbers. COUNTA counts all filled cells.
+? Each formula in Excel starts with: :: + | # | *= | @ :: The equal sign.
+? =SUM(2,3)*2 gives: :: 8 | *10 | 12 | 7 :: 5 × 2.
+? $A$1 is: :: Relative | *Absolute | Mixed | Wrong :: It does not change when copied.
+? ##### in a cell means: :: Divided by zero | *The column is too narrow | Wrong name | Cell deleted :: Make the column wider.
+? The address of the cell in column C and row 7 is: :: 7C | *C7 | C-7-1 | R7C :: Column letter comes first.
+? If A1 = 5 and A2 = 3, then =A1+A2*2 gives: :: 16 | *11 | 13 | 10 :: 3 × 2 = 6, then + 5.
+? A file in Excel is called a: :: Document | Slide | *Workbook | Page :: It has worksheets.
+? Which keeps the top row on the screen? :: Filter | Sort | *Freeze Panes | Merge :: It is in the View tab.
+? The last column in new Excel is: :: IV | ZZ | *XFD | XYZ :: There are 16,384 columns.
+? Which counts all filled cells? :: COUNT | *COUNTA | SUM | MAX :: COUNT is only for numbers.
+
+@ comp-ppt | Computer | MS PowerPoint | Slides, views, animation, show
+# Main facts
+- PowerPoint makes slide shows. File ending: .pptx. A show file is .ppsx.
+- A file is a presentation. One page is a slide.
+- The first slide is mostly the Title slide.
+# Words to know
+| Word | Meaning
+| Slide layout | Place of title, text and picture
+| Theme | Set of colours and fonts
+| Slide Master | Changes all slides at once
+| Transition | Effect between two slides
+| Animation | Effect on text or picture in a slide
+| Notes | Help for the speaker
+| Handout | Many slides on one page for print
+| Hyperlink | Jump to a slide, file or website
+# Views
+| View | Use
+| Normal | Work on slides
+| Slide Sorter | See all slides small and change order
+| Notes Page | Write notes
+| Reading View | See the show in a window
+| Slide Show | Full screen
+# Keys
+| Key | Work
+| F5 | Start from the first slide
+| Shift + F5 | Start from this slide
+| Ctrl + M | New slide
+| Ctrl + D | Copy of the slide
+| Esc | End the show
+| B | Black screen in a show
+| W | White screen in a show
+# A good slide
+Six lines at most, big letters, one idea, one picture, dark text on a light page.
+! Transition is between slides. Animation is inside a slide.
+? The show starts from the first slide with: :: F1 | F2 | *F5 | F12 :: Shift + F5 is from this slide.
+? The effect between two slides is: :: Animation | *Transition | Theme | Layout :: Animation is for things in a slide.
+? A new slide is added with: :: Ctrl + N | *Ctrl + M | Ctrl + S | Ctrl + P :: Ctrl + N makes a new file.
+? Which changes all slides at once? :: Handout | *Slide Master | Notes | Zoom :: It holds the common design.
+? The best view to change the order of slides is: :: Notes Page | *Slide Sorter | Reading View | Slide Show :: All slides are seen small.
+? The file ending of a presentation is: :: .docx | .xlsx | *.pptx | .pdf :: .ppsx opens as a show.
+? Which key ends a slide show? :: Enter | *Esc | Tab | Home :: Escape.
+? Many slides on one printed page are called: :: Notes | *Handouts | Themes | Links :: For the people who listen.
+
+@ comp-internet | Computer | Internet and e-mail | Web, browsers, addresses, e-mail parts
+# Internet and Web
+- Internet: a network of networks. It grew from ARPANET, 1969, USA.
+- World Wide Web: pages with links. Tim Berners-Lee, 1989.
+- Internet for the public in India: 15 August 1995, by VSNL.
+| Word | Meaning
+| Browser | Program to see web pages: Chrome, Edge, Firefox, Safari
+| Search engine | Finds pages: Google, Bing
+| Website, home page | Set of pages, and its first page
+| URL | Address of a page
+| ISP | Company that gives internet, such as BSNL
+| Wi-Fi | Internet without wire
+| Cookie | Small file by which a site knows you
+| Download, upload | Take from the net, put on the net
+| Cloud | Files kept on the internet, such as Google Drive
+| Bandwidth | Speed, in bits per second (bps)
+# Protocols
+| Protocol | Work
+| HTTP, HTTPS | Web pages; S means secure
+| FTP | Files
+| SMTP | Sends mail
+| POP3, IMAP | Brings mail
+| TCP/IP | Base of the internet
+| DNS | Turns a name into an IP address
+| VoIP | Calls on the net
+# Domains
+.com business; .org organisation; .edu study; .gov government; .net network; .in India; .nic.in and .gov.in Indian government.
+# Networks
+| Network | Area
+| PAN | Around one person
+| LAN | Room or building
+| MAN | City
+| WAN | Country or world
+# E-mail
+- First e-mail: Ray Tomlinson, 1971. He used the @ sign.
+- Address: name@domain, such as student@example.com.
+| Part | Meaning
+| To | Main person
+| Cc | Carbon copy; all can see it
+| Bcc | Blind copy; others cannot see it
+| Subject | Topic in one line
+| Attachment | File sent with the mail
+| Inbox, Outbox, Drafts | Came in, going out, not yet sent
+| Spam (junk) | Mail you did not ask for
+| Reply, Forward | Answer, send on
+! The Web is only a part of the internet. They are not the same.
+? The World Wide Web was made by: :: Ray Tomlinson | *Tim Berners-Lee | Vint Cerf | Bill Gates :: In 1989.
+? The internet grew from: :: UNIVAC | *ARPANET | NICNET | ERNET :: USA, 1969.
+? Which protocol sends e-mail? :: FTP | *SMTP | HTTP | DNS :: POP3 and IMAP bring it.
+? Bcc means: :: Best carbon copy | *Blind carbon copy | Back copy | Bold copy :: Others cannot see this name.
+? The letter S in HTTPS means: :: Speed | Server | *Secure | Site :: The data is locked on its way.
+? The first e-mail was sent by: :: *Ray Tomlinson | Tim Berners-Lee | Alan Turing | Steve Jobs :: In 1971.
+? Which is a browser? :: Google Search | Windows | *Firefox | Gmail :: Google Search is a search engine.
+? The network of one building is a: :: *LAN | MAN | WAN | PAN :: MAN is for a city.
+? DNS turns a name into: :: A picture | *An IP address | A password | A mail :: So that computers can find the site.
+? A file sent with a mail is an: :: Inbox | Address | *Attachment | Icon :: It has the clip sign.
+? Internet for the public began in India in: :: 1985 | 1991 | *1995 | 2000 :: 15 August, by VSNL.
+
+@ comp-osi | Computer | OSI and TCP/IP models | Seven layers and four layers
+# Why models?
+They show how data goes from one computer to another, step by step. OSI is by ISO, 1984.
+# Seven layers of OSI
+| No. | Layer | Work | Data name or device
+| 7 | Application | Used by programs: HTTP, FTP, SMTP, DNS | Data
+| 6 | Presentation | Changes form, locks and presses data | Data
+| 5 | Session | Starts and ends a talk | Data
+| 4 | Transport | Whole delivery; TCP, UDP | Segment
+| 3 | Network | Best path; IP address | Packet; router
+| 2 | Data Link | MAC address; finds errors | Frame; switch, bridge
+| 1 | Physical | Bits on wire or air | Bit; hub, repeater, cable
+~ Top to bottom: All People Seem To Need Data Processing.
+# TCP/IP model
+| TCP/IP layer | OSI layers in it
+| Application | 7, 6, 5
+| Transport | 4
+| Internet | 3
+| Network Access | 2, 1
+Some books split Network Access and count five layers.
+# TCP and UDP
+| TCP | UDP
+| Makes a link first | No link first
+| Sure delivery, slower | Fast, not sure
+| Web, mail, files | Live video, games, calls
+# Addresses
+| Address | Size
+| IPv4 | 32 bits, like 192.168.1.1
+| IPv6 | 128 bits
+| MAC | 48 bits, fixed in the network card
+# Devices
+| Device | Work
+| Hub | Sends to all
+| Switch | Sends to the right computer
+| Router | Joins networks
+| Repeater | Makes a weak signal strong
+| Modem | Digital to analog and back
+| Gateway | Joins two different kinds of network
+! A router works on layer 3. A switch works on layer 2.
+? How many layers are in the OSI model? :: 4 | 5 | *7 | 8 :: TCP/IP has four.
+? A router works on the: :: Physical layer | Data Link layer | *Network layer | Session layer :: Layer 3.
+? The data name in the Transport layer is: :: Bit | Frame | Packet | *Segment :: Packet is for the Network layer.
+? The size of an IPv4 address is: :: 16 bits | *32 bits | 48 bits | 128 bits :: IPv6 is 128 bits.
+? Which layer locks (encrypts) data? :: Session | *Presentation | Transport | Physical :: Layer 6.
+? TCP is: :: Fast and not sure | *Sure and with a link | Only for sound | A kind of cable :: UDP is fast and not sure.
+? The top layer of OSI is: :: Physical | Network | Session | *Application :: Physical is the lowest.
+? Which address is fixed in the network card? :: IP | *MAC | URL | DNS :: It has 48 bits.
+? Which device sends data to all computers? :: Switch | *Hub | Router | Gateway :: A switch sends to the right one.
+
+@ comp-malware | Computer | Malware and cyber safety | Virus, worm, Trojan and how to stay safe
+# Kinds of malware
+Malware means bad (malicious) software.
+| Kind | What it does
+| Virus | Joins a file and spreads when the file is opened
+| Worm | Spreads by itself on a network
+| Trojan horse | Looks useful, but is harmful
+| Spyware | Watches you in secret
+| Adware | Shows many ads
+| Ransomware | Locks files and asks for money
+| Keylogger | Notes each key you press
+| Rootkit | Hides deep in the system
+| Logic bomb | Works on a set date or event
+Creeper (1971) is called the first virus or worm. Brain (1986) was the first PC virus. WannaCry (2017) was ransomware.
+# Cyber crime
+| Word | Meaning
+| Phishing | False mail or link to steal passwords
+| Vishing, smishing | The same by call and by SMS
+| Hacking | Entering a system without leave
+| Spoofing | Acting as someone else
+| DoS attack | Too many requests, so a site stops
+| Identity theft | Using another person's details
+# Stay safe
+- Antivirus and updates. Strong passwords. Two-step login.
+- Never share an OTP or PIN. The bank never asks for it.
+- Do not open unknown links or files. Keep a backup.
+- Firewall: checks the traffic that comes in and goes out.
+- Cyber crime help line: 1930. Website: cybercrime.gov.in. IT Act 2000. CERT-In (2004) is the national team.
+! A worm needs no host file. A virus needs one.
+? Which spreads by itself on a network? :: Virus | *Worm | Adware | Keylogger :: A virus needs a file.
+? Which locks files and asks for money? :: Spyware | Adware | *Ransomware | Cookie :: WannaCry was one.
+? False mail to steal a password is: :: Hacking | *Phishing | Booting | Surfing :: By phone call it is vishing.
+? A program that looks useful but harms is a: :: Firewall | *Trojan horse | Browser | Patch :: Named after the Greek story.
+? The cyber crime help line of India is: :: 100 | 112 | 1098 | *1930 :: Call at once after a money fraud.
+? A firewall is used to: :: Cool the CPU | *Check network traffic | Print files | Make backups :: It can stop bad traffic.
+? A keylogger records: :: Sound | *Keys that you press | Photos only | Weather :: So passwords can be stolen.
+? The Indian law for cyber crime is the: :: *IT Act 2000 | RTI Act 2005 | Arms Act 1959 | NDPS Act 1985 :: Changed in 2008.
+
+@ comp-keys | Computer | Shortcut keys | Ctrl, Alt, Windows and function keys
+# For all programs
+| Keys | Work
+| Ctrl + C, X, V | Copy, cut, paste
+| Ctrl + Z, Y | Undo, redo
+| Ctrl + A | Select all
+| Ctrl + S | Save
+| Ctrl + P | Print
+| Ctrl + F | Find
+| Ctrl + N, O, W | New, open, close
+| Alt + F4 | Close the program
+| Alt + Tab | Change the window
+| Ctrl + Alt + Del | Security screen, Task Manager
+| Shift + Delete | Delete for ever (no Recycle Bin)
+# MS Word
+| Keys | Work
+| Ctrl + B, I, U | Bold, italic, underline
+| Ctrl + L, E, R, J | Left, centre, right, justify
+| Ctrl + H | Replace
+| Ctrl + K | Link
+| Ctrl + Enter | New page
+| Ctrl + ] and Ctrl + [ | Bigger and smaller letters
+| Shift + F3 | Change case
+| F7 | Spelling
+| F12 | Save As
+# MS Excel
+| Keys | Work
+| F2 | Edit the cell
+| F4 | Change the reference with $
+| F11 | Make a chart
+| Alt + = | AutoSum
+| Ctrl + ; | Date of today
+| Ctrl + Shift + ; | Time now
+| Alt + Enter | New line in a cell
+| Ctrl + Space, Shift + Space | Select column, row
+# Windows key
+| Keys | Work
+| Win + D | Show the desktop
+| Win + E | File Explorer
+| Win + L | Lock
+| Win + R | Run
+| Win + I | Settings
+| Win + V | Copied items list
+# Browser
+| Keys | Work
+| Ctrl + T, Ctrl + W | New tab, close tab
+| Ctrl + Shift + T | Open the closed tab again
+| Ctrl + Shift + N | Private window in Chrome
+| F5 | Load again
+| F11 | Full screen
+| Ctrl + D | Bookmark
+F1 is Help. F2 also renames a file.
+! F11 is full screen in a browser, but a chart sheet in Excel. F5 is reload in a browser, but the slide show in PowerPoint.
+? Ctrl + Z is for: :: Redo | *Undo | Zoom | Close :: Ctrl + Y is redo.
+? Which keys lock the computer? :: Win + D | Win + E | *Win + L | Win + R :: L for lock.
+? Centre alignment in Word is: :: Ctrl + C | *Ctrl + E | Ctrl + J | Ctrl + L :: Ctrl + C is copy.
+? Shift + Delete: :: Copies a file | Sends it to the Recycle Bin | *Deletes it for ever | Renames it :: Use it with care.
+? In Excel, F2 is used to: :: Save | *Edit the cell | Print | Close :: It also renames a file in Windows.
+? Replace in Word is: :: Ctrl + F | Ctrl + R | *Ctrl + H | Ctrl + G :: Ctrl + F is find.
+? Spelling check is: :: F1 | F5 | *F7 | F12 :: F12 is Save As.
+? A new tab in a browser is opened with: :: Ctrl + N | *Ctrl + T | Ctrl + W | Ctrl + D :: Ctrl + W closes it.
+? AutoSum in Excel is: :: Ctrl + S | *Alt + = | F4 | Ctrl + ; :: It writes the SUM formula.
+? Alt + F4 is used to: :: Change window | *Close the program | Print | Save :: Alt + Tab changes the window.
+
+@ comp-full | Computer | Full forms | About 60 short forms asked in exams
+# Computer parts
+| Short | Full form
+| CPU | Central Processing Unit
+| ALU | Arithmetic Logic Unit
+| RAM | Random Access Memory
+| ROM | Read Only Memory
+| BIOS | Basic Input Output System
+| SMPS | Switched Mode Power Supply
+| HDD | Hard Disk Drive
+| SSD | Solid State Drive
+| USB | Universal Serial Bus
+| LCD | Liquid Crystal Display
+| LED | Light Emitting Diode
+| CD | Compact Disc
+| DVD | Digital Versatile Disc
+| VGA | Video Graphics Array
+| HDMI | High-Definition Multimedia Interface
+| UPS | Uninterruptible Power Supply
+| GPU | Graphics Processing Unit
+# Internet
+| Short | Full form
+| WWW | World Wide Web
+| HTTP | Hypertext Transfer Protocol
+| HTML | Hypertext Markup Language
+| URL | Uniform Resource Locator
+| ISP | Internet Service Provider
+| IP | Internet Protocol
+| TCP | Transmission Control Protocol
+| FTP | File Transfer Protocol
+| SMTP | Simple Mail Transfer Protocol
+| POP | Post Office Protocol
+| IMAP | Internet Message Access Protocol
+| DNS | Domain Name System
+| LAN | Local Area Network
+| WAN | Wide Area Network
+| VPN | Virtual Private Network
+| Wi-Fi | Trade name (often written as Wireless Fidelity)
+| IoT | Internet of Things
+| VoIP | Voice over Internet Protocol
+# Data and codes
+| Short | Full form
+| ASCII | American Standard Code for Information Interchange
+| PDF | Portable Document Format
+| JPEG | Joint Photographic Experts Group
+| PNG | Portable Network Graphics
+| DBMS | Database Management System
+| SQL | Structured Query Language
+| OCR | Optical Character Recognition
+| OMR | Optical Mark Recognition
+| MICR | Magnetic Ink Character Recognition
+| COBOL | Common Business Oriented Language
+| FORTRAN | Formula Translation
+# Daily life
+| Short | Full form
+| OTP | One Time Password
+| PIN | Personal Identification Number
+| ATM | Automated Teller Machine
+| UPI | Unified Payments Interface
+| NEFT | National Electronic Funds Transfer
+| RTGS | Real Time Gross Settlement
+| IMPS | Immediate Payment Service
+| QR | Quick Response
+| SIM | Subscriber Identity Module
+| GPS | Global Positioning System
+| AI | Artificial Intelligence
+| CAPTCHA | Completely Automated Public Turing test to tell Computers and Humans Apart
+| C-DAC | Centre for Development of Advanced Computing
+| NIC | National Informatics Centre
+? URL stands for: :: Universal Radio Link | *Uniform Resource Locator | United Resource Line | User Record List :: It is the address of a page.
+? The full form of UPS is: :: Universal Power Supply | *Uninterruptible Power Supply | Unit Power System | Under Power Supply :: It gives power for some time after a cut.
+? HTML is: :: High Text Machine Language | *Hypertext Markup Language | Hyper Tool Main Link | Home Text Mail Language :: Web pages are made with it.
+? UPI stands for: :: United Payment India | *Unified Payments Interface | Universal Pay Internet | User Payment ID :: It is run by NPCI.
+? RTGS is: :: *Real Time Gross Settlement | Real Transfer Gross System | Ready To Go Service | Run Time General Settlement :: For big payments.
+? DBMS stands for: :: Data Base Main System | *Database Management System | Digital Base Machine System | Data Bank Money Service :: MS Access is one.
+? The full form of ASCII begins with: :: Automatic | Advanced | *American | Asian :: American Standard Code for Information Interchange.
+? GPS stands for: :: Global Power System | *Global Positioning System | General Post Service | Ground Point System :: India has NavIC.
+? VPN is: :: Very Private Net | Visual Public Network | *Virtual Private Network | Video Phone Number :: It makes a safe path on the internet.
+? SQL is a language for: :: Pictures | Sound | *Databases | Games :: Structured Query Language.

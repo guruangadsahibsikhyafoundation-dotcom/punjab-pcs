@@ -1,0 +1,269 @@
+@ ma-simple | Maths | Simplification, number series and quadratic equations | Order of work, quick values, x and y
+# Order: BODMAS
+Brackets → Of → Division → Multiplication → Addition → Subtraction. Division and multiplication go left to right.
+Solved: 12 + 8 ÷ 4 × 3 − 5 = 12 + 2 × 3 − 5 = 12 + 6 − 5 = 13.
+# Learn these
+| Number | Square | Cube
+| 11 | 121 | 1331
+| 12 | 144 | 1728
+| 13 | 169 | 2197
+| 14 | 196 | 2744
+| 15 | 225 | 3375
+| 16 | 256 | 4096
+| 18 | 324 | 5832
+| 20 | 400 | 8000
+| 25 | 625 | 15625
+# Fractions as percent
+| Fraction | Percent
+| 1/3 | 33.33%
+| 1/6 | 16.67%
+| 1/7 | 14.29%
+| 1/8 | 12.5%
+| 1/9 | 11.11%
+| 1/11 | 9.09%
+# Useful rules
+| Rule | Example
+| a² − b² = (a + b)(a − b) | 51² − 49² = 100 × 2 = 200
+| (a + b)² = a² + 2ab + b² | 103² = 10609
+| Number × 25 = number × 100 ÷ 4 | 48 × 25 = 1200
+| x% of y = y% of x | 8% of 25 = 25% of 8 = 2
+# Approximation
+Round first: 49.87 × 20.02 ≈ 50 × 20 = 1000. 24.9% of 801 ≈ 25% of 800 = 200.
+# Number series
+| Rule | Series | Next
+| × 2 + 1 | 3, 7, 15, 31 | 63
+| × 1, × 2, × 3 | 5, 5, 10, 30 | 120
+| Gaps of squares | 1, 2, 6, 15 | 31
+| Prime | 2, 3, 5, 7, 11 | 13
+| n³ − n | 0, 6, 24, 60 | 120
+# Quadratic equations
+x² + bx + c = 0. Find two numbers with sum b and product c, then change the signs.
+Solved: x² − 7x + 12 = 0 → 3 and 4 → x = 3, 4. y² − 11y + 30 = 0 → y = 5, 6. Each x is less than each y, so x < y.
+| Signs in the equation | Signs of the answers
+| +, + | −, −
+| −, + | +, +
+| +, − | −, + (the bigger is −)
+| −, − | +, − (the bigger is +)
+If the ranges cross each other, no relation can be fixed.
+! 16 ÷ 4 × 2 is 8, not 2. Go from left to right.
+? 12 + 8 ÷ 4 × 3 − 5 = ? :: 10 | *13 | 25 | 7 :: 2 × 3 = 6; 12 + 6 − 5.
+? 51² − 49² = ? :: 100 | *200 | 400 | 20 :: 100 × 2.
+? 48 × 25 = ? :: 1000 | *1200 | 1250 | 960 :: 4800 ÷ 4.
+? 24.9% of 801 is about: :: 160 | 180 | *200 | 240 :: 25% of 800.
+? Next: 3, 7, 15, 31, ? :: 47 | 61 | *63 | 65 :: × 2 + 1.
+? Next: 5, 5, 10, 30, ? :: 60 | 90 | *120 | 150 :: × 1, × 2, × 3, × 4.
+? The roots of x² − 7x + 12 = 0 are: :: *3 and 4 | −3 and −4 | 2 and 6 | 1 and 12 :: Sum 7 and product 12.
+? The roots of x² + 5x + 6 = 0 are: :: 2 and 3 | *−2 and −3 | −1 and −6 | 1 and 6 :: Signs change.
+? x² = 16 and y = 4. Then: :: x > y | x < y | x = y only | *x ≤ y :: x is 4 or −4.
+? 16 ÷ 4 × 2 = ? :: 2 | *8 | 4 | 32 :: From left to right.
+? √(144) + ∛(27) = ? :: 39 | 21 | *15 | 9 :: 12 + 3.
+? Find the wrong number: 2, 3, 5, 7, 9, 11 :: 3 | 7 | *9 | 11 :: 9 is not prime.
+
+@ ma-percent | Maths | Percentage, profit, discount and interest | Formulas, short ways, solved sums
+# Percentage
+| Case | Rule
+| x is what % of y | x ÷ y × 100
+| Change % | Change ÷ old × 100
+| Up a%, then up b% | a + b + ab/100
+| Up a%, then down a% | Loss of a²/100 %
+| Price up r%, same spending | Use less by r/(100 + r) × 100
+Solved: Price of sugar goes up by 25%. To spend the same, use less by 25/125 × 100 = 20%.
+# Profit and loss
+| Term | Rule
+| Profit | SP − CP
+| Profit % | Profit ÷ CP × 100
+| SP | CP × (100 + P%)/100
+| CP | SP × 100/(100 + P%)
+| Same SP, a% profit and a% loss | Loss of a²/100 %
+| False weight | Gain % = error ÷ (true − error) × 100
+# Discount
+- Discount is always on the marked price (MP). SP = MP × (100 − D%)/100.
+- Two discounts a% and b%: a + b − ab/100.
+Solved: MP ₹1,000 with 20% and 10% off: 20 + 10 − 2 = 28%. SP = ₹720.
+# Interest
+| Term | Rule
+| Simple interest | P × R × T/100
+| Amount (compound) | P × (1 + R/100)ⁿ
+| CI − SI for 2 years | P × (R/100)²
+| Half-yearly | Rate ÷ 2, time × 2
+Solved: ₹10,000 at 10% for 2 years. SI = ₹2,000. CI = 12,100 − 10,000 = ₹2,100. Difference = ₹100.
+! Profit % is on CP. Discount % is on MP.
+? 45 is what percent of 180? :: 20% | *25% | 40% | 45% :: 45 ÷ 180 × 100.
+? A number goes up by 20% and then down by 20%. The change is: :: No change | *4% less | 4% more | 2% less :: 20²/100 = 4.
+? CP ₹400, SP ₹500. The profit % is: :: 20% | *25% | 100% | 80% :: 100 ÷ 400 × 100.
+? SP is ₹660 at a profit of 10%. The CP is: :: ₹594 | *₹600 | ₹626 | ₹650 :: 660 × 100/110.
+? MP ₹1,000 with discounts of 20% and 10%. The SP is: :: ₹700 | *₹720 | ₹730 | ₹800 :: 1,000 → 800 → 720.
+? SI on ₹5,000 at 8% for 3 years is: :: ₹400 | ₹1,000 | *₹1,200 | ₹1,500 :: 5,000 × 8 × 3/100.
+? CI on ₹10,000 at 10% for 2 years is: :: ₹2,000 | *₹2,100 | ₹2,200 | ₹1,900 :: 12,100 − 10,000.
+? The difference of CI and SI on ₹8,000 at 5% for 2 years is: :: ₹10 | *₹20 | ₹40 | ₹80 :: 8,000 × (0.05)².
+? Sugar price goes up by 25%. To spend the same, use less by: :: 25% | *20% | 15% | 30% :: 25/125.
+? Two things are sold at ₹990 each, one at 10% profit and one at 10% loss. In all there is: :: No loss, no gain | 1% gain | *1% loss | 2% loss :: 10²/100.
+? A sum doubles in 8 years at simple interest. The rate is: :: 8% | 10% | *12.5% | 16% :: 100 ÷ 8.
+? 15% of 240 is: :: 24 | 32 | *36 | 40 :: 24 + 12.
+
+@ ma-ratio | Maths | Ratio, average, ages, partnership and mixture | Parts, balance and allegation
+# Ratio and proportion
+| Case | Rule
+| a : b and b : c | Make b the same in both
+| Fourth number for a, b, c | b × c ÷ a
+| Middle number for a and c | √(ac)
+| Share | Total × part ÷ sum of parts
+Solved: A : B = 2 : 3, B : C = 4 : 5. Make B 12: A : B : C = 8 : 12 : 15.
+# Average
+- Average = sum ÷ number. Sum = average × number.
+- New person: his value = new average × new number − old sum.
+- Average of 1 to n = (n + 1)/2. Average speed for equal distance = 2xy/(x + y).
+Solved: Average of 10 boys is 15 years. A teacher joins and it is 17. Teacher = 17 × 11 − 150 = 187 − 150 = 37.
+# Ages
+Take the present ages as x. Add or take away the same years for all. The difference of ages never changes.
+Solved: Father is 4 times his son. After 20 years he will be 2 times. 4x + 20 = 2(x + 20) → x = 10. Father is 40.
+# Partnership
+Share of profit goes by money × time.
+Solved: A puts ₹4,000 for 12 months. B puts ₹6,000 for 8 months. 48 : 48 = 1 : 1. They share equally.
+# Mixture and allegation
+Cheaper : dearer = (dear price − mean) : (mean − cheap price).
+Solved: Rice at ₹40 and ₹60 is mixed to cost ₹45. Ratio = (60 − 45) : (45 − 40) = 15 : 5 = 3 : 1.
+Taking out and filling again: left = total × (1 − part/total)ⁿ.
+! Average speed is not the average of two speeds when distances are equal.
+? A : B = 2 : 3 and B : C = 4 : 5. A : C = ? :: 2 : 5 | *8 : 15 | 8 : 12 | 6 : 15 :: 2 × 4 : 3 × 5.
+? ₹900 is shared as 2 : 3 : 4. The biggest share is: :: ₹200 | ₹300 | *₹400 | ₹450 :: 900 × 4/9.
+? The average of 5 numbers is 18. The sum is: :: 23 | *90 | 80 | 13 :: 18 × 5.
+? The average age of 10 boys is 15. With the teacher it is 17. The teacher is: :: 32 | 35 | *37 | 40 :: 187 − 150.
+? A goes at 40 km/h and comes back at 60 km/h on the same road. The average speed is: :: 50 | *48 | 45 | 52 :: 2 × 40 × 60 ÷ 100.
+? A father is 4 times his son's age. After 20 years he will be 2 times. The son is now: :: 8 | *10 | 12 | 15 :: 4x + 20 = 2x + 40.
+? Rice at ₹40 and ₹60 is mixed to cost ₹45. The ratio is: :: 1 : 3 | *3 : 1 | 2 : 3 | 3 : 2 :: 15 : 5.
+? A puts ₹4,000 for 12 months and B ₹6,000 for 8 months. Profit ₹10,000. A gets: :: ₹4,000 | *₹5,000 | ₹6,000 | ₹4,800 :: 48 : 48.
+? The fourth number for 3, 5, 12 is: :: 15 | 18 | *20 | 24 :: 5 × 12 ÷ 3.
+? A 20-litre mix has milk and water 3 : 1. How much water must be added to make it 1 : 1? :: 5 | *10 | 15 | 20 :: Milk 15, water 5; add 10.
+? The average of the first 9 counting numbers is: :: 4 | 4.5 | *5 | 9 :: (9 + 1)/2.
+
+@ ma-work | Maths | Work, pipes, speed and boats | LCM way, relative speed, streams
+# Time and work: LCM way
+Take the LCM of the days as total work. Find the work of one day.
+Solved: A does it in 12 days and B in 18. Total 36. A does 3, B does 2, together 5. Time = 36/5 = 7.2 days.
+| Case | Rule
+| A and B together | ab/(a + b)
+| Men and days | M₁ × D₁ = M₂ × D₂
+| Men, days, hours, work | M₁D₁H₁/W₁ = M₂D₂H₂/W₂
+| Twice as good | Half the time
+# Pipes and cisterns
+Filling is +, emptying is −.
+Solved: Pipe A fills in 10 h, B empties in 15 h. Total 30: +3 − 2 = 1 an hour. Time = 30 h.
+# Speed
+| Case | Rule
+| km/h to m/s | × 5/18
+| m/s to km/h | × 18/5
+| Train passes a pole | Own length ÷ speed
+| Train passes a platform | (Train + platform) ÷ speed
+| Two trains, opposite ways | Add speeds
+| Two trains, same way | Take the difference
+Solved: A train of 150 m at 54 km/h (15 m/s) passes a 300 m platform in 450/15 = 30 seconds.
+# Boats and streams
+| Term | Rule
+| Downstream (with water) | Boat + stream
+| Upstream (against) | Boat − stream
+| Speed of boat | (Down + up)/2
+| Speed of stream | (Down − up)/2
+Solved: Down 15 km/h and up 9 km/h. Boat = 12, stream = 3.
+! To meet from opposite sides add the speeds. To catch from behind take the difference.
+? A does a work in 12 days and B in 6 days. Together they take: :: 3 days | *4 days | 6 days | 9 days :: 72 ÷ 18.
+? 10 men do a work in 12 days. 15 men will do it in: :: 6 days | *8 days | 9 days | 18 days :: 120 ÷ 15.
+? A pipe fills a tank in 10 h and another empties it in 15 h. Both open, it fills in: :: 5 h | 25 h | *30 h | 6 h :: 1/10 − 1/15 = 1/30.
+? 72 km/h is equal to: :: 15 m/s | *20 m/s | 25 m/s | 36 m/s :: 72 × 5/18.
+? A 150 m train at 54 km/h passes a pole in: :: 5 s | *10 s | 15 s | 30 s :: 150 ÷ 15.
+? A 150 m train at 54 km/h passes a 300 m platform in: :: 20 s | 25 s | *30 s | 45 s :: 450 ÷ 15.
+? A boat goes 15 km/h with the stream and 9 km/h against it. The speed of the stream is: :: 2 | *3 | 6 | 12 :: (15 − 9)/2.
+? A boat's speed is 10 km/h and the stream 2 km/h. Time for 24 km upstream: :: 2 h | 2.4 h | *3 h | 4 h :: 24 ÷ 8.
+? Two trains go in opposite ways at 40 and 50 km/h. Their relative speed is: :: 10 | 45 | *90 | 2000 :: Add.
+? A is twice as good as B. Together they finish in 14 days. A alone takes: :: 42 | 28 | *21 | 18 :: Work 3 × 14 = 42; 42 ÷ 2.
+? Ravi covers 240 km in 4 hours. In 7 hours he covers: :: 360 | *420 | 480 | 400 :: 60 × 7.
+
+@ ma-count | Maths | Permutation, combination, probability and mensuration | Ways, chance, area and volume
+# Counting
+| Idea | Rule
+| Factorial | 5! = 5 × 4 × 3 × 2 × 1 = 120
+| Arrange r from n (order matters) | nPr = n!/(n − r)!
+| Choose r from n (no order) | nCr = n!/(r!(n − r)!)
+| Letters with repeats | n! ÷ repeats!
+| In a circle | (n − 1)!
+| Handshakes of n people | n(n − 1)/2
+Solved: Arrange the letters of BOOK: 4!/2! = 12. Choose 2 from 5: 10. Handshakes of 10 people: 45.
+# Probability
+Chance = good cases ÷ all cases. It lies from 0 to 1. Chance of not happening = 1 − chance.
+| Thing | All cases
+| 1 coin | 2
+| 2 coins | 4
+| 3 coins | 8
+| 1 die | 6
+| 2 dice | 36
+| Pack of cards | 52 (26 red, 26 black, 4 suits of 13, 12 face cards)
+Solved: Two dice give a sum of 7 in 6 ways. Chance = 6/36 = 1/6.
+# Flat shapes
+| Shape | Area | Boundary
+| Rectangle | l × b | 2(l + b)
+| Square | a² | 4a
+| Triangle | ½ × base × height | Sum of sides
+| Circle | πr² | 2πr
+| Parallelogram | base × height | 2(a + b)
+| Trapezium | ½ × (a + b) × height | Sum of sides
+# Solid shapes
+| Shape | Volume | Total surface
+| Cuboid | l × b × h | 2(lb + bh + hl)
+| Cube | a³ | 6a²
+| Cylinder | πr²h | 2πr(r + h)
+| Cone | ⅓πr²h | πr(l + r)
+| Sphere | 4/3 πr³ | 4πr²
+| Hemisphere | 2/3 πr³ | 3πr²
+π = 22/7. 1 m³ = 1,000 litres. If a side is doubled, the area is 4 times and the volume is 8 times.
+! Team, group, handshake: choose (C). Seat, word, number: arrange (P).
+? 5! = ? :: 25 | 60 | *120 | 720 :: 5 × 4 × 3 × 2.
+? In how many ways can 2 be chosen from 5? :: 5 | *10 | 20 | 25 :: 5 × 4 ÷ 2.
+? The letters of BOOK can be arranged in: :: 24 | *12 | 6 | 4 :: 4! ÷ 2!.
+? 10 people shake hands with each other once. The number of handshakes is: :: 90 | 100 | *45 | 55 :: 10 × 9 ÷ 2.
+? Two coins are tossed. The chance of two heads is: :: 1/2 | *1/4 | 3/4 | 1/3 :: HH out of 4.
+? Two dice are thrown. The chance of a sum of 7 is: :: 1/12 | 1/9 | *1/6 | 7/36 :: 6 of 36.
+? A bag has 3 red and 5 blue balls. The chance of a red ball is: :: 3/5 | *3/8 | 5/8 | 1/3 :: 3 of 8.
+? A card is taken from 52. The chance of a king is: :: 1/4 | 1/52 | *1/13 | 4/13 :: 4 of 52.
+? The area of a circle of radius 7 cm is: :: 44 | *154 | 49 | 308 :: 22/7 × 49.
+? The side of a square is doubled. Its area becomes: :: 2 times | *4 times | 8 times | The same :: 2².
+? A box of 5 m × 4 m × 2 m holds how many litres? :: 40 | 4,000 | *40,000 | 400 :: 40 m³ × 1,000.
+? The surface of a cube of side 5 cm is: :: 125 | 100 | *150 | 25 :: 6 × 25.
+
+@ ma-di | Maths | Data interpretation and data sufficiency | Table, bar, pie, line and caselet
+# How to read
+| Kind | Look at
+| Table | Heading, unit, rows and columns
+| Bar | Height of the bar
+| Pie | 100% = 360°; 1% = 3.6°
+| Line | Rise and fall
+| Caselet | A story: make your own table
+| Radar | Distance from the centre
+# Table for practice (books sold; sample data)
+| Shop | 2023 | 2024 | 2025
+| P | 200 | 250 | 300
+| Q | 400 | 380 | 420
+| R | 300 | 360 | 450
+Total 2023 = 900, 2024 = 990, 2025 = 1,170. Growth of R from 2023 to 2025 = 150 ÷ 300 = 50%.
+# Pie for practice (family income ₹40,000 a month; sample data)
+| Item | Share
+| Food | 30%
+| Rent | 20%
+| Study | 25%
+| Travel | 10%
+| Saving | 15%
+Food = ₹12,000. Angle for study = 25 × 3.6 = 90°.
+# Caselet, solved (sample data)
+"A school has 600 pupils. 60% are girls. 25% of the girls and 40% of the boys play kabaddi." Girls 360, boys 240. Girls who play = 90. Boys who play = 96. All who play = 186.
+# Data sufficiency in maths
+See how many unknowns there are. Two unknowns mostly need two different equations. Check for hidden facts, such as "square" or "whole number".
+! Percent points and percent are not the same. From 20% to 25% is 5 points, but a rise of 25%.
+? In the book table, total sales of 2025 (300, 420, 450) are: :: 1,070 | 1,120 | *1,170 | 1,270 :: Add the three.
+? In the book table, R went from 300 to 450. The growth is: :: 33% | 45% | *50% | 150% :: 150 ÷ 300.
+? In the book table, Q in 2024 was 380 and in 2023 it was 400. The fall is: :: 2% | *5% | 20% | 10% :: 20 ÷ 400.
+? In the pie for ₹40,000, rent is 20%. The rent is: :: ₹6,000 | *₹8,000 | ₹10,000 | ₹12,000 :: 40,000 × 0.2.
+? In a pie chart, 25% has an angle of: :: 25° | 45° | *90° | 100° :: 25 × 3.6.
+? An angle of 72° in a pie chart is: :: 15% | *20% | 25% | 72% :: 72 ÷ 3.6.
+? A school has 600 pupils and 60% are girls. The number of boys is: :: 360 | *240 | 300 | 260 :: 40% of 600.
+? From 20% to 25% is a rise of: :: 5% only | *5 points, or 25% | 20% | 1.25% :: 5 ÷ 20.
+? Find x and y. 1: x + y = 10. 2: 2x + 2y = 20. :: Only 1 is enough | Only 2 is enough | Both are needed | *Neither is enough :: The second line is the same as the first.
+? What is the side of a square? 1: Its area is 49 cm². 2: Its perimeter is 28 cm. :: Only 1 is enough | Both are needed | *Each one alone is enough | Neither is enough :: Side = 7 from each.

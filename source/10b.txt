@@ -1,0 +1,258 @@
+@ gk-census | Quick facts | Census of India | Years, figures, first and last
+# History of the Census
+| Year | Point
+| 1872 | First count, not on one date; time of Lord Mayo
+| 1881 | First full Census of the whole country; time of Lord Ripon
+| 1921 | "Year of the Great Divide"
+| 1951 | First after freedom
+| 2011 | 15th Census; 7th after freedom
+| 2027 | Next one: population count in February 2027; first digital
+It is held every ten years under the Census Act 1948. The Home Ministry does this work. The one due in 2021 was put off.
+# India in 2011
+| Point | India | Highest | Lowest
+| Population | 121 crore | Uttar Pradesh | Sikkim
+| Density | 382 | Bihar | Arunachal Pradesh
+| Sex ratio | 943 | Kerala (1,084) | Haryana (879)
+| Literacy | 74.04% | Kerala (94%) | Bihar (61.8%)
+| Growth in ten years | 17.7% | Meghalaya | Nagaland (minus)
+Male literacy was 82.14% and female 65.46%. Towns had 31.2% of the people.
+# Punjab in 2011
+| Point | Figure
+| Population | 2.77 crore
+| Density | 551
+| Sex ratio | 895
+| Child sex ratio (0–6) | 846
+| Literacy | 75.84%
+| Town share | 37.5%
+| Scheduled Castes | 31.94%
+| Growth in ten years | 13.9%
+! 1872 was the first try. 1881 was the first full Census.
+? The first full Census of India was in: :: 1872 | *1881 | 1901 | 1951 :: Under Lord Ripon.
+? Which year is the "Great Divide" in population? :: 1901 | 1911 | *1921 | 1951 :: After it, population grew without a break.
+? The Census is held under: :: Finance Ministry | *Home Ministry | NITI Aayog | Election Commission :: By the Registrar General.
+? The sex ratio of India in 2011 was: :: 895 | 919 | *943 | 1,084 :: 895 is for Punjab.
+? Which State had the highest density in 2011? :: Uttar Pradesh | West Bengal | *Bihar | Kerala :: Arunachal was the lowest.
+? Which State had the lowest sex ratio in 2011? :: Punjab | *Haryana | Bihar | Sikkim :: 879.
+? The literacy of Punjab in 2011 was about: :: 65% | *76% | 82% | 94% :: 75.84%.
+? The next Census will count people in: :: 2025 | 2026 | *2027 | 2031 :: It is the first digital Census.
+
+@ gk-plans | Quick facts | Five Year Plans of India | Twelve plans, aims and growth
+# Who made the plans?
+- Planning Commission: 15 March 1950. The Prime Minister was the head.
+- National Development Council: 1952.
+- NITI Aayog took its place on 1 January 2015.
+- The idea of plans came from the Soviet Union.
+# The twelve plans
+| Plan | Years | Main aim | Growth: aim and result (%)
+| 1st | 1951–56 | Farming; Harrod–Domar model | 2.1 and 3.6
+| 2nd | 1956–61 | Heavy industry; Mahalanobis model | 4.5 and 4.3
+| 3rd | 1961–66 | Self-reliance; wars of 1962 and 1965 | 5.6 and 2.8
+| Plan holiday | 1966–69 | Three one-year plans; Green Revolution | –
+| 4th | 1969–74 | Growth with stability; 14 banks nationalised | 5.7 and 3.3
+| 5th | 1974–78 | Garibi Hatao; closed a year early | 4.4 and 4.8
+| Rolling plan | 1978–80 | Janata government | –
+| 6th | 1980–85 | Less poverty; NABARD | 5.2 and 5.7
+| 7th | 1985–90 | Jobs, food, output | 5.0 and 6.0
+| Annual plans | 1990–92 | Crisis time | –
+| 8th | 1992–97 | New economic policy; human development | 5.6 and 6.8
+| 9th | 1997–2002 | Growth with social justice | 6.5 and 5.4
+| 10th | 2002–07 | 8% growth | 8.0 and 7.6
+| 11th | 2007–12 | Faster and more inclusive growth | 9.0 and 8.0
+| 12th | 2012–17 | Faster, more inclusive, sustainable growth | 8.0 and not final
+Result figures differ a little from book to book.
+# Older plans before 1951
+| Plan | By | Year
+| Visvesvaraya Plan | M. Visvesvaraya | 1934
+| Bombay Plan | Eight industrialists | 1944
+| People's Plan | M. N. Roy | 1945
+| Gandhian Plan | S. N. Agarwal | 1944
+| Sarvodaya Plan | Jayaprakash Narayan | 1950
+! The first plan was on farming. The second was on heavy industry.
+? The First Five Year Plan gave most weight to: :: Heavy industry | *Agriculture | Defence | Education :: 1951–56.
+? The Mahalanobis model is linked with the: :: First Plan | *Second Plan | Third Plan | Fifth Plan :: Steel plants came up in it.
+? Garibi Hatao was the aim of the: :: Third Plan | Fourth Plan | *Fifth Plan | Eighth Plan :: 1974–78.
+? The plan holiday was in: :: 1956–59 | *1966–69 | 1978–80 | 1990–92 :: After the war and drought.
+? NITI Aayog was set up in: :: 1950 | 1991 | 2014 | *2015 :: On 1 January.
+? The last Five Year Plan was the: :: Tenth | Eleventh | *Twelfth | Thirteenth :: 2012–17.
+? The Bombay Plan was made by: :: *Industrialists | Farmers | Workers | The British :: In 1944.
+? The Rolling Plan came with the: :: Congress government | *Janata government | NDA government | British government :: 1978–80.
+? The Eighth Plan began after: :: The Emergency | *The new economic policy of 1991 | The 1965 war | Independence :: 1992–97.
+
+@ gk-national-orgs | Quick facts | National organisations | Year, head office and work
+# Science and defence
+| Body | Year | Head office
+| CSIR | 1942 | New Delhi
+| DRDO | 1958 | New Delhi
+| ISRO | 1969 | Bengaluru
+| BARC | 1954 | Mumbai
+| ICAR | 1929 | New Delhi
+| ICMR | 1911 | New Delhi
+| Meteorological Department | 1875 | New Delhi
+| Geological Survey | 1851 | Kolkata
+| Survey of India | 1767 | Dehradun
+| Archaeological Survey | 1861 | New Delhi
+# Money
+| Body | Year | Head office
+| RBI | 1935 | Mumbai
+| State Bank of India | 1955 | Mumbai
+| NABARD | 1982 | Mumbai
+| SEBI | 1988; legal power 1992 | Mumbai
+| SIDBI | 1990 | Lucknow
+| IRDAI | 1999 | Hyderabad
+| LIC | 1956 | Mumbai
+# Law, rights and exams
+| Body | Year | Point
+| CBI | 1963 | Investigation
+| NIA | 2009 | Terror cases
+| NHRC | 1993 | Human rights
+| UPSC | 1926 (first form) | Central exams
+| UGC | 1956 as a legal body | Universities
+| FSSAI | 2008 | Food safety
+| BIS | 1987 | ISI mark, hallmark
+# Culture, sport and training
+| Body | Place
+| Sahitya Akademi (1954) | New Delhi
+| Sangeet Natak Akademi (1953) | New Delhi
+| Lalit Kala Akademi (1954) | New Delhi
+| National Institute of Sports | Patiala
+| National Defence Academy | Khadakwasla
+| Indian Military Academy | Dehradun
+| National Dairy Research Institute | Karnal
+| Film and Television Institute | Pune
+# In Punjab and near
+| Body | Place
+| Punjab Agricultural University (1962) | Ludhiana
+| Rail Coach Factory | Kapurthala
+| Postgraduate Institute (PGIMER) | Chandigarh
+| IIT | Rupnagar
+| AIIMS | Bathinda
+| IIM | Amritsar
+| IISER | Mohali
+! ISRO is at Bengaluru. Its launch centre is at Sriharikota.
+? The head office of ISRO is at: :: Hyderabad | *Bengaluru | Chennai | Thiruvananthapuram :: It was set up in 1969.
+? RBI was set up in: :: 1921 | *1935 | 1949 | 1955 :: It was nationalised in 1949.
+? NABARD was set up in: :: 1969 | 1975 | *1982 | 1992 :: It gives credit for farms and villages.
+? The head office of SIDBI is at: :: Mumbai | New Delhi | *Lucknow | Hyderabad :: It helps small industry.
+? The ISI mark is given by: :: FSSAI | *BIS | AGMARK | SEBI :: FSSAI is for food safety.
+? The Rail Coach Factory of Punjab is at: :: Jalandhar | Patiala | *Kapurthala | Amritsar :: At Hussainpur.
+? The IIT of Punjab is at: :: Mohali | *Rupnagar | Bathinda | Ludhiana :: Known as IIT Ropar.
+? The National Dairy Research Institute is at: :: Anand | Ludhiana | *Karnal | Hisar :: In Haryana.
+? NHRC was set up in: :: 1950 | 1976 | *1993 | 2005 :: Under the Act of 1993.
+
+@ gk-dances | Quick facts | Festivals, folk dances and classical dances | State by state
+# Eight classical dances
+| Dance | State | Names to know
+| Bharatanatyam | Tamil Nadu | Rukmini Devi Arundale, Yamini Krishnamurthy
+| Kathak | Uttar Pradesh and north India | Birju Maharaj, Sitara Devi
+| Kathakali | Kerala | Kalamandalam Gopi
+| Mohiniyattam | Kerala | Kalyanikutty Amma
+| Kuchipudi | Andhra Pradesh | Raja and Radha Reddy
+| Odissi | Odisha | Kelucharan Mohapatra, Sonal Mansingh
+| Manipuri | Manipur | Guru Bipin Singh
+| Sattriya | Assam | Began with Srimanta Sankardev
+Sattriya joined the list in 2000. Chhau is counted as classical by the Ministry of Culture but not by Sangeet Natak Akademi.
+# Folk dances
+| State | Dances
+| Punjab | Bhangra, Giddha, Jhummar, Sammi
+| Haryana | Phag, Saang, Dhamal
+| Himachal | Nati
+| Rajasthan | Ghoomar, Kalbelia
+| Gujarat | Garba, Dandiya
+| Maharashtra | Lavani
+| Assam | Bihu
+| Uttar Pradesh | Nautanki, Raslila, Charkula
+| Bihar | Jat-Jatin, Bidesia
+| Karnataka | Yakshagana, Dollu Kunitha
+| Tamil Nadu | Karagam, Kummi
+| Andhra Pradesh | Dhimsa
+| Chhattisgarh | Panthi, Raut Nacha
+| Jammu and Kashmir | Rouf
+| Nagaland | Bamboo dance, war dances
+| Mizoram | Cheraw
+| Goa | Fugdi, Dekhni
+| Kerala | Theyyam, Thiruvathira
+# Festivals
+| Festival | State
+| Vaisakhi, Lohri, Hola Mohalla | Punjab
+| Onam, Vishu | Kerala
+| Pongal | Tamil Nadu
+| Bihu | Assam
+| Ugadi | Andhra Pradesh, Telangana, Karnataka
+| Gudi Padwa, Ganesh Chaturthi | Maharashtra
+| Chhath | Bihar
+| Hornbill | Nagaland
+| Losar, Hemis | Ladakh
+| Rath Yatra | Odisha
+| Durga Puja | West Bengal
+| Bonalu, Bathukamma | Telangana
+| Pushkar fair | Rajasthan
+| Lai Haraoba | Manipur
+| Wangala | Meghalaya
+! Kathak is from the north. Kathakali is from Kerala.
+? Mohiniyattam is a dance of: :: Tamil Nadu | *Kerala | Odisha | Andhra Pradesh :: Kathakali is also from Kerala.
+? Sattriya belongs to: :: Manipur | Odisha | *Assam | Bengal :: It began with Sankardev.
+? Birju Maharaj is linked with: :: Bharatanatyam | *Kathak | Odissi | Kuchipudi :: He was of the Lucknow gharana.
+? Lavani is a folk dance of: :: Gujarat | Goa | *Maharashtra | Karnataka :: It goes with the dholki.
+? Cheraw, the bamboo dance, belongs to: :: Assam | *Mizoram | Sikkim | Tripura :: Dancers step between bamboos.
+? The Hornbill festival is held in: :: Meghalaya | *Nagaland | Manipur | Assam :: 1 to 10 December.
+? Hola Mohalla is held at: :: Amritsar | *Anandpur Sahib | Muktsar | Fatehgarh Sahib :: The day after Holi.
+? Onam is a festival of: :: *Kerala | Tamil Nadu | Goa | Odisha :: It is linked with King Mahabali.
+? Nati is a dance of: :: Punjab | *Himachal Pradesh | Uttarakhand | Haryana :: It is danced in a chain.
+? How many dances does Sangeet Natak Akademi call classical? :: 6 | 7 | *8 | 9 :: The Ministry of Culture adds Chhau.
+
+@ gk-acts | Quick facts | Important Acts | Year and aim in one line
+# Rights and society
+| Act | Year | About
+| Hindu Marriage Act | 1955 | Marriage and divorce
+| Protection of Civil Rights Act | 1955 | Ends untouchability
+| Dowry Prohibition Act | 1961 | No dowry
+| SC and ST (Prevention of Atrocities) Act | 1989 | Protects from cruelty
+| PC-PNDT Act | 1994 | No test for the sex of a child before birth
+| Protection of Women from Domestic Violence Act | 2005 | Safety at home
+| Right to Information Act | 2005 | Information in 30 days
+| Prohibition of Child Marriage Act | 2006 | Girls 18, boys 21
+| Right to Education Act | 2009 | Free school, age 6 to 14
+| POCSO Act | 2012 | Protects children from sexual crimes
+| Sexual Harassment at Workplace (POSH) Act | 2013 | Committee in each office
+| National Food Security Act | 2013 | Cheap or free grain
+| Rights of Persons with Disabilities Act | 2016 | 21 kinds of disability
+| Transgender Persons Act | 2019 | Rights and identity
+| Consumer Protection Act | 2019 | In place of the Act of 1986
+# Crime and safety
+| Act | Year | About
+| Arms Act | 1959 | Licence for arms
+| NDPS Act | 1985 | Drugs
+| Prevention of Corruption Act | 1988 | Bribes
+| Motor Vehicles Act | 1988 | Changed in 2019
+| Information Technology Act | 2000 | Cyber crime
+| UAPA | 1967 | Unlawful acts, terror
+| Bharatiya Nyaya Sanhita (BNS) | 2023 | In place of IPC 1860
+| Bharatiya Nagarik Suraksha Sanhita (BNSS) | 2023 | In place of CrPC 1973
+| Bharatiya Sakshya Adhiniyam (BSA) | 2023 | In place of the Evidence Act 1872
+The three new laws came into force on 1 July 2024.
+# Nature and economy
+| Act | Year | About
+| Wildlife Protection Act | 1972 | Animals and parks
+| Water Act | 1974 | Water pollution
+| Forest Conservation Act | 1980 | Use of forest land
+| Air Act | 1981 | Air pollution
+| Environment Protection Act | 1986 | After the Bhopal gas leak
+| Biological Diversity Act | 2002 | Plants and animals
+| Insolvency and Bankruptcy Code | 2016 | Firms that cannot pay
+| Digital Personal Data Protection Act | 2023 | Personal data
+# Punjab
+| Act | Year
+| Punjab Reorganisation Act | 1966
+| Punjab Official Language Act | 1967
+| Punjab Panchayati Raj Act | 1994
+| Punjab Right to Service Act | 2011
+! RTI is 2005. RTE is 2009. Do not mix them.
+? The Right to Education Act was passed in: :: 2002 | 2005 | *2009 | 2012 :: In force from 1 April 2010.
+? BNS came in place of: :: CrPC | *IPC | Evidence Act | Arms Act :: From 1 July 2024.
+? The Environment Protection Act of 1986 came after: :: Chernobyl | *The Bhopal gas leak | The Rio meeting | The Kosi flood :: The leak was in December 1984.
+? POCSO Act protects: :: Workers | *Children | Old people | Consumers :: 2012.
+? The NDPS Act deals with: :: Dowry | *Drugs | Data | Disability :: 1985.
+? Information under the RTI Act must be given in: :: 7 days | 15 days | *30 days | 90 days :: In 48 hours when life or liberty is in danger.
+? The Punjab Right to Service Act is of: :: 1994 | 2005 | *2011 | 2019 :: It fixes the time for services.
+? CrPC was replaced by: :: BNS | *BNSS | BSA | UAPA :: BSA replaced the Evidence Act.
+? The Wildlife Protection Act was passed in: :: 1952 | *1972 | 1986 | 2002 :: Project Tiger followed in 1973.

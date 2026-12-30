@@ -1,5 +1,5 @@
 // Newest page when online, saved copy when offline.
-const V='pcs-4f5b5146',F=['./','manifest.webmanifest','icon-192.png','icon-512.png'];
+const V='pcs-8db38e69',F=['./','manifest.webmanifest','icon-192.png','icon-512.png'];
 addEventListener('install',e=>{skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(F)))});
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('pcs-')&&x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;

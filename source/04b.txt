@@ -1,0 +1,190 @@
+@ geo-basics | Geography | Solar System, latitude, longitude and world map | Planets, lines on the Earth, time, continents, Asia
+# Solar System
+| Planet | Known for
+| Mercury | Nearest to the Sun, smallest
+| Venus | Hottest; spins the other way; "Earth's twin"
+| Earth | Blue planet; densest
+| Mars | Red planet; Olympus Mons
+| Jupiter | Largest
+| Saturn | Rings; less dense than water
+| Uranus | Lies on its side
+| Neptune | Farthest; strong winds
+Pluto has been a dwarf planet since 2006. The belt of asteroids lies between Mars and Jupiter. Sunlight takes about 8 minutes 20 seconds to reach us.
+# Motions of the Earth
+| Motion | Time | Result
+| Rotation | 23 h 56 min | Day and night
+| Revolution | 365¼ days | Seasons, with the tilt of 23½°
+# Special days of the Sun
+| Date | Event
+| 21 March and 23 September | Equinox: day and night equal
+| 21 June | Longest day in the north
+| 22 December | Shortest day in the north
+| About 3 January | Nearest to the Sun (perihelion)
+| About 4 July | Farthest from the Sun (aphelion)
+# Latitude and longitude
+| Latitude | Longitude
+| Lines run east–west | Lines run north–south
+| Parallels; circles get smaller to the poles | Meridians; all of equal length
+| 0° is the Equator | 0° is Greenwich, London
+| 90° north and south | 180° east and west
+| Tells heat zone | Tells time
+| 1° is about 111 km | 1° is 4 minutes
+- Tropic of Cancer: 23½° N. Tropic of Capricorn: 23½° S. Circles: 66½° N and S.
+- The Tropic of Cancer crosses 8 Indian States: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.
+- The International Date Line is near 180°.
+# World map
+| Continent | Known for
+| Asia | Largest and most people; Everest; Yangtze
+| Africa | Nile; Sahara; Equator crosses it
+| North America | Great Lakes; Greenland
+| South America | Amazon; Andes; Atacama
+| Antarctica | Coldest; most of the fresh water ice
+| Europe | Volga; Alps
+| Australia | Smallest continent; Great Barrier Reef
+# Asia and India
+- Highest point: Everest, 8,848.86 m. Lowest land: the Dead Sea shore. Deepest lake: Baikal. Largest lake: Caspian Sea.
+- India lies in the north and east halves of the Earth. It is in South Asia.
+- Standard line: 82½° E, near Mirzapur.
+! Moving east, add time. Moving west, take away time.
+~ LONGitude lines are LONG: all go from pole to pole.
+? Which planet is the hottest? :: Mercury | *Venus | Mars | Jupiter :: Its thick air holds the heat.
+? Which planet is the largest? :: Saturn | Neptune | *Jupiter | Uranus :: Mercury is the smallest.
+? The Earth takes how long to move by 1° of longitude? :: 1 minute | *4 minutes | 15 minutes | 60 minutes :: 24 hours for 360°.
+? If it is 12 noon at Greenwich, IST is: :: 6:30 a.m. | 12 noon | *5:30 p.m. | 6:30 p.m. :: IST is 5½ hours ahead.
+? The Tropic of Cancer does not pass through: :: Gujarat | Jharkhand | Mizoram | *Odisha :: It crosses eight States.
+? The longest day in the north is on: :: 21 March | *21 June | 23 September | 22 December :: The Sun is over the Tropic of Cancer.
+? The Earth is nearest to the Sun in about: :: *January | April | July | October :: It is called perihelion.
+? Which lines are all of equal length? :: Parallels | *Meridians | Tropics | Circles :: They go from pole to pole.
+? The deepest lake in the world is: :: Superior | Caspian | *Baikal | Victoria :: It is in Russia.
+? The belt of asteroids is between: :: Earth and Mars | *Mars and Jupiter | Jupiter and Saturn | Venus and Earth :: Ceres lies in it.
+
+@ geo-ports-passes | Geography | Himalaya, passes, ports, islands and lakes | Places of India asked in every exam
+# Himalaya
+| Range | Height | Point
+| Himadri (Greater) | About 6,000 m | Always snow; Everest, Kangchenjunga
+| Himachal (Lesser) | 3,700–4,500 m | Hill towns: Shimla, Mussoorie; Pir Panjal, Dhauladhar
+| Shivalik (Outer) | 900–1,100 m | Youngest; doons such as Dehradun
+Behind the Himadri are the Karakoram, Ladakh and Zaskar ranges. K2 is in the Karakoram.
+# Passes
+| Pass | Place | Joins
+| Khardung La | Ladakh | Leh and Nubra
+| Zoji La | Jammu and Kashmir, Ladakh | Srinagar and Leh
+| Banihal | Jammu and Kashmir | Jammu and Srinagar
+| Baralacha La | Himachal | Manali and Leh
+| Rohtang | Himachal | Kullu and Lahaul; Atal Tunnel below
+| Shipki La | Himachal | Sutlej enters India near it
+| Mana, Niti, Lipulekh | Uttarakhand | India and Tibet
+| Nathu La, Jelep La | Sikkim | India and Tibet
+| Bomdi La, Bum La | Arunachal | Tawang area
+| Pal Ghat | Kerala | Kerala and Tamil Nadu
+| Bhor Ghat | Maharashtra | Mumbai and Pune
+| Thal Ghat | Maharashtra | Mumbai and Nashik
+# Northern Plains
+| Word | Meaning
+| Bhabar | Stony belt below the hills; rivers go under
+| Terai | Wet, marshy belt with forest
+| Bhangar | Old, higher soil
+| Khadar | New soil from floods; more rich
+# Peninsular Plateau
+- Central Highlands: Malwa, Bundelkhand, Chota Nagpur (minerals).
+- Deccan Plateau: between the Western and Eastern Ghats.
+- Highest peak of the south: Anamudi, 2,695 m. The Western Ghats are higher and more joined.
+# Major ports in use (12)
+| Coast | Port | State | Point
+| West | Deendayal (Kandla) | Gujarat | Tidal port
+| West | Mumbai | Maharashtra | Largest natural harbour
+| West | Jawaharlal Nehru (Nhava Sheva) | Maharashtra | Most containers
+| West | Mormugao | Goa | Iron ore
+| West | New Mangalore | Karnataka | Iron ore of Kudremukh
+| West | Cochin | Kerala | Queen of the Arabian Sea
+| East | Syama Prasad Mookerjee (Kolkata) | West Bengal | River port
+| East | Paradip | Odisha | Iron ore, coal
+| East | Visakhapatnam | Andhra Pradesh | Deep, landlocked harbour
+| East | Kamarajar (Ennore) | Tamil Nadu | First company-run major port
+| East | Chennai | Tamil Nadu | Old man-made harbour
+| East | V. O. Chidambaranar (Tuticorin) | Tamil Nadu | Southern tip
+Vadhavan (Maharashtra) and Galathea Bay (Great Nicobar) are coming up. So some lists say 13 or 14.
+# Islands
+| Topic | Andaman and Nicobar | Lakshadweep
+| Sea | Bay of Bengal | Arabian Sea
+| Made of | Sea hills, some volcanic | Coral
+| Capital | Sri Vijaya Puram (Port Blair) | Kavaratti
+| Known for | Barren Island: live volcano | Smallest Union Territory by area
+Ten Degree Channel divides Andaman from Nicobar. Indira Point is the southern end of India.
+# Lakes
+| Lake | State | Kind
+| Wular | Jammu and Kashmir | Large fresh water lake
+| Chilika | Odisha | Largest brackish lagoon
+| Vembanad | Kerala | Longest lake
+| Sambhar | Rajasthan | Salt lake
+| Pulicat | Andhra Pradesh, Tamil Nadu | Lagoon
+| Loktak | Manipur | Floating phumdis
+| Kolleru | Andhra Pradesh | Between Krishna and Godavari
+| Lonar | Maharashtra | Made by a meteorite
+! Zoji La joins Srinagar and Leh. Banihal joins Jammu and Srinagar.
+? Which pass joins Srinagar and Leh? :: Banihal | *Zoji La | Rohtang | Nathu La :: It is on NH-1.
+? Nathu La is in: :: Himachal | Uttarakhand | *Sikkim | Arunachal :: It opens to Tibet.
+? Which is a river port? :: Chennai | Kandla | *Kolkata | Cochin :: It is on the Hooghly.
+? Kandla port is now called: :: Kamarajar | *Deendayal | Jawaharlal Nehru | Syama Prasad Mookerjee :: It is in Gujarat.
+? Which lake has floating phumdis? :: Wular | *Loktak | Chilika | Sambhar :: Manipur.
+? New, rich soil brought by floods is called: :: Bhabar | Terai | Bhangar | *Khadar :: Bhangar is the older one.
+? The live volcano of India is on: :: Minicoy | *Barren Island | Great Nicobar | Majuli :: In the Andaman Sea.
+? The youngest range of the Himalaya is the: :: Himadri | Himachal | *Shivalik | Karakoram :: It runs along the edge of Punjab too.
+? The highest peak of south India is: :: Doddabetta | *Anamudi | Mahendragiri | Kalsubai :: 2,695 m, in Kerala.
+? The Sutlej enters India near: :: Rohtang | *Shipki La | Zoji La | Niti :: In Himachal Pradesh.
+? Which channel divides Andaman and Nicobar? :: Eight Degree | Nine Degree | *Ten Degree | Palk Strait :: Eight Degree is between Minicoy and Maldives.
+? Paradip port is in: :: *Odisha | Tamil Nadu | West Bengal | Andhra Pradesh :: On the Mahanadi mouth.
+
+@ geo-agri-rev | Geography | Agriculture revolutions and national parks | Colours of growth, parks and tigers
+# Revolutions by colour
+| Revolution | About | Name to know
+| Green | Food grains | M. S. Swaminathan; Norman Borlaug in the world
+| White | Milk | Verghese Kurien; Operation Flood 1970
+| Blue | Fish | Fisheries
+| Yellow | Oilseeds | Technology Mission 1986
+| Golden | Fruit, honey | Horticulture
+| Golden fibre | Jute | Jute
+| Silver | Eggs | Poultry
+| Silver fibre | Cotton | Cotton
+| Round | Potato | Potato
+| Pink | Onion, prawn, medicines | Differs in books
+| Red | Meat, tomato | Meat
+| Black | Petroleum | Fuel
+| Brown | Leather, cocoa | Leather
+| Grey | Fertiliser | Fertiliser
+| Evergreen | Growth that keeps nature safe | M. S. Swaminathan
+# Green Revolution
+- Began in 1966–67 with dwarf wheat seeds.
+- Main States: Punjab, Haryana, western Uttar Pradesh.
+- Tools: new seeds, water, fertiliser, credit, support price.
+- Good: India got its own food. Bad: ground water fell, soil got weak, only two crops.
+# Main national parks
+| Park | State | Animal or point
+| Jim Corbett | Uttarakhand | First park, 1936; tiger
+| Hemis | Ladakh | Largest; snow leopard
+| Kaziranga | Assam | One-horned rhino
+| Gir | Gujarat | Asiatic lion
+| Sundarbans | West Bengal | Tiger; mangrove
+| Ranthambore | Rajasthan | Tiger
+| Keoladeo (Bharatpur) | Rajasthan | Birds
+| Kanha | Madhya Pradesh | Barasingha
+| Kuno | Madhya Pradesh | Cheetah from 2022
+| Bandipur | Karnataka | Tiger, elephant
+| Periyar | Kerala | Elephant
+| Silent Valley | Kerala | Lion-tailed macaque
+| Dachigam | Jammu and Kashmir | Hangul
+| Keibul Lamjao | Manipur | Floating park; sangai deer
+| Great Himalayan | Himachal | World Heritage
+India has 107 national parks and 58 tiger reserves (2026; check latest). Project Tiger began in 1973. The tiger count of 2022 was 3,682.
+! Punjab has no national park. It has sanctuaries.
+? The White Revolution is about: :: Cotton | *Milk | Eggs | Salt :: Verghese Kurien led it.
+? The Yellow Revolution is about: :: Fruit | Wheat | *Oilseeds | Jute :: Mustard flowers are yellow.
+? The Blue Revolution is about: :: *Fish | Water | Medicines | Petroleum :: It is linked with fisheries.
+? The Round Revolution is linked with: :: Onion | Egg | *Potato | Tomato :: Think of the shape.
+? Who is called the father of the Green Revolution in India? :: Verghese Kurien | Norman Borlaug | *M. S. Swaminathan | C. Subramaniam :: He got the Bharat Ratna in 2024.
+? The first national park of India is: :: Kaziranga | *Jim Corbett | Gir | Kanha :: 1936, then called Hailey.
+? The floating national park is: :: Sundarbans | Silent Valley | *Keibul Lamjao | Periyar :: On Loktak lake.
+? Cheetahs were brought in 2022 to: :: Gir | *Kuno | Ranthambore | Bandipur :: From Namibia.
+? The hangul is found in: :: *Dachigam | Hemis | Kanha | Corbett :: It is the Kashmir stag.
+? The largest national park of India is: :: Gir | Corbett | Desert | *Hemis :: In Ladakh.
+? Project Tiger began in: :: 1952 | 1972 | *1973 | 1992 :: The Wildlife Act is of 1972.
