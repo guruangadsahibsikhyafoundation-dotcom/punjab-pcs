@@ -117,3 +117,127 @@ Percentage | ਪ੍ਰਤੀਸ਼ਤ | A part out of one hundred
 Average | ਔਸਤ | Total divided by the number of items
 Ratio | ਅਨੁਪਾਤ | Comparison of two amounts
 Profit | ਲਾਭ | Selling price more than cost
+Sovereignty | ਪ੍ਰਭੂਸੱਤਾ | Full power of a State over itself
+Socialist | ਸਮਾਜਵਾਦੀ | Aiming at equal sharing of wealth
+Autonomy | ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ | Power to run one's own affairs
+Cabinet | ਵਜ਼ਾਰਤ | Senior ministers who take main decisions
+Speaker | ਸਪੀਕਰ | The person who runs the House
+Opposition | ਵਿਰੋਧੀ ਧਿਰ | Parties that are not in the government
+Coalition | ਗੱਠਜੋੜ | Parties that join to form a government
+Defection | ਦਲ ਬਦਲੀ | Leaving one's party for another after election
+Manifesto | ਚੋਣ ਮਨੋਰਥ ਪੱਤਰ | Written promises of a party before an election
+Referendum | ਰਾਏਸ਼ੁਮਾਰੀ | Direct vote of people on one question
+Petition | ਪਟੀਸ਼ਨ | A written request to a court or authority
+Appeal | ਅਪੀਲ | Asking a higher court to look again
+Judgement | ਫ਼ੈਸਲਾ | Decision of a court
+Witness | ਗਵਾਹ | A person who saw or knows a fact
+Evidence | ਸਬੂਤ | Facts that prove something
+Bail | ਜ਼ਮਾਨਤ | Release before trial on a promise
+Pardon | ਮੁਆਫ਼ੀ | Forgiving a sentence
+Bureaucracy | ਅਫ਼ਸਰਸ਼ਾਹੀ | Government work run by officers
+Administration | ਪ੍ਰਸ਼ਾਸਨ | Managing public work
+Governance | ਸ਼ਾਸਨ ਪ੍ਰਬੰਧ | The way public affairs are run
+Policy | ਨੀਤੀ | A plan of action by the government
+Scheme | ਯੋਜਨਾ | A programme to help people
+Census enumerator | ਗਣਨਾਕਾਰ | A person who counts people in a census
+Minority | ਘੱਟ ਗਿਣਤੀ | A smaller group in the population
+Backward class | ਪਛੜੀ ਸ਼੍ਰੇਣੀ | A group behind in education or income
+Tribe | ਕਬੀਲਾ | A community with its own old way of life
+Prejudice | ਪੱਖਪਾਤ | A bad opinion formed without facts
+Diversity | ਵਿਭਿੰਨਤਾ | Many kinds together
+Unity | ਏਕਤਾ | Being one
+Peace | ਸ਼ਾਂਤੀ | A state without war or fight
+Colony | ਬਸਤੀ | A land ruled by another country
+Imperialism | ਸਾਮਰਾਜਵਾਦ | Policy of ruling other lands
+Nationalism | ਰਾਸ਼ਟਰਵਾਦ | Strong love and support for one's nation
+Revolution | ਇਨਕਲਾਬ | A sudden great change
+Boycott | ਬਾਈਕਾਟ | Refusing to buy or take part
+Exile | ਜਲਾਵਤਨੀ | Being sent out of one's country
+Manuscript | ਹੱਥ-ਲਿਖਤ | A book written by hand
+Coin | ਸਿੱਕਾ | Metal money
+Trade | ਵਪਾਰ | Buying and selling
+Tax collector | ਕਰ ਉਗਰਾਹਕ | A person who collects tax
+Landlord | ਜ਼ਿਮੀਂਦਾਰ | An owner of much land
+Peasant | ਕਿਸਾਨ | A person who works on a farm
+Harvest | ਵਾਢੀ | Cutting of crops
+Fertiliser | ਖਾਦ | Material that feeds the soil
+Pesticide | ਕੀਟਨਾਸ਼ਕ | A chemical that kills insects
+Seed | ਬੀਜ | The part from which a plant grows
+Crop diversification | ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ | Growing different crops
+Livestock | ਪਸ਼ੂ ਧਨ | Farm animals
+Canal | ਨਹਿਰ | A man-made water channel
+Dam | ਬੰਨ੍ਹ | A wall that holds river water
+Confluence | ਸੰਗਮ | The place where two rivers meet
+Tributary | ਸਹਾਇਕ ਨਦੀ | A river that joins a bigger one
+Glacier | ਗਲੇਸ਼ੀਅਰ | A slow river of ice
+Valley | ਘਾਟੀ | Low land between hills
+Peninsula | ਪ੍ਰਾਇਦੀਪ | Land with water on three sides
+Island | ਟਾਪੂ | Land with water on all sides
+Ocean | ਮਹਾਂਸਾਗਰ | A very large sea
+Volcano | ਜਵਾਲਾਮੁਖੀ | A mountain that throws out lava
+Rock | ਚੱਟਾਨ | Hard material of the earth's crust
+Mineral | ਖਣਿਜ | A natural material dug from the earth
+Coal | ਕੋਲਾ | A black fuel from the earth
+Humidity | ਨਮੀ | Water vapour in the air
+Fog | ਧੁੰਦ | Low cloud near the ground
+Rainfall | ਵਰਖਾ | Amount of rain
+Season | ਰੁੱਤ | A part of the year
+Natural disaster | ਕੁਦਰਤੀ ਆਫ਼ਤ | Harm caused by nature
+Rehabilitation | ਮੁੜ-ਵਸੇਬਾ | Helping people start life again
+Wetland | ਜਲਗਾਹ | Land covered with water
+Extinction | ਅਲੋਪ ਹੋਣਾ | End of a species
+Wildlife | ਜੰਗਲੀ ਜੀਵ | Animals and plants of the wild
+Recycling | ਮੁੜ-ਵਰਤੋਂ | Using waste to make new things
+Sewage | ਸੀਵਰੇਜ ਦਾ ਪਾਣੀ | Dirty water from homes
+Currency | ਮੁਦਰਾ | Money of a country
+Bank | ਬੈਂਕ | A place that keeps and lends money
+Loan | ਉਧਾਰ | Money taken to be paid back
+Investment | ਨਿਵੇਸ਼ | Putting money to earn more
+Savings | ਬੱਚਤ | Money not spent
+Income | ਆਮਦਨ | Money earned
+Expenditure | ਖ਼ਰਚ | Money spent
+Market | ਮੰਡੀ | A place of buying and selling
+Demand | ਮੰਗ | How much people want to buy
+Supply | ਪੂਰਤੀ | How much sellers offer
+Labour | ਮਜ਼ਦੂਰੀ | Work done for wages
+Employment | ਰੁਜ਼ਗਾਰ | Having paid work
+Skill | ਹੁਨਰ | Ability to do a job well
+Growth | ਵਿਕਾਸ | Increase in size or income
+Development | ਤਰੱਕੀ | Better life for people
+Inequality | ਅਸਮਾਨਤਾ | Unfair gap between people
+Insurance | ਬੀਮਾ | Paying a little to be safe from big loss
+Auction | ਨਿਲਾਮੀ | Sale to the highest bidder
+Science | ਵਿਗਿਆਨ | Study of nature by test and proof
+Technology | ਤਕਨਾਲੋਜੀ | Use of science for work
+Invention | ਕਾਢ | Making a new thing
+Discovery | ਖੋਜ | Finding something that was already there
+Electricity | ਬਿਜਲੀ | Power that runs lights and machines
+Heat | ਤਾਪ | Energy that makes things warm
+Light | ਪ੍ਰਕਾਸ਼ | Energy that lets us see
+Sound | ਧੁਨੀ | What we hear
+Speed | ਰਫ਼ਤਾਰ | Distance covered in a unit of time
+Pressure | ਦਬਾਅ | Force on a unit of area
+Acid | ਤੇਜ਼ਾਬ | A sour substance with pH below 7
+Metal | ਧਾਤ | A hard, shining element that conducts heat
+Blood | ਖ਼ੂਨ | Red liquid in the body
+Heart | ਦਿਲ | The organ that pumps blood
+Nutrition | ਪੋਸ਼ਣ | Food needed for health
+Immunity | ਰੋਗ ਪ੍ਰਤੀਰੋਧਕ ਸ਼ਕਤੀ | Power of the body to fight disease
+Epidemic | ਮਹਾਂਮਾਰੀ | A disease that spreads to many people
+Addiction | ਨਸ਼ੇ ਦੀ ਲਤ | A need for a drug that is hard to stop
+Space | ਪੁਲਾੜ | The area beyond the earth's air
+Security | ਸੁਰੱਖਿਆ | Safety from danger
+Border | ਸਰਹੱਦ | The line between two countries
+Army | ਫ਼ੌਜ | The land force of a country
+Terrorism | ਅੱਤਵਾਦ | Use of fear and violence for a political aim
+Smuggling | ਤਸਕਰੀ | Taking goods across a border illegally
+Honesty | ਸੱਚਾਈ | Telling and doing what is true
+Compassion | ਦਇਆ | Feeling the pain of others and helping
+Tolerance | ਸਹਿਣਸ਼ੀਲਤਾ | Respect for views different from ours
+Duty | ਫ਼ਰਜ਼ | What one must do
+Discipline | ਅਨੁਸ਼ਾਸਨ | Following rules and order
+Attitude | ਰਵੱਈਆ | A way of thinking and feeling
+Conscience | ਜ਼ਮੀਰ | The inner sense of right and wrong
+Loss | ਹਾਨੀ | Selling price less than cost
+Area | ਖੇਤਰਫਲ | Size of a surface
+Volume | ਆਇਤਨ | Space inside a solid

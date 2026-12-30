@@ -34,7 +34,18 @@ Mutualism (+,+), commensalism (+,0), parasitism (+,−), competition (−,−).
 ? Animals that eat both plants and animals are: :: *Omnivores | Herbivores | Carnivores | Producers :: Man is an omnivore.
 ? The study of living things and their surroundings is: :: *Ecology | Geology | Botany | Anatomy :: The word was first used by Ernst Haeckel.
 ? The Red Data Book lists: :: *Species in danger | Rare books | Polluted rivers | National parks :: It is kept by the IUCN.
+? An ecosystem's green plants are: :: Consumers | *Producers | Decomposers | Parasites :: They make food by photosynthesis.
+? Bacteria and fungi are mostly: :: *Decomposers | Producers | Carnivores | Herbivores :: They return nutrients to the soil.
+? The role of a species in its habitat is its: :: Biome | Ecotone | Population | *Niche :: Habitat is the address, niche is the job.
+? The place where two ecosystems meet is an: :: Biome | Estuary only | *Ecotone | Ecotype :: It often has more species. This is the edge effect.
+? Bees and flowers show: :: Parasitism | Competition | Predation | *Mutualism :: Both gain.
+? How many biodiversity hotspots touch India? :: 2 | 8 | 6 | *4 :: Himalaya, Western Ghats, Indo-Burma and Sundaland.
+? Building-up of a poison at each food level is: :: Succession | *Biomagnification | Eutrophication | Respiration :: DDT in birds is the known example.
+? Too many nutrients in a lake cause: :: Acid rain | Desertification | Ozone loss | *Eutrophication :: Algae grow and oxygen falls.
+? Saving animals in their natural home is: :: Captive breeding | Ex-situ conservation | Cryopreservation | *In-situ conservation :: Zoos and seed banks are ex-situ.
+? The national aquatic animal of India is the: :: Gharial | Olive ridley turtle | *Ganges river dolphin | Whale shark :: Named in 2009–10.
 % Why should Punjab, a farm State, care for biodiversity? (150 words) :: Loss: grasslands (birs), wetlands, vultures, sparrows, native seeds. ;; Service: pollination, pest control, soil life, water recharge. ;; Causes: one-crop farming, chemicals, burning. ;; Steps: save birs and jhiris, field-edge trees, Beas dolphin and gharial care, Biodiversity Committees, millet and pulses. ;; Conclusion: farms are stronger with wild life around them.
+% Why should India save its wetlands? Refer to Punjab. (150 words) :: Meaning: land covered with water for part of the year. ;; Use: recharge, flood sponge, birds, fish, clean water. ;; Punjab: Harike, Kanjli, Ropar, Keshopur, Beas, Nangal. ;; Threat: waste, hyacinth, land grab. ;; Steps: treat sewage, map limits, local people, tourism with care. ;; Conclusion: kidneys of the land.
 
 @ env-pollution | Environment | Pollution and climate change | Air, water, gases, agreements
 # Pollution
@@ -83,7 +94,18 @@ Mutualism (+,+), commensalism (+,0), parasitism (+,−), competition (−,−).
 ? The Paris Agreement on climate was adopted in: :: *2015 | 1992 | 1997 | 2009 :: The Kyoto Protocol was in 1997.
 ? The Bhopal gas tragedy (1984) was caused by: :: *Methyl isocyanate | Carbon monoxide | Chlorine | Ammonia :: From the Union Carbide plant.
 ? Noise is measured in: :: *Decibel | Hertz | Joule | Pascal :: Hertz measures frequency.
+? PM2.5 means particles: :: 25 grams | Of 2.5 kinds | *2.5 micrometres or smaller | 2.5 mm wide :: They go deep into the lungs.
+? The gas that joins with blood and stops oxygen is: :: Nitrogen | *Carbon monoxide | Helium | Oxygen :: It comes from burning with little air.
+? Minamata disease is caused by: :: *Mercury | Cadmium | Arsenic | Lead :: Itai-itai is from cadmium.
+? The Air Quality Index of 401–500 is called: :: Good | Satisfactory | Moderate | *Severe :: 0–50 is good.
+? Uranium and arsenic in groundwater are a worry in: :: *Parts of Malwa and the border belt of Punjab | Chandigarh lake | The Kandi hills only | Canal water only :: Tests by water boards have shown it.
+? The Earth Summit of 1992 was held at: :: Paris | Stockholm | *Rio de Janeiro | Kyoto :: Stockholm was in 1972.
+? The body that reports on climate science is the: :: UNDP | WTO | IUCN | *IPCC :: It got the Nobel Peace Prize in 2007 with Al Gore.
+? World Environment Day is on: :: 22 March | 16 September | *5 June | 22 April :: Earth Day is 22 April and Water Day 22 March.
+? The International Solar Alliance has its office at: :: *Gurugram | Paris | Geneva | Mumbai :: Begun by India and France in 2015.
+? CFCs harm the: :: Sea floor | *Ozone layer | Soil | Nitrogen cycle :: They were used in fridges and sprays.
 % Stubble burning: suggest a lasting solution. (250 words) :: Cause: 2009 water law moved sowing; 20–25 day gap; combine harvester; high-silica straw; low profit. ;; Harm: PM2.5, soil life, road accidents, share in Delhi smog in peak days. ;; Done: machines at subsidy, custom hiring, fines, Commission for Air Quality Management. ;; Trend: counted fire events have dropped; late-day fires may escape satellites. ;; Lasting: short-time varieties, other crops, straw market (CBG, pellets, packing), direct payment for not burning, co-operatives, machine sharing. ;; Conclusion: straw must earn more than it costs.
+% Suggest a workable plan to end straw burning in Punjab. (250 words) :: Why: short gap, cost, no buyer. ;; Harm: smoke, soil life, accidents. ;; In field: Happy Seeder, mixing, early rice. ;; Out of field: fodder, power, biogas, board. ;; Money: shared machines, payment for not burning. ;; Fair law: support first, fine later. ;; Conclusion: give straw a price.
 
 @ env-law | Environment | Environment laws, protected areas and disasters | Acts, parks, Ramsar, disaster management
 # Laws
@@ -130,7 +152,18 @@ Bishnoi (Amrita Devi, Khejarli 1730), Chipko 1973, Silent Valley, Appiko 1983, N
 ? The first national park of India is now called: :: *Jim Corbett | Kaziranga | Gir | Kanha :: Set up in 1936 as Hailey National Park.
 ? The National Green Tribunal was set up in: :: *2010 | 1986 | 2000 | 2015 :: It hears environment cases.
 ? Asiatic lions in India live in: :: *Gir, Gujarat | Kaziranga, Assam | Ranthambore, Rajasthan | Periyar, Kerala :: Kaziranga is known for the one-horned rhino.
+? The Forest Conservation Act was first passed in: :: 2006 | *1980 | 1986 | 1972 :: It was changed in 2023.
+? The Biological Diversity Act came in: :: 1992 | *2002 | 2010 | 1986 :: It set up the National Biodiversity Authority at Chennai.
+? The Forest Rights Act (2006) helps: :: Tourists | Miners | *Forest-dwelling tribes and people | Paper mills :: It gives rights over land and forest produce.
+? The Water (Prevention and Control of Pollution) Act came in: :: 1991 | 1981 | 1986 | *1974 :: The Air Act came in 1981.
+? Kaziranga is famous for the: :: Snow leopard | Asiatic lion | Black buck | *One-horned rhinoceros :: In Assam.
+? The Chipko movement leader from Uttarakhand was: :: Baba Amte | Medha Patkar | *Sunderlal Bahuguna | Salim Ali :: Gaura Devi led the women of Reni village.
+? The Disaster Management Act was passed in: :: 2010 | 2001 | 1999 | *2005 :: The NDMA is headed by the Prime Minister.
+? NDRF is a force for: :: Coast patrol | Border guard | Forest guard | *Disaster rescue :: National Disaster Response Force.
+? Harike is protected as a: :: *Wetland and bird sanctuary | Biosphere reserve | Tiger reserve | Marine park :: Many winter birds come there.
+? During an earthquake inside a house you should: :: Stand near glass | *Drop, cover and hold on | Run to the balcony | Use the lift :: Keep away from things that can fall.
 % Punjab faced heavy floods in 2025. Prepare a flood plan as Deputy Commissioner. (250 words) :: Before June: map low villages; clean drains and Dhussi bundhs; boats, sandbags, medicine; list of old, sick, pregnant; drills; talk with dams (BBMB) and army. ;; Warning: phone, gurdwara loudspeakers. ;; During: control room; NDRF; shelters with women's space; langar with NGOs; animal camps; rumour check. ;; After: clean water, disease watch, survey of crops with photos, quick direct payment, sand removal, school reopening. ;; Long term: free the river land, wetlands as sponge, dam rule review. ;; Conclusion: good plans in May save lives in August.
+% Development and environment: is a balance possible? (250 words) :: Need: roads, power, jobs. ;; Harm: forest loss, dams, mining. ;; Law: EPA 1986, impact study, NGT 2010. ;; Ideas: sustainable development, polluter pays, public trust. ;; Example: Mattewala forest near Ludhiana was saved after public protest in 2022. ;; Steps: honest study, people's say, clean technology. ;; Conclusion: grow without eating the roots.
 
 @ sci-physics | Science and Technology | Physics for everyday life | Motion, energy, light, sound, electricity
 # Units
@@ -169,7 +202,20 @@ Fission: reactor, atom bomb. Fusion: Sun, hydrogen bomb. Moderator: heavy water,
 ? Water stays cool in an earthen pot because of: :: *Evaporation | Condensation | Radiation | Reflection :: Water passes out through tiny holes and takes heat away.
 ? The blue colour of the sky is due to: :: *Scattering of light | Reflection from the sea | Refraction | Absorption by ozone :: Explained by Rayleigh.
 ? C. V. Raman won the Nobel Prize in: :: *1930 | 1913 | 1954 | 1983 :: 28 February is National Science Day.
+? Speed with direction is: :: Force | Acceleration | Momentum | *Velocity :: Speed is a scalar.
+? A body at rest stays at rest unless a force acts. This is Newton's: :: *First law | Third law | Law of gravitation | Second law :: It is the law of inertia.
+? A rocket works on: :: Boyle's law | Ohm's law | Pascal's law | *Newton's third law :: Action and reaction.
+? The unit of electric current is: :: Volt | Ohm | Watt | *Ampere :: Volt is for potential difference.
+? Ohm's law is: :: F = ma | PV is constant | *V = IR | E = mc² :: At a constant temperature.
+? A fuse wire has: :: No resistance | Low cost only | High melting point | *Low melting point :: It melts and breaks the circuit.
+? Light takes how long to come from the Sun? :: About 1 day | About 8 seconds | About 1 hour | *About 8 minutes :: 500 seconds.
+? A rainbow is made by: :: Magnetism | *Refraction, reflection and dispersion in drops | Absorption | Smoke :: It is seen opposite to the Sun.
+? Hydraulic brakes work on: :: Archimedes' principle | Hooke's law | *Pascal's law | Bernoulli only :: Pressure passes equally in a liquid.
+? Ships float because of: :: Doppler effect | *Archimedes' principle | Newton's first law | Pascal's law :: The upward push equals the weight of water moved.
+? An instrument that changes electrical energy to mechanical energy is a: :: Generator | *Motor | Battery | Transformer :: A generator does the opposite.
+? Hypermetropia is corrected with a: :: Plane glass | Cylindrical lens only | Concave lens | *Convex lens :: Near things look blurred.
 % Explain the science behind LED, induction cooktop and optical fibre, and their public value. (150 words) :: LED: light from a semiconductor; low heat; UJALA scheme. ;; Induction: changing magnetic field heats the pot; no smoke. ;; Fibre: total internal reflection; BharatNet to villages. ;; Value: less power, cleaner air, equal access. ;; Conclusion: small science gives big public savings.
+% Is nuclear power a good choice for India? (250 words) :: Need: steady power with low carbon. ;; India: three-stage plan, thorium, PHWR. ;; For: small land, base load. ;; Against: cost, waste, fear of accident, land. ;; Safety: AERB, design, drills. ;; Mix with sun and wind. ;; Conclusion: a careful part of the mix, not the whole.
 
 @ sci-chem | Science and Technology | Chemistry for everyday life | Matter, acids, metals, common chemicals
 # Matter and atom
@@ -221,7 +267,20 @@ Aspirin (pain), penicillin (Fleming), chlorine (clean water), iodine salt (goitr
 ? The hardest natural substance is: :: *Diamond | Graphite | Iron | Quartz :: Both diamond and graphite are carbon.
 ? The pH of pure water is: :: *7 | 0 | 5 | 14 :: Below 7 is acid. Above 7 is base.
 ? Which gas is used to ripen fruit? :: *Ethylene | Methane | Helium | Chlorine :: Calcium carbide is banned for this use.
+? The smallest unit of an element is an: :: Molecule | Electron | *Atom | Ion :: Protons and neutrons are in its nucleus.
+? The electron was discovered by: :: Rutherford | Chadwick | *J. J. Thomson | Bohr :: Chadwick found the neutron.
+? Atomic number is the number of: :: Neutrons | *Protons | Molecules | Atoms :: Mass number is protons plus neutrons.
+? The modern periodic table is based on: :: Density | Colour | Atomic mass | *Atomic number :: Given by Moseley. Mendeleev used mass.
+? The lightest element is: :: *Hydrogen | Lithium | Helium | Oxygen :: It is used as rocket fuel.
+? The metal that is liquid at room temperature is: :: Zinc | Sodium | *Mercury | Lead :: Bromine is the liquid non-metal.
+? Iron is covered with zinc by: :: *Galvanisation | Smelting | Distillation | Vulcanisation :: It stops rust.
+? Vulcanisation of rubber uses: :: *Sulphur | Chlorine | Carbon | Iron :: It makes rubber strong.
+? Bleaching powder is: :: Potassium nitrate | Sodium chloride | *Calcium oxychloride | Calcium carbonate :: Made from slaked lime and chlorine.
+? Vinegar has: :: *Acetic acid | Citric acid | Lactic acid | Oxalic acid :: About 5% in water.
+? Biogas is mainly: :: Propane | Hydrogen | *Methane | Oxygen :: Made from dung without air.
+? Hard water becomes soft when we remove salts of: :: Sodium and potassium | Zinc and lead | Iron and copper | *Calcium and magnesium :: Temporary hardness goes by boiling.
 % Over-use of urea in Punjab: effects and answers. (150 words) :: Why: cheap price, habit, wheat–paddy. ;; Effects: soil out of balance, nitrate in water, N2O gas, pests, cost to budget. ;; Answers: soil card doses, leaf colour chart, neem coat, green manure, pulses, price reform with cash help. ;; Conclusion: feed the soil, not only the crop.
+% Discuss the harm of too much fertiliser and pesticide. (150 words) :: Use: fed India after the 1960s. ;; Harm: nitrate in water, dead soil life, residue in food, farmers' poisoning. ;; Punjab: among the highest use per hectare. ;; Steps: soil test, neem and safe methods, integrated pest control, right price. ;; Conclusion: medicine in right dose.
 
 @ sci-bio | Science and Technology | Biology, health and disease | Cell, body, nutrition, disease
 # Cell
@@ -273,7 +332,20 @@ Photosynthesis; auxin; gibberellin; ethylene ripens fruit. Mendel: peas.
 ? The largest gland in the human body is the: :: *Liver | Pancreas | Thyroid | Pituitary :: The pituitary is called the master gland.
 ? The powerhouse of the cell is the: :: *Mitochondrion | Nucleus | Ribosome | Vacuole :: It makes ATP.
 ? Penicillin was discovered by: :: *Alexander Fleming | Louis Pasteur | Edward Jenner | Robert Koch :: In 1928.
+? The normal temperature of the human body is about: :: *37 °C | 32 °C | 42 °C | 27 °C :: It is 98.6 °F.
+? An adult human has how many bones? :: 260 | *206 | 106 | 300 :: A baby has more, which join later.
+? Blood is made red by: :: Melanin | *Haemoglobin | Insulin | Chlorophyll :: It has iron.
+? Who discovered blood groups? :: *Karl Landsteiner | Edward Jenner | Gregor Mendel | William Harvey :: Harvey explained blood circulation.
+? The father of genetics is: :: *Gregor Mendel | Watson | Charles Darwin | Lamarck :: He worked on pea plants.
+? The structure of DNA was given in 1953 by: :: *Watson and Crick | Khorana and Nirenberg | Darwin and Wallace | Fleming and Florey :: It is a double helix.
+? Plants take in which gas for making food? :: Oxygen | Hydrogen | Nitrogen | *Carbon dioxide :: They give out oxygen.
+? The hormone of the thyroid needs: :: Calcium | *Iodine | Iron | Zinc :: Lack of iodine causes goitre.
+? Tuberculosis is caused by a: :: Protozoan | Virus | *Bacterium | Fungus :: BCG is the vaccine.
+? The first vaccine was for: :: *Smallpox | Polio | Rabies | Cholera :: By Edward Jenner in 1796.
+? Anaemia is due to lack of: :: *Iron | Vitamin C | Calcium | Iodine :: It is common in women and children.
+? The basic unit of the kidney is the: :: Villus | Neuron | Alveolus | *Nephron :: Neuron is of the nervous system.
 % Lifestyle diseases are rising in Punjab. What should the State do? (150 words) :: Facts: high rates of obesity, blood pressure, diabetes in surveys (NFHS-5, ICMR). ;; Why: rich food, less farm labour, alcohol, stress, chemicals. ;; Steps: yearly test at 30+, clinics with free medicine, food labels, school sports, village walks, salt and sugar advice, cancer screening in Malwa. ;; Conclusion: prevention is cheaper than hospitals.
+% What did COVID-19 teach India about public health? (250 words) :: Weak points: few beds and staff, oxygen, migrants' pain. ;; Strong points: vaccine making, CoWIN, community kitchens. ;; Punjab: langar and oxygen seva. ;; Lessons: primary health centres, data, local supply, true information. ;; Money: raise public spending. ;; Conclusion: health is security.
 
 @ sci-tech | Science and Technology | Space, IT, biotech, defence and new technology | ISRO, AI, gene tools, missiles
 # Space
@@ -328,4 +400,18 @@ Yash Pal, Ruchi Ram Sahni, Birbal Sahni, Har Gobind Khorana, Satish Dhawan, Nari
 ? India's first satellite was: :: *Aryabhata | Bhaskara | Rohini | INSAT-1A :: Launched in 1975.
 ? The headquarters of ISRO is at: :: *Bengaluru | Sriharikota | Thiruvananthapuram | Ahmedabad :: Launches take place from Sriharikota.
 ? One byte has: :: *8 bits | 4 bits | 10 bits | 16 bits :: 1,024 bytes make one kilobyte.
+? The father of the Indian space programme is: :: *Vikram Sarabhai | Homi Bhabha | Satish Dhawan | C. V. Raman :: Bhabha is linked with the nuclear programme.
+? Mangalyaan was launched in: :: 2008 | *2013 | 2019 | 2023 :: It reached Mars in 2014 in the first try.
+? Aditya-L1 studies the: :: *Sun | Moon | Mars | Venus :: Launched in September 2023.
+? The human space flight mission of India is: :: NavIC | Chandrayaan | Shukrayaan | *Gaganyaan :: Rakesh Sharma from Patiala went to space in 1984 on a Soviet craft.
+? NavIC is India's: :: Weather satellite | Missile | *Navigation system | Super computer :: It covers India and about 1,500 km around.
+? The full form of AI is: :: *Artificial Intelligence | Advanced Input | Automatic Internet | Applied Information :: Machine learning is a part of it.
+? A Trojan is a: :: Chip | *Harmful program that looks useful | Search engine | Kind of printer :: Phishing is stealing details by fake messages.
+? Bt cotton is made to resist: :: Drought | Rust | Flood | *Bollworm :: The gene is from a soil bacterium.
+? The Agni series are: :: *Ballistic missiles | Submarines | Radars | Tanks :: Prithvi is short range. BrahMos is a cruise missile.
+? India's first nuclear submarine is: :: INS Chakra only | INS Vikrant | INS Kalvari | *INS Arihant :: Vikrant is an aircraft carrier.
+? Blockchain is a: :: Mobile game | Type of cable | *Shared record that is hard to change | Bank branch :: It is behind Bitcoin.
+? 5G is mainly about: :: *Faster mobile internet | Five governments | New batteries | Five satellites :: It began in India in October 2022.
 % How can AI help farmers and officers in Punjab? Mention dangers. (250 words) :: Farm: pest photo advice in Punjabi, water timing, yield forecast, price alerts. ;; Office: grievance sorting, land record checks, tax fraud signals, traffic. ;; Health: TB and cancer screening. ;; Dangers: bias, job loss, privacy, false images, over-trust. ;; Rules: human final decision, open data, Punjabi language data, DPDP Act, staff training. ;; Conclusion: AI should help judgement, not replace it.
+% Artificial intelligence: chance or danger for India? (250 words) :: Meaning: machines that learn from data. ;; Chance: farm advice, health tests, language tools, office speed. ;; Danger: job loss, bias, deepfakes, privacy, power of few firms. ;; Law: data Act 2023; need for clear rules. ;; Steps: skills, Indian language data, human check. ;; Conclusion: a good servant needs a wise master.
+

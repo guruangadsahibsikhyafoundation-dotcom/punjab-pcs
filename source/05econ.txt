@@ -34,7 +34,18 @@ Primary (farm, fish), secondary (industry), tertiary (services). Services give o
 ? Who made the first estimate of India's national income? :: *Dadabhai Naoroji | P. C. Mahalanobis | V. K. R. V. Rao | R. C. Dutt :: He gave it in his work on poverty in India.
 ? NNP at factor cost is also called: :: *National income | Personal income | GDP | Disposable income :: Depreciation and net indirect taxes are taken out.
 ? Wear and tear of machines is called: :: *Depreciation | Inflation | Dividend | Subsidy :: GNP minus depreciation is NNP.
+? Economics is about using: :: *Limited resources for many wants | Only land | Only money | Only government funds :: Scarcity makes choice needed.
+? The primary sector includes: :: Banking | Tourism | *Farming and mining | Factories :: The tertiary sector is services.
+? Per capita income is: :: Profit of firms | Average wage of workers | Total tax divided by people | *National income divided by population :: It shows the average, not the gap between people.
+? GDP counts goods and services made: :: By citizens anywhere | By the government only | For export only | *Within the country :: GNP counts what nationals earn.
+? Real GDP is measured at: :: *Constant prices | Market prices of today | World prices | Current prices :: It removes the effect of inflation.
+? Counting the same good twice in GDP is avoided by using: :: Imports | *Value added | Total sales | Tax :: Or by counting only final goods.
+? The Gini coefficient of 0 means: :: Perfect inequality | *Perfect equality | Full employment | No income :: 1 means one person has everything.
+? A mixed economy has: :: Only private firms | Only the State | *Public and private sectors | Only farms :: India is an example.
+? If the price of a normal good goes up, demand usually: :: Doubles | Stays the same | Rises | *Falls :: This is the law of demand.
+? Giffen goods are goods whose demand: :: Is always zero | Depends on weather | Falls when price rises | *Rises when price rises :: Mostly cheap basic food of the very poor.
 % "Growth is necessary but not enough." Discuss for Punjab. (150 words) :: Growth gives money and jobs. ;; Punjab was richest State per head in the 1980s–90s; still above average but fell in rank. ;; Gaps: health in Malwa, drugs, youth jobs, water, gender. ;; Need: quality schools, clean water, skilled work, crop change. ;; Conclusion: count well-being, not only output.
+% "GDP is not a full measure of welfare." Discuss. (150 words) :: GDP: value of final goods and services. ;; Leaves out: housework, sharing, harm to nature, free time. ;; Kerala and Punjab show income and health can differ. ;; Other measures: HDI, MPI, green GDP, happiness. ;; Use of GDP: size and tax planning. ;; Conclusion: a speed meter, not a map.
 
 @ eco-money | Economy | Money, banking and inflation | RBI, policy rates, NPA, CPI
 # Money
@@ -86,7 +97,19 @@ Money market: up to 1 year (T-bills, call money, commercial paper). Capital mark
 ? The one-rupee note is issued by the: :: *Ministry of Finance | RBI | SBI | NITI Aayog :: It is signed by the Finance Secretary.
 ? Fourteen big banks were nationalised in: :: *1969 | 1955 | 1980 | 1991 :: Six more in 1980.
 ? The rate at which the RBI lends to banks for a short time is the: :: *Repo rate | Reverse repo rate | Base rate | Call rate :: The Monetary Policy Committee fixes it.
+? The main note-issuing bank of India is the: :: SBI | *RBI | NABARD | SEBI :: It is the banker's bank.
+? The first Governor of the RBI was: :: Manmohan Singh | Benegal Rama Rau | C. D. Deshmukh | *Osborne Smith :: C. D. Deshmukh was the first Indian.
+? CRR is kept by banks with the: :: World Bank | Finance Ministry | *RBI | SBI :: SLR is kept by banks themselves in cash, gold or bonds.
+? Too much money chasing too few goods causes: :: Deflation | Cost-push inflation | Recession | *Demand-pull inflation :: Rising input cost causes cost-push.
+? Slow growth with high prices together is: :: Deflation | Boom | *Stagflation | Reflation :: Seen in the 1970s after the oil shock.
+? Who gains when prices rise? :: *Borrowers | Pensioners | Lenders | Savers in cash :: They pay back money of less value.
+? The Monetary Policy Committee has how many members? :: *6 | 4 | 5 | 9 :: Three from the RBI and three named by the government.
+? UPI was made by: :: *NPCI | IRDAI | SEBI | SIDBI :: NPCI means National Payments Corporation of India.
+? The largest public sector bank is: :: *State Bank of India | Punjab National Bank | Bank of Baroda | Canara Bank :: Punjab National Bank began at Lahore in 1894–95.
+? Regional Rural Banks began in: :: 1991 | 1982 | *1975 | 1969 :: On the advice of the Narasimham group.
+? Deposit insurance for each person in a bank is up to: :: ₹1 lakh | ₹2 lakh | ₹10 lakh | *₹5 lakh :: Raised in 2020. Check for any newer change.
 % How does inflation targeting work in India? Has it helped? (150 words) :: Law: RBI Act change 2016; target set by Government with RBI every 5 years. ;; Body: MPC. ;; Gains: lower average inflation, clear rules. ;; Limits: food and oil shocks; rate changes reach borrowers slowly. ;; New CPI has a smaller food weight. ;; Conclusion: keep the target, fix food supply.
+% How does the RBI control inflation? What are the limits? (250 words) :: Aim: 4% with 2% margin. ;; Tools: repo, CRR, SLR, open market work. ;; Way: loans become costly, demand falls. ;; Limits: food and oil shocks, slow passing by banks, cash economy. ;; Government's part: stocks, imports, tax. ;; Conclusion: RBI and government must pull together.
 
 @ eco-fiscal | Economy | Budget, tax and fiscal policy | Deficits, GST, direct tax, Finance Commission
 # Parts of the budget
@@ -126,7 +149,18 @@ Merit goods, public goods. Punjab: power subsidy above ₹15,000 crore. 16th Fin
 ? The Union Budget is called in the Constitution: :: *Annual Financial Statement | Finance Bill | Economic Survey | Vote on Account :: Article 112.
 ? Income tax is a: :: *Direct tax | Indirect tax | State tax | Local tax :: GST is an indirect tax.
 ? Fiscal deficit means: :: *Total spending minus total receipts without borrowings | Revenue spending minus revenue receipts | Imports minus exports | Tax minus subsidy :: Revenue deficit is the second one.
+? The Union Budget is now presented on: :: 1 March | 28 February | 1 April | *1 February :: The change came in 2017.
+? The Finance Bill has: :: Spending of ministries | State loans | Foreign treaties | *Tax proposals :: The Appropriation Bill is for spending.
+? A tax where the rich pay a higher rate is: :: Regressive | Indirect | *Progressive | Proportional :: Income tax is an example.
+? Customs duty is on: :: *Imports and exports | Land | Income | Property :: It is collected by the Centre.
+? Money borrowed from the public by the government is a: :: Tax | Grant | *Capital receipt | Revenue receipt :: It creates a debt.
+? Interest payment by the government is: :: Capital expenditure | Tax expenditure | Capital receipt | *Revenue expenditure :: It makes no asset.
+? The FRBM Act was passed in: :: 2010 | 1991 | 2017 | *2003 :: To control the fiscal deficit.
+? Agricultural income tax is a subject of: :: The GST Council | Panchayats | The Centre | *States :: The Centre cannot tax farm income.
+? Which tax is shared by CGST and SGST? :: Import duty | *Tax on sale within a State | Income tax | Tax on sale between States :: IGST is for sale between States.
+? Zero-base budgeting means: :: The budget is not changed | *Every item is justified from zero each year | The deficit is zero | No tax is raised :: It was first made by Peter Pyhrr.
 % Suggest a plan to bring Punjab's finances back to health. (250 words) :: Problem: debt about 45% of GSDP; 72% of revenue goes to pay, pension, interest; power subsidy. ;; Causes: old debt, low growth, slow own taxes, wide free schemes, border costs. ;; Income steps: GST compliance, property and excise reform, mining, land use, power theft cut. ;; Spending steps: direct subsidy to needy farmers, meter with cash back, merge schemes, outcome checks. ;; Growth steps: food processing, MSME, IT at Mohali, tourism. ;; Centre: refinance help, border package. ;; Conclusion: slow, fair and steady repair.
+% Examine the debt problem of Punjab and suggest a way out. (250 words) :: Size: debt close to half of State income; check the latest budget. ;; Causes: militancy years, power subsidy, interest, salaries, low growth, GST change. ;; Effect: little money for roads and schools. ;; Steps: aimed subsidy, tax leakage stop, asset use, new industry, debt restructuring. ;; Protect the poor. ;; Conclusion: borrow to build, not to eat.
 
 @ eco-external | Economy | Trade and world economy | BoP, exchange rate, IMF, WTO
 # Balance of Payments
@@ -160,7 +194,17 @@ Crisis: forex for only two weeks. LPG: liberalisation, privatisation, globalisat
 ? The headquarters of the World Trade Organization is at: :: *Geneva | New York | Paris | Washington :: It began on 1 January 1995.
 ? When imports are more than exports, there is a: :: *Trade deficit | Trade surplus | Fiscal deficit | Budget surplus :: It is a part of the current account.
 ? India's big economic reforms began in: :: *1991 | 1981 | 1971 | 2001 :: They are called LPG: liberalisation, privatisation, globalisation.
+? The International Monetary Fund and World Bank were planned at: :: Yalta | Geneva | San Francisco | *Bretton Woods :: In 1944.
+? SDR is the unit of the: :: WTO | *IMF | World Bank | ADB :: Special Drawing Rights.
+? FDI is different from FPI because FDI: :: Is not allowed in India | *Gives control and stays long | Is always short | Is only in bonds :: FPI is money in shares and bonds.
+? A fall in the value of the rupee in the market is: :: Devaluation | *Depreciation | Revaluation | Inflation :: Devaluation is done by the government.
+? The head office of the Asian Development Bank is at: :: Jakarta | Beijing | Tokyo | *Manila :: In the Philippines.
+? GATT was replaced by the WTO in: :: 2001 | 1985 | *1995 | 1991 :: After the Uruguay Round.
+? Forex reserves of India are kept by the: :: SEBI | Finance Commission | *RBI | EXIM Bank :: They include foreign money, gold, SDR and IMF reserve position.
+? Selling goods abroad below the home price is: :: Hedging | *Dumping | Smuggling | Arbitrage :: Anti-dumping duty is used against it.
+? The balance of payments has a current account and a: :: Savings account | Fiscal account | *Capital account | Revenue account :: Loans and investment are in it.
 % What did the reforms of 1991 change, and what is still undone? (150 words) :: Crisis: BoP, gold pledge, high deficit. ;; Change: licence end, lower duty, FDI, banks, stock market. ;; Gains: growth, services, less poverty. ;; Undone: farm markets, land, courts, factories, jobs. ;; Punjab: farm State gained less; needs agri-business. ;; Conclusion: next step is reform for jobs.
+% Is foreign investment good for India? (150 words) :: Kinds: FDI and FPI. ;; Good: capital, technology, jobs, exports. ;; Risk: profit leaves, small firms hurt, sudden exit of FPI, security. ;; Policy: automatic and government routes. ;; Steps: local value, training, stable tax. ;; Conclusion: open door with a good lock.
 
 @ eco-sectors | Economy | Agriculture, industry and infrastructure | MSP, food security, MSME, power, roads
 # Agriculture
@@ -197,7 +241,18 @@ Low share of farm goods processed. Mega Food Parks: Fazilka, Ladhowal (Ludhiana)
 ? The Green Revolution in India is linked with: :: *M. S. Swaminathan | Verghese Kurien | C. V. Raman | Sam Pitroda :: Norman Borlaug made the high-yield wheat seed.
 ? The Blue Revolution is about: :: *Fish | Milk | Petrol | Indigo :: Pink is used for onion, drugs and prawns in different books.
 ? NABARD was set up in: :: *1982 | 1969 | 1975 | 1990 :: It supports farm and rural credit.
+? The crop season for wheat is: :: Zaid | *Rabi | All year | Kharif :: Sown in October–November and cut in April.
+? The Food Corporation of India was set up in: :: 1991 | 1975 | 1947 | *1965 :: It buys and stores grain.
+? FRP is the price for: :: *Sugarcane | Cotton | Wheat | Milk :: Fair and Remunerative Price.
+? Buffer stock is kept to: :: *Keep food safe and prices steady | Export more | Raise taxes | Feed animals only :: The FCI holds it.
+? The first iron and steel plant of modern India was at: :: *Jamshedpur | Rourkela | Bhilai | Bokaro :: Set up by Jamsetji Tata's company.
+? The Industrial Policy that ended most licences was in: :: 1956 | *1991 | 1948 | 1977 :: The 1956 policy is linked with public sector growth.
+? The Golden Quadrilateral joins: :: Delhi, Jaipur, Surat, Pune | Srinagar, Delhi, Nagpur, Kanyakumari | Amritsar, Delhi, Patna, Guwahati | *Delhi, Mumbai, Chennai, Kolkata :: It is a road project.
+? MSME means: :: Mobile Services and Media Equipment | *Micro, Small and Medium Enterprises | Main State Market Exchange | Mineral and Steel Making Enterprise :: The Act came in 2006.
+? Kisan Credit Card gives farmers: :: *Short-term loans | Free seeds | Land | Insurance only :: It began in 1998.
+? Contract farming means: :: *Price and crop are agreed before sowing | State farming | Farming on rent only | Farming without seeds :: It lowers price risk but needs a fair deal.
 % Should MSP be a legal guarantee? (250 words) :: For: price risk, small farmers, fair income, only few crops and States gain now. ;; Against: cost, storage, private buyers may leave, WTO, more wheat–paddy. ;; Middle ways: price gap payment; guarantee for pulses, oilseeds, maize; area-based plan; income support; FPOs. ;; Punjab: guarantee must reward low-water crops. ;; Conclusion: protect the farmer's income, not only the crop's price.
+% Should MSP be made a legal right? (250 words) :: MSP: 23 crops, advice of CACP. ;; For: safe income, private buying below MSP, Swaminathan idea. ;; Against: cost, storage, only some crops, price rise, trade rules. ;; Punjab: high buying of wheat and paddy. ;; Middle ways: price gap payment, more crops, farmer groups. ;; Conclusion: safe income is the aim; law is one tool.
 
 @ eco-social | Economy | Planning, poverty, jobs and schemes | Plans, poverty lines, unemployment, welfare
 # Planning
@@ -246,7 +301,18 @@ Low share of farm goods processed. Mega Food Parks: Fazilka, Ladhowal (Ludhiana)
 ? The First Five Year Plan gave most importance to: :: *Agriculture | Heavy industry | Defence | Tourism :: 1951 to 1956.
 ? The Human Development Index is published by the: :: *UNDP | World Bank | IMF | UNICEF :: It uses health, education and income.
 ? Work lost because of a change in season is: :: *Seasonal unemployment | Structural unemployment | Cyclical unemployment | Frictional unemployment :: It is common in farming.
+? The Planning Commission was set up in: :: *1950 | 1991 | 1956 | 1947 :: It had no base in the Constitution.
+? "Garibi Hatao" was the slogan of the time of the: :: *Fifth Plan | Twelfth Plan | First Plan | Eighth Plan :: Used by Indira Gandhi in 1971.
+? MGNREGA was passed in: :: 2015 | 2010 | *2005 | 1995 :: It first promised 100 days of rural work.
+? The Public Distribution System gives: :: Free houses | Loans | *Grain at low price | Medicines :: The National Food Security Act came in 2013.
+? Ayushman Bharat PM-JAY gives a family health cover each year of: :: *₹5 lakh | ₹10 lakh | ₹2 lakh | ₹1 lakh :: For hospital treatment.
+? PM Jan Dhan Yojana is about: :: Crop insurance | Toilets | Gas connections | *Bank accounts :: Begun in 2014.
+? A person who has no job but is looking for work is: :: *Unemployed | Self-employed | Out of the labour force | Disguised worker :: People not looking for work are outside the labour force.
+? The Multidimensional Poverty Index looks at health, education and: :: Caste | *Living standard | Land only | Age :: NITI Aayog prints it for India.
+? The Demographic dividend comes from a large share of: :: Children only | Old people | *Working-age people | Migrants :: Ages 15 to 64.
+? The last Five Year Plan was the: :: Thirteenth | Tenth | *Twelfth | Eleventh :: 2012 to 2017.
 % Compare MGNREGA with the VB-G RAM G Act 2025. (150 words) :: Common: legal wage work for rural homes. ;; Changes: 100 to 125 days; new cards; link to village plans and long-life assets; pause in peak farm season; new fund sharing with States; fixed State allotments. ;; Hopes: better assets, more days, digital checks. ;; Worries: demand-led right may weaken; load on States; exclusion by technology. ;; Punjab: high farm wages, low use; could build water works. ;; Conclusion: judge it by work days and assets on the ground.
+% How can self-help groups change rural life? (150 words) :: Meaning: 10 to 20 women save and lend. ;; Support: NRLM, bank link. ;; Gains: small business, voice, school, fight against drugs and violence. ;; Problems: low skill, market, small loans. ;; Steps: training, brand, online sale. ;; Conclusion: small savings, big courage.
 
 @ eco-stats | Economy | Statistics for GS III | Averages, spread, correlation, index, graphs
 # Kinds of data
@@ -281,4 +347,17 @@ Favourable ÷ total. One card is a king: 4 ÷ 52 = 1/13. Two coins, at least one
 ? The value that comes most often in a set is the: :: *Mode | Mean | Median | Range :: The median is the middle value.
 ? Find the range of 4, 9, 15, 22. :: *18 | 11 | 13 | 26 :: 22 − 4 = 18.
 ? The mean of the first five even numbers is: :: *6 | 5 | 7 | 10 :: (2 + 4 + 6 + 8 + 10) ÷ 5 = 6.
+? Find the mean of 12, 15, 18, 21, 24. :: 17 | 20 | 19 | *18 :: 90 ÷ 5 = 18.
+? Find the mode of 3, 5, 5, 7, 9, 5, 3. :: 9 | 3 | *5 | 7 :: 5 comes three times.
+? If mean = 20 and median = 22, the mode by the empirical formula is: :: *26 | 18 | 24 | 21 :: Mode = 3 × median − 2 × mean = 66 − 40 = 26.
+? If each value is increased by 5, the standard deviation: :: Rises by 5 | *Does not change | Falls by 5 | Becomes 5 times :: Adding a constant moves all values together.
+? If each value is doubled, the standard deviation is: :: Halved | *Doubled | Same | Four times :: The variance becomes four times.
+? The correlation value can never be: :: 0 | *1.4 | 1 | −1 :: It always lies from −1 to +1.
+? A bar chart with joined bars for class intervals is a: :: Line graph | Pie chart | Pictograph | *Histogram :: There is no gap between classes.
+? The probability of a sure event is: :: 0.5 | *1 | 100 | 0 :: That of an impossible event is 0.
+? Two coins are tossed. The chance of two heads is: :: 1/3 | 3/4 | *1/4 | 1/2 :: Four outcomes: HH, HT, TH, TT.
+? Laspeyres index uses weights of the: :: Future year | Current year | *Base year | Average year :: Paasche uses the current year.
+? Every tenth name on a list is picked. This is: :: Judgement sampling | *Systematic sampling | Cluster sampling | Quota sampling :: After a random start.
 % Two villages have mean income ₹20,000 a month. SDs are ₹3,000 and ₹12,000. What does this tell an officer? (150 words) :: Same mean hides different spread. ;; CV: 3,000 ÷ 20,000 = 15%; 12,000 ÷ 20,000 = 60%. ;; Village 1: near equal; general schemes work. ;; Village 2: unequal; target the poor; check land and jobs. ;; Also see the median and a histogram. ;; Conclusion: never plan from an average alone.
+% How can statistics mislead? Explain with examples. (150 words) :: Average hides gaps: one rich man in a village. ;; Bad sample: city phone survey for farmers. ;; Cut graph: axis not from zero. ;; Two things together are not cause and effect. ;; Use: median, clear source, sample size. ;; Conclusion: ask who counted, whom and how.
+

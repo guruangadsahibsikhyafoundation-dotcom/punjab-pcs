@@ -32,7 +32,17 @@ About 3.5 crore people. Pravasi Bharatiya Divas: 9 January. Punjabis: Canada, UK
 ? The Line of Actual Control is between India and: :: *China | Pakistan | Bangladesh | Myanmar :: The Line of Control is with Pakistan.
 ? Which country has the longest land border with India? :: *Bangladesh | China | Pakistan | Nepal :: About 4,096 km.
 ? The Indus Waters Treaty was signed in: :: *1960 | 1947 | 1965 | 1972 :: The eastern rivers Ravi, Beas and Sutlej were given to India.
+? The father of India's Non-Alignment is: :: I. K. Gujral | *Jawaharlal Nehru | Indira Gandhi | V. K. Krishna Menon :: With Tito, Nasser, Nkrumah and Sukarno.
+? The Look East Policy began in the time of: :: Rajiv Gandhi | A. B. Vajpayee | Morarji Desai | *P. V. Narasimha Rao :: It became Act East in 2014.
+? The Line between India and China in the east is the: :: *McMahon Line | Durand Line | Maginot Line | Radcliffe Line :: Drawn at Simla in 1914.
+? The Radcliffe Line is between: :: India and Nepal | *India and Pakistan | Pakistan and Afghanistan | India and China :: Named after Cyril Radcliffe.
+? Which land post links Punjab with Pakistan for trade? :: Moreh | *Attari–Wagah | Nathu La | Zoji La :: The integrated check post is at Attari.
+? The Quad has India, USA, Japan and: :: *Australia | South Korea | France | UK :: It works for a free Indo-Pacific.
+? Doklam is near the meeting point of India, China and: :: Nepal | Bangladesh | Myanmar | *Bhutan :: There was a stand-off in 2017.
+? The India–Bangladesh land boundary exchange was completed in: :: *2015 | 1974 | 2011 | 1996 :: By the 100th Amendment.
+? The Shimla Agreement was signed in: :: 1999 | 1966 | 1971 | *1972 :: Between Indira Gandhi and Z. A. Bhutto.
 % How can Punjab gain from better India–Pakistan ties? What stands in the way? (250 words) :: Gains: Attari–Wagah trade, Central Asia route, porters and transporters, food market, tourism, shared faith sites. ;; Blocks: terror, Kashmir, drones, trust, army's role in Pakistan. ;; Facts: MFN withdrawn 2019; Attari shut April 2025; corridor (services stopped in 2025; check now) as hope. ;; Path: security first; then small steps — visas for pilgrims, farm smoke and flood data, sports. ;; Conclusion: Punjab pays most for tension, so it gains most from a secure peace.
+% How should India deal with its neighbours? (250 words) :: Base: shared history, rivers, trade. ;; Policy: Gujral Doctrine, Neighbourhood First. ;; Trouble: border, terror, China's money, changes of government. ;; Tools: aid in crisis, roads and power lines, water talks, people's visits. ;; Punjab: Kartarpur Corridor and Attari trade. ;; Conclusion: generous but alert.
 
 @ ir-orgs | International Relations and Security | World organisations | UN, regional groups, summits
 # United Nations
@@ -74,7 +84,18 @@ About 3.5 crore people. Pravasi Bharatiya Divas: 9 January. Punjabis: Canada, UK
 ? The headquarters of SAARC is at: :: *Kathmandu | Dhaka | New Delhi | Colombo :: It was formed in 1985.
 ? How many permanent members does the UN Security Council have? :: *5 | 10 | 15 | 4 :: China, France, Russia, UK and USA.
 ? The headquarters of the World Health Organization is at: :: *Geneva | Paris | Rome | New York :: The FAO is in Rome.
+? The UN General Assembly gives each member: :: Two votes | Votes by population | *One vote | Votes by money :: Big matters need two-thirds.
+? The UN Secretary-General is appointed for: :: 10 years | 4 years | *5 years | 6 years :: By the General Assembly on the advice of the Security Council.
+? The head office of the IMF and World Bank is at: :: *Washington D.C. | New York | Geneva | London :: They are called Bretton Woods twins.
+? The ILO works for: :: Farmers | Children | Refugees | *Workers :: At Geneva, since 1919.
+? UNICEF works for: :: Post | *Children | Weather | Labour :: It got the Nobel Peace Prize in 1965.
+? ASEAN has its office at: :: Manila | *Jakarta | Bangkok | Singapore :: It was formed at Bangkok in 1967.
+? OPEC is a group of: :: *Oil-exporting countries | Island countries | Poor countries | Nuclear countries :: Its office is at Vienna.
+? The International Atomic Energy Agency is at: :: The Hague | *Vienna | Paris | Rome :: It checks peaceful use.
+? The Shanghai Cooperation Organisation took in India as a member in: :: 2005 | *2017 | 2023 | 2010 :: Pakistan joined at the same time.
+? Interpol has its office at: :: *Lyon | London | Geneva | Brussels :: It helps police of different countries.
 % Why does the UN Security Council need reform? India's case? (150 words) :: Problem: world of 1945; veto blocks action (Ukraine, Gaza). ;; India: population, democracy, peacekeepers, economy, voice of the South. ;; Blocks: P5 interest, Coffee Club, Africa's demand. ;; Way: text-based talks; more elected seats first; limits on veto in mass crimes. ;; Conclusion: without reform, small groups will replace the UN.
+% Does the UN Security Council need reform? (250 words) :: Now: 5 permanent with veto, 10 elected. ;; Problem: world of 1945, no Africa or India, veto blocks action. ;; India's case: people, economy, peacekeeping. ;; Hurdles: the five, Coffee Club, veto question. ;; Path: G4, text talks, step by step. ;; Conclusion: reform or lose respect.
 
 @ sec-internal | International Relations and Security | Internal security | Terror, border, Naxalism, cyber, drugs
 # Threats
@@ -109,7 +130,18 @@ Prakash Singh case 2006: 7 directions. SMART police. Community police: Saanjh Ke
 ? Which force guards the India–Pakistan border in peace time? :: *BSF | ITBP | CISF | SSB :: ITBP guards the China border.
 ? The National Investigation Agency was set up after: :: *The Mumbai attack of 2008 | The Kargil war of 1999 | The Parliament attack of 2001 | The Pathankot attack of 2016 :: The Act was passed in December 2008.
 ? UAPA was first passed in: :: *1967 | 1947 | 1985 | 2002 :: Its full name is Unlawful Activities (Prevention) Act.
+? Left-wing extremism in India began from: :: *Naxalbari | Kalahandi | Telangana 2014 | Champaran :: In West Bengal in 1967.
+? CRPF is mainly used for: :: Sea patrol | Airports only | *Internal security | Border with China :: It is the largest central armed police force.
+? Airports and big public plants are guarded by the: :: ITBP | BSF | Assam Rifles | *CISF :: Central Industrial Security Force.
+? Money laundering is dealt with under the: :: *PMLA 2002 | RTI Act | Arms Act | IT Act :: The Enforcement Directorate acts under it.
+? CERT-In deals with: :: Crop insurance | Coast safety | Currency printing | *Cyber security :: Computer Emergency Response Team.
+? AFSPA can be used only in an area declared: :: Tribal | Backward | Coastal | *Disturbed :: The Act came in 1958.
+? Drones in Punjab's border belt are a worry because they carry: :: Seeds | Medicines for hospitals | Newspapers | *Drugs and weapons :: Anti-drone systems are being put up.
+? The black cat commandos belong to the: :: *NSG | NCC | SPG | RAF :: National Security Guard, set up in 1984.
+? The IT Act was passed in: :: 1995 | 2015 | *2000 | 2008 :: It was changed in 2008.
+? Stopping illegal money for terrorism is called: :: *Counter-terror financing | Hawala support | Fiscal deficit | Demonetisation :: Hawala is an illegal way to send money.
 % Drones are the new challenge on Punjab's border. Suggest a plan. (250 words) :: Threat: cheap, low, night flights; drugs, arms, fake notes. ;; Gap: long river border, fields to the fence, small radar sign. ;; Now: BSF jammers, State's own system "Baaz Akh" (2025), seizures. ;; Plan: layers of radar, RF, camera, jammer, net; joint BSF–Police room; reward for farmers; law on drone sale; forensic data; attack on gang money. ;; People: jobs and sport in border villages, pay for land beyond the fence. ;; Conclusion: technology in the sky, trust on the ground.
+% Discuss the security problems of Punjab's border and their solution. (250 words) :: Border: about 553 km, rivers, fields across the fence. ;; Threats: drones, heroin, arms, terror links, spying. ;; Forces: BSF and State police. ;; Gaps: work overlap after 50 km rule, technology. ;; Steps: anti-drone net, shared control room, village committees, jobs, drug treatment. ;; Conclusion: a safe border needs happy villages.
 
 @ soc-india | Society and Ethics | Indian society | Family, caste, women, urban life, communal harmony
 # Main features
@@ -142,7 +174,17 @@ Food, clothes, music (Punjabi pop is now global), jobs; loss of small crafts.
 ? Dowry is banned by an Act of: :: *1961 | 1929 | 1955 | 1983 :: The Dowry Prohibition Act.
 ? The Protection of Women from Domestic Violence Act was passed in: :: *2005 | 1995 | 2013 | 2018 :: POSH, for the workplace, came in 2013.
 ? A family with parents and their children only is a: :: *Nuclear family | Joint family | Extended family | Clan :: A joint family has several generations living together.
+? The caste system is based on: :: Wealth only | *Birth | Education | Age :: It fixes marriage and rank by tradition.
+? Marriage inside one's own group is: :: Monogamy | *Endogamy | Polygamy | Exogamy :: Marriage outside the gotra or village is exogamy.
+? A family line through the mother is: :: Patrilineal | Bilateral | *Matrilineal | Nuclear :: The Khasi of Meghalaya follow it.
+? The Child Marriage Prohibition Act came in: :: 1955 | 1929 | 2012 | *2006 :: The Sarda Act was in 1929.
+? The POCSO Act protects: :: Old people | Farmers | *Children from sexual crimes | Women at work :: Passed in 2012.
+? Movement from village to city for work is: :: Emigration | *Rural–urban migration | Commuting | Reverse migration :: Push and pull factors cause it.
+? Secularism in India means: :: *Equal respect for all religions by the State | One State religion | No religion for people | Rule by priests :: The State can also reform social wrongs.
+? The Maintenance of Parents and Senior Citizens Act came in: :: 2017 | 1997 | 1987 | *2007 :: Children must look after old parents.
+? Regionalism becomes harmful when it: :: Keeps local culture | *Turns into hate for people of other regions | Asks for local jobs through law | Protects a language :: Healthy love for one's region is not wrong.
 % Migration has changed the family in Punjab. Discuss. (150 words) :: Old: joint family, land, elders. ;; Change: young people abroad, old parents alone, houses locked. ;; Women: more duty and more freedom; some deserted brides. ;; Incoming workers from UP and Bihar: new mix in villages. ;; Steps: elder-care centres, NRI marriage law help, local jobs, respect for migrant workers. ;; Conclusion: money came home, company did not.
+% How is the Indian family changing? (150 words) :: Old: joint, land based, elder-led. ;; Now: small, both work, migration, phones. ;; Good: freedom, women's say. ;; Bad: lonely elders, child care, divorce stress. ;; Law: Senior Citizens Act 2007. ;; Punjab: parents alone, children abroad. ;; Conclusion: new shape, same duty of care.
 
 @ eth-basics | Society and Ethics | Ethics and values in public service | Terms, thinkers, probity
 # Main words
@@ -187,7 +229,18 @@ Knowledge, feeling, action. Change by example, message, reward, rule.
 ? Who said that the best action gives the greatest good to the greatest number? :: *Jeremy Bentham | Immanuel Kant | Aristotle | Confucius :: This view is called utilitarianism.
 ? Doing the right thing even when nobody is watching is: :: *Integrity | Loyalty | Tact | Obedience :: It is the base of public service.
 ? "Kirat karo, naam japo, vand chhako" is the teaching of: :: *Guru Nanak Dev Ji | Baba Farid | Sant Kabir | Bhagat Ravidas :: Honest work, prayer and sharing.
+? Ethics comes from the Greek word ethos, which means: :: Law | God | Money | *Character or custom :: Morals comes from the Latin mores.
+? Aristotle's golden mean is: :: Pure reason | Strict duty | The greatest pleasure | *A middle path between two extremes :: Courage lies between fear and rashness.
+? Gandhi listed how many social sins? :: Three | Ten | Five | *Seven :: One is "politics without principle".
+? Empathy is: :: *Feeling with another person | Being neutral | Following orders | Pity from far :: It is needed with the weaker sections.
+? Nishkama karma, work without desire for reward, is from the: :: *Bhagavad Gita | Panchatantra | Arthashastra | Manusmriti :: Duty is done for its own sake.
+? "Sarbat da bhala" means: :: *Good of all | Victory of one | Peace of mind | Truth alone :: It is a part of the Sikh Ardas.
+? Objectivity in public service means: :: *Deciding on facts and merit | Obeying the senior always | Keeping silent | Helping friends :: It is one of the Nolan principles.
+? Accountability is: :: Keeping accounts only | *Answering for one's actions | Hiding mistakes | Working late :: Social audit is one tool.
+? An attitude is: :: A fixed habit from birth | *A learned way of feeling and acting towards something | A law | A skill :: It can change with new facts.
+? Whistle-blower means a person who: :: Leaks news for money | Blows a whistle at games | *Reports wrong work in an office | Refuses work :: India passed an Act for their safety in 2014.
 % What does the example of Bhai Kanhaiya Ji teach a civil servant? (150 words) :: Story: he gave water and care to wounded of both sides; Guru Gobind Singh Ji praised and gave him balm. ;; Values: compassion, impartial care, courage against criticism, leadership that backs right acts. ;; Use: riots, disasters, prisons, hospitals. ;; Link: Red Cross idea, Article 14 and 21. ;; Conclusion: service has no side.
+% "Integrity without knowledge is weak, and knowledge without integrity is dangerous." Discuss. (150 words) :: Meaning: the thought is linked with Samuel Johnson. ;; Honest but unskilled officer: good heart, poor service. ;; Skilled but dishonest: big scams. ;; Need: both, by training and example. ;; Case: tender or relief work. ;; Conclusion: head and heart together.
 
 @ eth-cases | Society and Ethics | Problem solving and case studies | GS IV method with solved cases
 # Method: F-S-V-O-D-R
@@ -234,4 +287,15 @@ Solution: law allows treatment (NDPS Section 64A); link to OOAT; counsel the fam
 ? You find that your own office gave a wrong pension order. You should: :: Hide it | *Correct it, tell the person and fix the process | Wait for a complaint | Blame a junior :: Accountability.
 ? A shopkeeper offers you a costly gift after you clear his licence. You should: :: *Refuse it politely and report it if it is repeated | Take it, as the work is already done | Take it and share it with the staff | Ask for cash in its place :: A gift linked to official work is a bribe.
 ? Your senior gives you a wrong order by word of mouth. The best first step is to: :: *Explain the rule and ask for the order in writing | Obey silently | Tell the press at once | Go on leave :: Respectful and on record.
+? You are on duty in a flood and the relief boat has one seat. An old man and your cousin wait. You should: :: Take your cousin | Ask who will pay | Leave both | *Take the person in greater danger first :: Need, not relation, decides.
+? A viral message may cause a riot in your area. The first step is to: :: Wait for three days | *Check the facts and give true information fast | Forward it to friends | Block all roads :: Keep peace committees and police ready.
+? Your office staff are sharing exam papers before the test. You should: :: *Stop it, save the proof and report it | Change your job | Take a share | Keep quiet to save the office name :: Silence would harm honest students.
+? A poor widow's pension is stopped as her thumb print does not match. You should: :: Close the case | Tell her to go home | *Use another allowed proof and restore it fast | Ask for a fee :: Rules are to help people, not to punish them.
+? A minister's friend parks in the ambulance bay. As in-charge you should: :: Ignore it | *Ask for the car to be moved, as for any person | Fine someone else | Move the ambulance :: Rules are equal for all.
+? A farmer burns straw as he cannot pay for a machine. The best long-term step is to: :: Stop his water | *Arrange shared machines and advice | Do nothing | Only jail him :: Law with support works better.
+? You made a mistake in a public list. You should: :: *Accept it, correct it and tell the people hurt | Delete the file | Blame the clerk | Wait for a complaint :: Honesty builds trust.
+? A junior gives a better idea than yours in a meeting. You should: :: *Accept it and give credit | Present it as yours | Scold the junior | Reject it :: It is a sign of good leadership.
+? A private firm offers you a job while you decide its tender. You should: :: Speed up its file | Accept after the tender | Ask for more pay | *Refuse, tell your senior and step aside from the tender :: It is a conflict of interest.
 % A village refuses to let a Dalit family use the common well tap. You are the BDPO. What will you do? (250 words) :: Facts and law: Article 17; SC/ST Act 1989; common land and water belong to all. ;; Now: go the same day with police support; restore water; safety for the family. ;; Hear both sides; explain the law; take the sarpanch along. ;; Act: FIR if it is denied; report to the DC; help under the Act. ;; Heal: common langar, school talks, mixed water committee. ;; Prevent: list of common places, surprise checks, helpline. ;; Values: equality, courage, fairness. ;; Conclusion: peace without justice is only silence.
+% You are an SDM. A powerful person has taken village common land. The villagers fear to speak. What will you do? (250 words) :: Facts first: jamabandi, measure, photos. ;; People: farmers, SCs with one-third right, Panchayat, the person. ;; Values: law, fairness, courage, care. ;; Options: ignore, quiet deal, lawful removal. ;; Choice: notice, hearing, order, removal with police, safe witness. ;; After: fence, lease by open auction. ;; Conclusion: firm in law, calm in manner.
+

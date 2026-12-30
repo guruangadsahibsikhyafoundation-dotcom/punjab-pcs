@@ -48,6 +48,16 @@ Solved: Father is 4 times his son. After 20 years he is twice. 4x + 20 = 2(x + 2
 ? In a village 60% are farmers. Of the farmers 30% are women. If women farmers are 540, the population is: :: 2,000 | 2,700 | *3,000 | 3,600 :: 0.6 × 0.3 = 0.18. 540 ÷ 0.18 = 3,000.
 ? Milk and water are 4:1 in 40 litres. How much water makes it 2:1? :: 4 L | 6 L | *8 L | 10 L :: Milk 32, water 8. Needed water 16. Add 8.
 ? Which number is divisible by 11? :: 12345 | *86416 | 52314 | 70521 :: 8+4+6 = 18 and 6+1 = 7. 18 − 7 = 11.
+? The unit digit of 7 to the power 4 is: :: 9 | *1 | 7 | 3 :: 7, 49, 343, 2401.
+? Find the smallest number that is divisible by 12, 15 and 20. :: 120 | *60 | 30 | 180 :: LCM of 12, 15 and 20 is 60.
+? Find the HCF of 48 and 72. :: *24 | 18 | 36 | 12 :: 48 = 24 × 2 and 72 = 24 × 3.
+? How many prime numbers are there between 10 and 20? :: 2 | 5 | *4 | 3 :: 11, 13, 17 and 19.
+? If 3 : 5 = x : 45, then x is: :: 30 | *27 | 15 | 25 :: 45 ÷ 5 × 3 = 27.
+? 0.125 as a fraction is: :: *1/8 | 1/5 | 1/12 | 1/4 :: 125 ÷ 1000 = 1/8.
+? A number is increased by 25% and becomes 150. The number is: :: 125 | 112.5 | 100 | *120 :: 150 ÷ 1.25 = 120.
+? The square root of 1,764 is: :: 38 | *42 | 44 | 48 :: 42 × 42 = 1,764.
+? The sum of the first 20 natural numbers is: :: 200 | *210 | 220 | 190 :: 20 × 21 ÷ 2 = 210.
+? What is the remainder when 1,000 is divided by 7? :: 4 | 5 | 1 | *6 :: 7 × 142 = 994 and 1,000 − 994 = 6.
 
 @ cs-arith | CSAT | Profit, interest, work, speed, area | Formulas and solved questions
 # Profit and loss
@@ -96,6 +106,16 @@ Solved: 10 people shake hands once each: 45.
 ? A boat goes 12 km/h down and 8 km/h up. Speed of the stream: :: 1 km/h | *2 km/h | 4 km/h | 10 km/h :: (12 − 8)/2 = 2.
 ? A field is 60 m by 40 m. A path 2 m wide runs inside along the border. Area of the path: :: 200 sq m | 368 sq m | *384 sq m | 400 sq m :: 2400 − 56 × 36 = 2400 − 2016 = 384.
 ? How many teams of 2 can be made from 8 players? :: 16 | *28 | 56 | 64 :: 8 × 7 ÷ 2 = 28.
+? By selling a chair for ₹540 a man loses 10%. The cost price was: :: *₹600 | ₹594 | ₹486 | ₹550 :: 540 ÷ 0.9 = 600.
+? A sum doubles in 8 years at simple interest. The rate per year is: :: *12.5% | 8% | 10% | 16% :: Interest equals the sum, so 100 ÷ 8.
+? Compound interest on ₹1,000 at 10% for 2 years is: :: ₹220 | ₹200 | *₹210 | ₹110 :: 1,000 × 1.1 × 1.1 − 1,000.
+? A and B finish a work in 12 days. A alone takes 20 days. B alone takes: :: 32 days | 16 days | *30 days | 24 days :: 1/12 − 1/20 = 1/30.
+? A car goes 150 km in 2.5 hours. Its speed is: :: 65 km/h | 50 km/h | *60 km/h | 75 km/h :: 150 ÷ 2.5.
+? A speed of 72 km/h is the same as: :: *20 m/s | 25 m/s | 18 m/s | 36 m/s :: 72 × 5 ÷ 18.
+? The area of a circle of radius 7 cm (π = 22/7) is: :: *154 sq cm | 44 sq cm | 49 sq cm | 308 sq cm :: 22/7 × 49.
+? A discount of 20% on ₹1,250 gives a price of: :: ₹950 | *₹1,000 | ₹1,050 | ₹1,230 :: 1,250 × 0.8.
+? A 100 m train at 36 km/h crosses a pole in: :: 12 seconds | 8 seconds | 36 seconds | *10 seconds :: 36 km/h = 10 m/s.
+? The volume of a cube of side 5 cm is: :: *125 cubic cm | 75 cubic cm | 25 cubic cm | 150 cubic cm :: 5 × 5 × 5.
 
 @ cs-reason | CSAT | Reasoning | Series, codes, direction, blood relation, syllogism, seating
 # Types and methods
@@ -131,6 +151,16 @@ Syllogism: All cats are animals. Some animals are black. Does "some cats are bla
 ? All roses are flowers. All flowers are plants.\nI. All roses are plants. II. All plants are roses. :: *Only I follows | Only II follows | Both follow | Neither follows :: The reverse is not true.
 ? If 15 August 2026 is a Saturday, 15 August 2027 is a: :: Saturday | *Sunday | Monday | Friday :: No leap day falls between. One odd day.
 ? Five friends sit in a row. B is between A and C. D is at the right end. E is next to D. A is at the left end. Who is in the middle? :: A | B | *C | E :: Order: A B C E D.
+? Find the next number: 2, 6, 12, 20, 30, ? :: *42 | 36 | 44 | 40 :: The gaps are 4, 6, 8, 10, 12.
+? Find the next number: 1, 1, 2, 3, 5, 8, ? :: 12 | 11 | *13 | 15 :: Each is the sum of the last two.
+? If CAT is written as DBU, then DOG is: :: FQI | EPG | *EPH | CNF :: Each letter moves one step ahead.
+? Ravi walks 3 km north, turns right and walks 4 km. How far is he from the start? :: *5 km | 1 km | 7 km | 12 km :: Use 3-4-5.
+? Pointing to a man, Simran says, "He is the only son of my father's father." The man is her: :: Brother | Uncle | *Father | Grandfather :: The only son of her grandfather is her father.
+? In a row Aman is 7th from the left and 12th from the right. The row has: :: 17 students | 19 students | *18 students | 20 students :: 7 + 12 − 1.
+? Odd one out: :: *Potato | Guava | Apple | Mango :: The others are fruits.
+? If 1 January 2027 is Friday, 1 January 2028 will be: :: Sunday | *Saturday | Thursday | Friday :: 2027 has 365 days, one odd day.
+? Doctor is to hospital as teacher is to: :: Lesson | Book | Student | *School :: It is the place of work.
+? All roses are flowers. Some flowers are red. Which one must be true? :: All flowers are roses | All roses are red | Some roses are red | *Some flowers are roses :: We cannot say that any rose is red.
 
 @ cs-di | CSAT | Data interpretation | Tables, bar, pie, line, with solutions
 # How to do it
@@ -180,3 +210,12 @@ Steps: find the problem → facts → options → choose → act → review. Cho
 ? In a meeting two members argue angrily. As chair you should: :: Shout at both | Support your friend | *Calm them, let each speak in turn and return to the topic | End the meeting for ever :: Fair and useful.
 ? A message is not understood because of a noisy road. This block is called: :: Feedback | *Noise | Channel | Encoding :: Any disturbance is noise.
 ? News that moves by gossip in an office is: :: Downward | Upward | *Grapevine | Formal :: It is fast but often wrong.
+? Choose the best way to give bad news to a villager: :: Use hard legal words | *Speak kindly, in simple words, and tell the next step | Hide it | Send it by a clerk :: Clear and kind talk builds trust.
+? Which is a non-verbal sign? :: *Eye contact | A phone message | A letter | A speech :: It is a part of body language.
+? The main barrier when an officer uses only English in a village is a: :: Noise barrier | Physical barrier | *Language barrier | Time barrier :: Use the people's own language.
+? Active listening means: :: Talking more | Agreeing with all | Writing during talk only | *Giving full attention and checking what was meant :: Ask short questions to be sure.
+? Feedback in communication is: :: *The reply of the receiver | The first message | The noise | The medium :: It tells whether the message was understood.
+? A decision taken with the views of the team is: :: Random | *Participative | Forced | Autocratic :: It takes time but people own it.
+? In reading a passage, the "central idea" is: :: *What the whole passage is mainly about | An example in it | The longest line | The last word :: Check it against every paragraph.
+? An "assumption" of the author is something: :: Written in the title | Proved in the passage | Against the passage | *Taken as true but not stated :: The argument falls if it is false.
+

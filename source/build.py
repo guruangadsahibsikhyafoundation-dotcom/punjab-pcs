@@ -1,5 +1,5 @@
 import json,re,glob,hashlib,sys,random
-order=['00exam','01polity','02history','03punjab','04geo','05econ','06envsci','07irsoc','08csat','09mains']
+order=['00exam','01polity','02history','03punjab','04geo','05econ','06envsci','07irsoc','10gk','08csat','09mains']
 ch=[];err=[]
 for f in order:
     for ln,l in enumerate(open(f+'.txt',encoding='utf8'),1):

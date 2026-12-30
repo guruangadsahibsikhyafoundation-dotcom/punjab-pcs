@@ -40,7 +40,17 @@ Janamsakhis (Bala, Puratan, Miharban, Mani Singh), Vars of Bhai Gurdas, Bachitta
 ? What was the Vedic name for the land of seven rivers? :: *Sapta Sindhu | Aryavarta | Brahmavarta | Bharatvarsha :: The name is in the Rigveda.
 ? Takshashila was a famous centre of: :: *Learning | Shipbuilding | Silk making | Coin minting :: It is in present-day Pakistan.
 ? Which Mughal emperor was crowned in Punjab? :: *Akbar | Humayun | Jahangir | Aurangzeb :: At Kalanaur in 1556.
+? The Greek name of the Sutlej was: :: Hyphasis | Hydaspes | *Zaradros | Acesines :: Also written Hesidros. Hyphasis was the Beas.
+? The Greek name of the Chenab was: :: Hydaspes | Hyphasis | *Acesines | Hydraotes :: Hydraotes was the Ravi.
+? Ropar was dug after 1947 by: :: *Y. D. Sharma | R. D. Banerji | John Marshall | Daya Ram Sahni :: It was an early big Harappan dig in free India.
+? Which old text calls this land Panchanada? :: Rajatarangini only | Arthashastra | *Mahabharata | Indica :: Pancha means five and nada means river.
+? Baba Farid's verses were written in: :: Persian | *Early Punjabi | Arabic | Sanskrit :: He is seen as the first poet of Punjabi.
+? Baba Farid's centre was at: :: Multan | *Pakpattan | Lahore | Ajmer :: It was then called Ajodhan.
+? Anandpal, who fought Mahmud of Ghazni, was of the: :: Gupta dynasty | *Hindu Shahi dynasty | Pala dynasty | Chauhan dynasty :: Jaipal was his father.
+? Lahore was the capital of Punjab under the: :: Guptas | *Ghaznavids and Mughals' governors | Marathas | Cholas :: It stayed so under Maharaja Ranjit Singh.
+? Dholbaha, a site with old stone images, is in: :: Mansa | *Hoshiarpur | Bathinda | Patiala :: It is in the Shivalik foothills.
 % How did geography shape the history of Punjab? (150 words) :: Gateway: passes in the north-west brought Persians, Greeks, Kushanas, Hunas, Turks, Mughals, Afghans. ;; Rivers and doabs: rich land, trade towns, battle lines. ;; Shivalik hills: shelter for the Gurus and Banda Singh Bahadur. ;; Forests and Malwa: safe homes for Khalsa bands. ;; Results: brave farming society, mixed culture, faiths of equality. ;; Conclusion: frontier life made Punjab both a battlefield and a meeting place.
+% Why is Punjab called the gateway and the shield of India? (150 words) :: Place: passes of the north-west open here. ;; Comers: Aryans, Greeks, Kushanas, Hunas, Turks, Mughals. ;; Results: many wars and mixed culture. ;; Learning: Taxila; Rigveda land. ;; People: brave, open, hard-working. ;; Conclusion: it took the blows and joined the cultures.
 
 @ pb-gurus | Punjab | The ten Sikh Gurus | Life, work, towns, martyrdom
 # All ten Guru Sahiban
@@ -88,7 +98,21 @@ Akal Takht (Amritsar), Keshgarh Sahib (Anandpur), Damdama Sahib (Talwandi Sabo),
 ? Guru Tegh Bahadur Ji was martyred in 1675 at: :: *Delhi | Lahore | Sirhind | Amritsar :: Gurdwara Sis Ganj Sahib marks the place.
 ? Miri and Piri were adopted by: :: *Guru Hargobind Ji | Guru Arjan Dev Ji | Guru Har Rai Ji | Guru Gobind Singh Ji :: Two swords for worldly and spiritual power.
 ? Which Guru Sahib compiled the Adi Granth? :: *Guru Arjan Dev Ji | Guru Angad Dev Ji | Guru Ram Das Ji | Guru Tegh Bahadur Ji :: It was completed in 1604.
+? Guru Angad Dev Ji's centre was at: :: Tarn Taran | Kiratpur | *Khadur Sahib | Goindwal :: He was Guru from 1539 to 1552.
+? Guru Angad Dev Ji's earlier name was: :: Bhai Jetha | *Bhai Lehna | Bhai Gurdas | Bhai Buddha :: Bhai Jetha became Guru Ram Das Ji.
+? Guru Nanak Dev Ji settled in his last years at: :: Batala | Amritsar | *Kartarpur | Sultanpur Lodhi :: He worked on the land there.
+? The four long journeys of Guru Nanak Dev Ji are called: :: Masands | *Udasis | Misls | Manjis :: Bhai Mardana went with him.
+? The baoli with 84 steps is at: :: Tarn Taran | *Goindwal Sahib | Kiratpur Sahib | Khadur Sahib :: Built by Guru Amar Das Ji.
+? Guru Arjan Dev Ji was martyred in 1606 at: :: Amritsar | Delhi | *Lahore | Sirhind :: In the time of Jahangir.
+? Which Guru Sahib is called Bala Pritam, the child Guru? :: Guru Hargobind Ji | Guru Har Rai Ji | Guru Tegh Bahadur Ji | *Guru Har Krishan Ji :: Bangla Sahib in Delhi is linked with him.
+? Anandpur Sahib was founded by: :: Guru Har Rai Ji | Guru Hargobind Ji | *Guru Tegh Bahadur Ji | Guru Gobind Singh Ji :: It was first called Chak Nanki.
+? The younger Sahibzadas were martyred at: :: *Sirhind | Chamkaur | Muktsar | Machhiwara :: The elder ones died at Chamkaur.
+? The Battle of Muktsar was fought in: :: *1705 | 1688 | 1710 | 1699 :: The Chali Mukte died there. Some books give December 1704 or May 1705.
+? Guruship was given to Sri Guru Granth Sahib at: :: *Nanded | Talwandi Sabo | Patna | Amritsar :: In 1708.
+? Sukhmani Sahib was composed by: :: Guru Tegh Bahadur Ji | Guru Ram Das Ji | Guru Nanak Dev Ji | *Guru Arjan Dev Ji :: Japji Sahib is by Guru Nanak Dev Ji.
+? The foundation stone of Harmandir Sahib was, by Sikh tradition, laid by: :: Akbar | *Mian Mir | Baba Buddha Ji | Bhai Gurdas :: He was a Sufi saint of Lahore.
 % "The Khalsa of 1699 was the fulfilment of a mission begun by Guru Nanak Dev Ji." Discuss. (250 words) :: Base: one God, equality, honest work, sharing. ;; Institutions: sangat, pangat, langar, Gurmukhi, manji, masand, Adi Granth, Harmandir Sahib. ;; Turning point: martyrdom of 1606; Miri-Piri; martyrdom of 1675. ;; 1699: amrit, common names Singh and Kaur, five Ks, Panj Piare; Guru takes amrit from the Five; masands ended. ;; Meaning: equality, courage, collective authority (Guru Panth). ;; Conclusion: the outer form was new; the inner values were continuous.
+% Explain the social message of Guru Nanak Dev Ji for today. (250 words) :: One God, all equal. ;; Kirat karo, naam japo, vand chhako. ;; Women: "So kyo manda akhiye". ;; Nature: "Pavan Guru, Pani Pita". ;; Institutions: sangat, pangat, Kartarpur farm life. ;; Today: drugs, waste, inequality, hate. ;; Conclusion: honest work, sharing and care.
 
 @ pb-banda-misls | Punjab | Banda Singh Bahadur and the Misls | 1708–1799
 # Banda Singh Bahadur (1670–1716)
@@ -134,7 +158,19 @@ Akal Takht (Amritsar), Keshgarh Sahib (Anandpur), Damdama Sahib (Talwandi Sabo),
 ? Banda Singh Bahadur's earlier name was: :: *Madho Das | Ram Das | Banda Das | Mohan Das :: He met Guru Gobind Singh Ji at Nanded. As a child he was called Lachhman Dev.
 ? Banda Singh Bahadur was executed in 1716 at: :: *Delhi | Lahore | Gurdas Nangal | Sirhind :: He was captured at Gurdas Nangal in 1715.
 ? The number of Sikh Misls was: :: *12 | 5 | 8 | 22 :: Such as Sukerchakia, Bhangi, Ahluwalia and Ramgarhia.
+? Banda Singh Bahadur's capital was at: :: Amritsar | *Lohgarh | Sirhind | Gurdaspur :: It is near Sadhaura.
+? Banda Singh Bahadur gave land to: :: The Mughal officers | *The tillers | The temples | The zamindars :: It was an early land reform in Punjab.
+? Coins of Banda Singh Bahadur were in the name of: :: The Mughal emperor | Himself | *The Gurus | His son :: His seal also carried their names.
+? Wazir Khan, ruler of Sirhind, was killed in: :: Chamkaur | Muktsar | *Chappar Chiri | Sadhaura :: In May 1710.
+? The Dal Khalsa was formed in: :: 1762 | 1716 | 1799 | *1748 :: At Amritsar.
+? The Chhota Ghallughara (small holocaust) was in: :: *1746 | 1762 | 1739 | 1716 :: At Kahnuwan near Gurdaspur.
+? Nawab Kapur Singh led the: :: Marathas | Afghans | Rajputs | *Sikhs before Jassa Singh Ahluwalia :: He formed the Buddha Dal and the Taruna Dal.
+? Sarbat Khalsa was: :: A tax | A fort | An army rank | *A general meeting of the Sikhs :: Its decision was called a Gurmata.
+? Jassa Singh Ramgarhia was the leader of the: :: Kanhaiya Misl | Bhangi Misl | Phulkian group | *Ramgarhia Misl :: The name comes from the Ram Rauni fort.
+? The Phulkian States were Patiala, Nabha and: :: Kapurthala | *Jind | Faridkot | Malerkotla :: They came from Baba Phul.
+? The Zamzama gun is linked with the: :: Dallewalia Misl | *Bhangi Misl | Nishanwalia Misl | Ahluwalia Misl :: It is also called Bhangian di Top.
 % Assess Banda Singh Bahadur as a social and political reformer. (150 words) :: First Sikh rule, 1710; coin and seal in the Gurus' names. ;; Land to tillers; lower castes made officers. ;; Broke the fear of Mughal power. ;; Limits: short rule, no steady administration, internal split. ;; Conclusion: his land reform shaped the peasant character of Punjab.
+% Assess Banda Singh Bahadur as a leader and a reformer. (150 words) :: Start: sent by Guru Gobind Singh Ji in 1708. ;; War: Samana, Sirhind 1710. ;; Rule: Lohgarh, coin and seal in the Gurus' name. ;; Reform: land to tillers. ;; End: Gurdas Nangal, Delhi 1716. ;; Conclusion: short rule, long effect on the Misls.
 
 @ pb-ranjit | Punjab | Maharaja Ranjit Singh and the Anglo-Sikh wars | 1799–1849
 # Life and conquests
@@ -189,7 +225,20 @@ Board of Administration (1849–53): Henry Lawrence, John Lawrence, Mansel. Dule
 ? Hari Singh Nalwa died in 1837 at: :: *Jamrud | Multan | Attock | Peshawar :: He was a great general of the Khalsa army.
 ? The last Sikh ruler of Punjab was: :: *Maharaja Duleep Singh | Maharaja Sher Singh | Maharaja Kharak Singh | Nau Nihal Singh :: Punjab was annexed in his time, in 1849.
 ? The First Anglo-Sikh War ended with the Treaty of: :: *Lahore | Amritsar 1809 | Bhairowal | Salbai :: In March 1846.
+? Maharaja Ranjit Singh was born in 1780 at: :: Lahore | *Gujranwala | Sialkot | Amritsar :: His father was Mahan Singh.
+? Who helped Ranjit Singh take Lahore? :: *Sada Kaur | Chand Kaur | Rani Jindan | Rani Sahib Kaur :: She led the Kanhaiya Misl and was his mother-in-law.
+? Multan was won in: :: 1799 | *1818 | 1809 | 1834 :: Kashmir was won in 1819.
+? Peshawar was added to the empire in: :: 1818 | 1845 | *1834 | 1809 :: By Hari Singh Nalwa.
+? The Koh-i-Noor was got from: :: Zaman Shah | *Shah Shuja | Nadir Shah | Dost Muhammad :: In 1813.
+? The French-style trained army was called: :: *Fauj-i-Khas | Jagirdari Fauj | Fauj-i-Be-Qawaid | Dal Khalsa :: Trained by Ventura and Allard.
+? The court of Ranjit Singh was called: :: Gurmata | Diwan-i-Khas | Dar-ul-Islam | *Sarkar-i-Khalsa :: He did not call himself king on coins.
+? Who was his finance minister? :: Dhian Singh | Misr Beli Ram | Fakir Azizuddin | *Diwan Dina Nath :: Bhawani Das did the work before him.
+? Ladakh was won for the Sikh State by: :: *Zorawar Singh | Hari Singh Nalwa | Diwan Mohkam Chand | Gulab Singh in person :: In the 1830s, under Gulab Singh of Jammu.
+? The Battle of Chillianwala was in the: :: Afghan War | *Second Anglo-Sikh War | Revolt of 1857 | First Anglo-Sikh War :: In January 1849.
+? The last battle of the Second Anglo-Sikh War was at: :: Multan | *Gujrat | Ramnagar | Aliwal :: In February 1849. It is called the battle of guns.
+? Maharani Jindan was the mother of: :: Nau Nihal Singh | Maharaja Sher Singh | Kharak Singh | *Maharaja Duleep Singh :: The British sent her out of Punjab.
 % "Ranjit Singh's rule was secular and efficient but too dependent on one man." Examine. (250 words) :: Secular: ministers of all faiths; grants to temples, mosques, gurdwaras; no forced change of faith. ;; Efficient: modern army, steady revenue, trade, village freedom. ;; Dependent: no council, no plan for heirs, Dogra power, army without pay after 1839. ;; British side: careful encirclement — 1809, 1831, Ferozepur base 1835. ;; Result: State fell in ten years. ;; Conclusion: great as a builder, weaker as an institution-maker.
+% Why did the empire of Maharaja Ranjit Singh fall within ten years of his death? (250 words) :: Strength till 1839: strong ruler, modern army, many faiths in service. ;; After: weak heirs, court murders, Dogra and Sandhanwalia groups. ;; Army panchayats beyond control. ;; British plans and spies; Lal Singh and Tej Singh. ;; Wars of 1845–46 and 1848–49. ;; Conclusion: too much hung on one man.
 
 @ pb-british | Punjab | Movements in British Punjab | Kuka to the Unionists, 1849–1947
 # Movements in time order
@@ -233,7 +282,20 @@ Board of Administration (1849–53): Henry Lawrence, John Lawrence, Mansel. Dule
 ? Kartar Singh Sarabha was hanged in: :: *1915 | 1907 | 1919 | 1931 :: He was 19 years old.
 ? The Sikh Gurdwaras Act was passed in: :: *1925 | 1920 | 1919 | 1935 :: It gave the SGPC a legal basis.
 ? The Guru ka Bagh morcha was in: :: *1922 | 1919 | 1925 | 1930 :: Near Amritsar.
+? The Board of Administration of Punjab (1849) was headed by: :: Lord Dalhousie | Robert Montgomery | Charles Napier | *Henry Lawrence :: John Lawrence was also a member.
+? The Namdharis blown from cannons in 1872 were at: :: Amritsar | Patiala | *Malerkotla | Ludhiana :: Baba Ram Singh was sent to Rangoon.
+? Khalsa College at Amritsar was set up in: :: *1892 | 1873 | 1920 | 1905 :: As a result of the Singh Sabha work.
+? The Anand Marriage Act was passed in: :: *1909 | 1919 | 1873 | 1925 :: It gave legal status to the Sikh marriage rite.
+? Who were sent to Mandalay in 1907? :: Bhagat Singh and Sukhdev | Kitchlew and Satyapal | *Lala Lajpat Rai and Ajit Singh | Sohan Singh Bhakna and Har Dayal :: For the farmers' movement.
+? The first president of the Ghadar Party was: :: Kartar Singh Sarabha | Bhai Parmanand | *Sohan Singh Bhakna | Lala Har Dayal :: Har Dayal was the general secretary.
+? The Komagata Maru was sent back from: :: San Francisco | London | *Vancouver | Hong Kong :: In 1914. Police fired on the passengers at Budge Budge.
+? The Nankana Sahib tragedy was in: :: 1925 | 1919 | *1921 | 1922 :: Bhai Lachhman Singh and others were killed.
+? The Shiromani Akali Dal was formed in: :: 1909 | 1925 | 1947 | *1920 :: In December.
+? The keys morcha of 1921–22 was about the: :: Railway stores | Jail gates | *Keys of the Darbar Sahib treasury | Keys of Lahore Fort :: Gandhi called it the first decisive battle won.
+? The Babbar Akalis were active in the: :: Kandi of Ropar | Majha hills | Malwa desert | *Doaba :: In the early 1920s. Kishan Singh Gargajj was a leader.
+? The Naujawan Bharat Sabha was founded in 1926 by: :: Lala Lajpat Rai | Kartar Singh Sarabha | *Bhagat Singh | Udham Singh :: At Lahore.
 % The Gurdwara Reform Movement was religious in form but national in effect. Discuss. (250 words) :: Religious aim: free shrines from corrupt mahants backed by the State. ;; Method: strict non-violence at Guru ka Bagh; C. F. Andrews's witness. ;; National effect: mass courage, rural entry, link with Non-Cooperation; keys morcha hailed as a first decisive battle won. ;; Results: SGPC, 1925 Act, elected body with women voters early. ;; Costs: about 400 deaths and thousands jailed (figures differ). ;; Limits: some community separateness later. ;; Conclusion: it trained Punjab in peaceful mass protest.
+% Discuss the importance of the Gurdwara Reform Movement, 1920–25. (250 words) :: Problem: mahants misused gurdwaras. ;; Bodies: SGPC and Akali Dal in 1920. ;; Morchas: Nankana Sahib, keys, Guru ka Bagh, Jaito. ;; Way: peaceful, praised by Gandhi. ;; Result: Act of 1925, elected management, vote to women. ;; Link with the freedom struggle. ;; Conclusion: reform by discipline.
 
 @ pb-after47 | Punjab | Partition and Punjab after 1947 | PEPSU, Punjabi Suba, 1966, later events
 # Partition
@@ -281,7 +343,17 @@ Gopi Chand Bhargava (first), Bhim Sen Sachar, Partap Singh Kairon, Giani Zail Si
 ? PEPSU was formed in: :: *1948 | 1947 | 1950 | 1956 :: Its full name was Patiala and East Punjab States Union.
 ? The boundary of 1947 was drawn by: :: *Cyril Radcliffe | Lord Mountbatten | Clement Attlee | Lord Wavell :: The award was published on 17 August 1947.
 ? Chandigarh was planned by: :: *Le Corbusier | Edwin Lutyens | Herbert Baker | Charles Correa :: He was a Swiss-French architect.
+? The first capital of Indian Punjab after Partition was: :: Jalandhar | Chandigarh | *Shimla | Amritsar :: Chandigarh took over in 1953.
+? The Punjabi Suba movement was led by: :: Bhim Sen Sachar | Partap Singh Kairon | Lachhman Singh Gill | *Master Tara Singh and Sant Fateh Singh :: It asked for a Punjabi-speaking State.
+? Who was Prime Minister when the Punjabi Suba was accepted in 1966? :: Jawaharlal Nehru | Lal Bahadur Shastri | Morarji Desai | *Indira Gandhi :: The Act was passed in September 1966.
+? Which Commission drew the border of Punjab and Haryana in 1966? :: *Shah Commission | Eradi Tribunal | Fazl Ali Commission | Sarkaria Commission :: Justice J. C. Shah.
+? The Anandpur Sahib Resolution was passed in: :: 1966 | *1973 | 1978 | 1985 :: It asked for more powers to the States.
+? The Rajiv–Longowal Accord was signed on: :: *24 July 1985 | 1 November 1966 | 31 October 1984 | 6 June 1984 :: Between Rajiv Gandhi and Sant Harchand Singh Longowal.
+? Which tribunal was set up for Ravi–Beas waters in 1986? :: Krishna Tribunal | *Eradi Tribunal | Narmada Tribunal | Bachawat Tribunal :: Named after Justice V. Balakrishna Eradi.
+? Official Punjabi in Gurmukhi script was made law by the Act of: :: 1956 | 1985 | 1947 | *1967 :: The Punjab Official Language Act.
+? Who was Chief Minister when the Green Revolution base and big projects grew, 1956–64? :: *Partap Singh Kairon | Gurnam Singh | Giani Zail Singh | Darbara Singh :: He backed consolidation of land and the farm university.
 % How did Punjab rebuild itself after Partition? (150 words) :: Loss: canal colonies, Lahore, lives. ;; State action: quick land allotment, graded cuts, loans, tube wells, new towns, Chandigarh (Le Corbusier). ;; People: skill, hard work, small industry at Ludhiana, Jalandhar, Batala. ;; Institutions: PAU 1962, Bhakra 1963. ;; Effect: base of the Green Revolution. ;; Conclusion: a rare case of refugees turning loss into growth.
+% Discuss the effects of the 1966 reorganisation of Punjab. (250 words) :: Path: PEPSU, regional formula, Punjabi Suba movement. ;; Act of 1966: Punjab, Haryana, hill areas to Himachal. ;; Gains: Punjabi as State language. ;; Left open: Chandigarh, river water, Punjabi-speaking areas. ;; Economy: Green Revolution State. ;; Conclusion: half answers kept old wounds open.
 
 @ pb-culture | Punjab | Punjabi society, culture and literature | Folk dance, fairs, crafts, writers
 # Folk dances
@@ -329,7 +401,20 @@ Ganda Singh, Fauja Singh (runner), Milkha Singh, Balbir Singh Senior, Amrita She
 ? The Maghi fair is held at: :: *Muktsar | Batala | Jarag | Kapurthala :: In memory of the Chali Mukte, the 40 Liberated Ones.
 ? Phulkari is: :: *Embroidery on cloth | A folk song | Clay work | A martial art :: The word means flower work.
 ? "Luna" is a verse play by: :: *Shiv Kumar Batalvi | Pash | Surjit Patar | Mohan Singh :: He won the Sahitya Akademi Award for it in 1967.
+? Bhangra was first a dance of: :: War | *Harvest and Baisakhi | Rain only | Marriage of kings :: It is linked with the Majha and Sialkot area.
+? Giddha is a dance of: :: Priests | Children only | Soldiers | *Women :: Boliyan are sung with it.
+? Heer Ranjha's best-known version is by: :: Shah Hussain | Bulleh Shah | Hashim Shah | *Waris Shah :: In 1766.
+? Mirza Sahiban was written by: :: Qadir Yar | Damodar | Waris Shah | *Peelu :: In the time of Akbar or Jahangir.
+? Sassi Punnun is best known by: :: Fazal Shah | *Hashim Shah | Peelu | Bulleh Shah :: Fazal Shah is known for Sohni Mahiwal.
+? Bulleh Shah was a: :: Court painter | *Sufi poet | Mughal general | Sikh scholar :: He wrote kafis. His teacher was Shah Inayat.
+? The Punjabi University is at: :: Jalandhar | Amritsar | *Patiala | Bathinda :: Guru Nanak Dev University is at Amritsar.
+? Kila Raipur is famous for: :: Pottery | Phulkari | *Rural Olympics | Cattle dairy :: Near Ludhiana, since 1933.
+? Gurdial Singh wrote: :: Pinjar | Sundari | *Marhi Da Deeva | Luna :: He got the Jnanpith Award in 1999.
+? The first Punjabi newspaper centre, "Akhbar Sri Darbar Sahib", came from: :: Patiala | Ludhiana | *Amritsar | Lahore :: In 1867.
+? The Sikh martial art is: :: Silambam | Thang-ta | *Gatka | Kalaripayattu :: It uses sticks and swords.
+? Teeyan is a festival of: :: Farmers in April | Sikh soldiers in March | *Women in the month of Sawan | Traders in October :: Swings and giddha are a part of it.
 % How did Partition shape Punjabi literature? (150 words) :: Amrita Pritam's call to Waris Shah; her novel Pinjar. ;; Nanak Singh, Kartar Singh Duggal, Kulwant Singh Virk. ;; Themes: loss, women's pain, shared past, hope. ;; Across the border: common memory. ;; Conclusion: literature became the people's history of 1947.
+% "Punjabi language is safe only if it is used in science and jobs." Discuss. (150 words) :: State: language law of 1967, Gurmukhi and Shahmukhi. ;; Strength: songs, films, world-wide Punjabis. ;; Weakness: English schools, few science books. ;; Steps: digital tools, court and office use, good school books, translation. ;; Families must speak it. ;; Conclusion: love and livelihood together.
 
 @ pb-geo | Punjab | Geography of Punjab | Location, regions, rivers, soil, wildlife
 # Location
@@ -373,7 +458,18 @@ State bird: baaz (northern goshawk). State animal: blackbuck. State aquatic anim
 ? The state tree of Punjab is: :: *Shisham (Tahli) | Neem | Kikar | Banyan :: The state animal is the blackbuck.
 ? The land between the Beas and the Ravi is called: :: *Bari Doab | Bist Doab | Rachna Doab | Chaj Doab :: The Majha region is here.
 ? Which region of Punjab lies south of the Sutlej? :: *Malwa | Majha | Doaba | Puadh only :: It is the largest region.
+? The area of Punjab is about: :: 1,00,000 sq km | 44,212 sq km | *50,362 sq km | 75,000 sq km :: It is about 1.5% of India.
+? Punjab has a border with which country? :: *Pakistan | China | Nepal | Bangladesh :: The border is about 553 km long.
+? Which State lies to the north-east of Punjab? :: *Himachal Pradesh | Uttarakhand | Haryana | Rajasthan :: Jammu and Kashmir is to the north.
+? The Ghaggar is a: :: Canal | Lake | Snow-fed river | *Seasonal river :: It rises in the Shivaliks.
+? The Ranjit Sagar Dam is on the: :: Beas | Sutlej | *Ravi | Ghaggar :: It is also called Thein Dam.
+? The reservoir of the Pong Dam is on the: :: Ravi | Chenab | *Beas | Sutlej :: It is called Maharana Pratap Sagar, in Himachal.
+? The dry belt at the foot of the Shivaliks is called: :: Bet | Khadar | Doab | *Kandi :: Bet is the low land near a river.
+? Which part of Punjab gets the least rain? :: *South-west | Pathankot | Shivalik foothills | North-east :: Around Abohar, Fazilka and Bathinda.
+? The largest wetland of Punjab is: :: *Harike | Nangal | Ropar | Kanjli :: It spreads over Tarn Taran, Ferozepur and Kapurthala.
+? Waterlogging is a big problem in: :: The Kandi area | Mohali | Pathankot hills | *South-west Punjab :: Around Muktsar and Fazilka.
 % The Kandi area of Punjab needs its own plan. Discuss. (150 words) :: Area: foot of the Shivaliks; Pathankot, Hoshiarpur, SBS Nagar, Rupnagar, SAS Nagar. ;; Problems: soil loss, choes, deep water, small fields, wild animals, few jobs. ;; Strengths: fruit, bamboo, dairy, tourism, herbs. ;; Steps: check dams, watershed work, low-energy drip, agro-forestry, crop insurance for animal damage, road links. ;; Conclusion: treat it as a hill economy, not a wheat–paddy zone.
+% Floods and falling groundwater trouble Punjab together. Explain and suggest. (250 words) :: Paradox: floods in 2023 and 2025, yet deep tube wells. ;; Causes: heavy rain, silt, building in river beds; paddy and free power. ;; Effects: loss of crops, dry aquifers, poor water in Malwa. ;; Steps: clean drains, recharge wells, direct sowing, crop change, flood plain maps. ;; Conclusion: store the flood, save the well.
 
 @ pb-economy | Punjab | Economy of Punjab | Farming, water, industry, budget
 # Key figures (from the 2026–27 State Budget; check each year)
@@ -425,7 +521,17 @@ Mukh Mantri Sehat Yojana (cashless health cover); Mukh Mantri Mawan Dhian Satika
 ? Ludhiana is best known for: :: *Hosiery and bicycles | Sports goods | Rice shellers | Brass utensils :: Jalandhar is known for sports goods.
 ? Punjab Agricultural University is at: :: *Ludhiana | Patiala | Amritsar | Bathinda :: It was set up in 1962.
 ? Which two crops led the Green Revolution in Punjab? :: *Wheat and rice | Maize and cotton | Gram and mustard | Sugarcane and jute :: They still cover most of the farm land.
+? The Bhakra Dam is on the river: :: *Sutlej | Ravi | Yamuna | Beas :: It is a gravity dam about 226 m high.
+? Paddy cannot be planted before a set date in Punjab in order to: :: Reduce labour | Save seed | *Save groundwater | Increase rain :: Under the 2009 Act.
+? Jalandhar is famous for: :: *Sports goods | Cotton seed | Steel | Cycles :: Also for leather goods.
+? Batala is known for: :: Sugar only | Sports goods | *Foundry and machine tools | Carpets :: Amritsar is known for woollens and shawls.
+? The refinery in Punjab is at: :: Moga | Ropar | *Bathinda | Ludhiana :: The Guru Gobind Singh Refinery at Phulokhari.
+? Burning of paddy straw is mostly in: :: July–August | January | April–May | *October–November :: It adds to smog.
+? The body that runs the grain markets in Punjab is: :: SEBI | *Punjab Mandi Board | NABARD | CACP :: It was set up in 1961.
+? Central Institute of Post-Harvest Engineering (CIPHET) is at: :: Patiala | Mohali | *Ludhiana | Amritsar :: It works on storing and processing crops.
+? The machine that sows wheat without burning straw is: :: Baler only | Thresher | *Happy Seeder | Rotavator :: Developed with PAU.
 % Why has crop diversification failed in Punjab, and what can be done? (250 words) :: Why needed: water, soil, smoke, health, federal food stock. ;; Why it failed: sure buying at MSP only for wheat and paddy; free power; price risk in others; weak processing; arhtiya credit chain; land leased for cash rent. ;; Tried: Johl reports, maize push, direct-seeding cash help. ;; Steps: price assurance for 3–4 crops by area; pay farmers for water saved; food processing near farms; dairy; co-operatives and FPOs; basmati and vegetables for export; Centre to share cost. ;; Conclusion: farmers change when risk changes.
+% How can Punjab come out of the wheat–paddy cycle? (250 words) :: Why it began: MSP, sure buying, free power. ;; Cost: water, straw smoke, soil, low growth. ;; Choice: maize, pulses, cotton, basmati, vegetables, milk. ;; Needs: sure price, processing, cold chain, research at PAU. ;; Small farmers and tenants first. ;; Conclusion: change the market and the field will change.
 
 @ pb-society | Punjab | Society and governance of Punjab | Drugs, migration, gender, border
 # Social picture
@@ -455,4 +561,14 @@ Performance Grading Index and National Achievement Survey: Punjab near the top i
 ? OOAT clinics in Punjab deal with: :: Cancer | Tuberculosis | *Opioid addiction | Eye care :: They give buprenorphine-based care.
 ? The population of Punjab in the 2011 Census was about: :: *2.77 crore | 1.77 crore | 3.77 crore | 4.27 crore :: 2,77,43,338 people.
 ? The literacy rate of Punjab in 2011 was about: :: *76% | 66% | 86% | 94% :: 75.8%. The national rate was 74.0%.
+? The largest religious group in Punjab in 2011 was: :: Muslims | *Sikhs | Christians | Hindus :: About 57.7%.
+? The share of Scheduled Castes in Punjab in 2011 was about: :: 22% | *32% | 45% | 16% :: 31.9%, the highest among States.
+? The most populated district in 2011 was: :: Amritsar | *Ludhiana | Jalandhar | Patiala :: Barnala had the least at that time.
+? Which Punjab region sends the most people abroad by tradition? :: Puadh | *Doaba | Kandi | Malwa :: It is often called the NRI belt.
+? The Punjab law against cheating by travel agents came in: :: *2012 | 2020 | 2005 | 2000 :: Punjab Travel Professionals Regulation Act; changed in 2014.
+? Selection of a boy before birth is stopped by the: :: *PCPNDT Act 1994 | MTP Act 1971 | JJ Act 2015 | POCSO Act 2012 :: Sex selection is a crime.
+? The law against narcotic drugs in India is: :: COTPA 2003 | Arms Act 1959 | UAPA 1967 | *NDPS Act 1985 :: NDPS means Narcotic Drugs and Psychotropic Substances.
+? Punjab's Right to Service law was first passed in: :: 2020 | 2005 | 1999 | *2011 :: A new law on transparency replaced it in 2018.
 % "The drug problem of Punjab cannot be solved by police alone." Discuss. (250 words) :: Scale and forms: opioids, synthetic drugs, medical misuse. ;; Supply: border, drones, local network; Punjab–Centre–BSF work. ;; Demand: jobs, stress, status; low mental health care. ;; Police-only limits: small users jailed, stigma, relapse. ;; Balanced plan: NDPS use against big suppliers; OOAT with counselling; village defence committees; schools and sports; job skills; women's groups; data-based review. ;; Example: Iceland and Portugal models with local change. ;; Conclusion: treat the user, trap the trader, train the youth.
+% Why are so many young people leaving Punjab? What should be done? (250 words) :: Pull: income, relatives, colleges abroad. ;; Push: few good jobs, small farms, drugs, lack of trust. ;; Effects: money home, but loans, cheating, lonely parents, brain loss. ;; Steps: skill jobs, new industry, safe legal migration, action on agents. ;; Use of the diaspora. ;; Conclusion: going should be a choice, not an escape.
+

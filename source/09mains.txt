@@ -50,7 +50,16 @@ Translate meaning, not each word. ਉਹ ਸਕੂਲ ਜਾ ਰਿਹਾ ਹੈ
 ? He said, "I will come tomorrow." Indirect: :: He said that I will come tomorrow | He said that he will come tomorrow | *He said that he would come the next day | He told he would come tomorrow :: will → would; tomorrow → the next day.
 ? Pick the correct spelling. :: Accomodation | Acommodation | *Accommodation | Accommadation :: Two c, two m.
 ? The synonym of "diligent" is: :: Lazy | *Hard-working | Clever | Angry :: A diligent student studies daily.
+? Choose the correct sentence: :: *Neither of the boys was present. | Neither of the boys were present. | Neither boys was present. | Neither of the boy was present. :: Neither takes a singular verb.
+? Choose the correct word: She is good ___ mathematics. :: on | *at | in | with :: We say good at a subject.
+? The passive of "He wrote a letter" is: :: A letter has been wrote by him. | A letter is written by him. | *A letter was written by him. | A letter had written by him. :: Simple past becomes was or were with the third form.
+? The opposite of "ancient" is: :: Historic | Past | *Modern | Old :: Ancient means very old.
+? A person who loves his country is a: :: Atheist | Pessimist | *Patriot | Tyrant :: One word for many.
+? "To burn the midnight oil" means: :: To waste oil | To light a lamp | To cook | *To study or work late at night :: It is an idiom.
+? Choose the correct spelling: :: Acomodate | Acommodate | Accomodate | *Accommodate :: Two c's and two m's.
+? The plural of "crisis" is: :: Crisises | Crisis | Crisess | *Crises :: Like basis and bases.
 % Write a letter to the Editor of The Tribune about the problem of stray cattle on roads. (150 words) :: Open: Sender's address, date, "The Editor, The Tribune, Chandigarh". ;; Subject: Danger from stray cattle on roads. ;; Para 1: Through your paper I wish to draw attention to this growing danger. ;; Para 2: facts — accidents at night, crop loss, cruelty to animals; owners leave them after milk ends. ;; Para 3: ask — gaushalas with regular funds, ear tags, fine on owners, reflective belts, use of the cow cess with open accounts. ;; Close: I hope the authorities will act soon. Yours faithfully, name.
+% Write an outline for an essay: "Education is the best vaccine against drugs." (250 words) :: Opening: a village ground with needles and an empty school library. ;; Meaning: education gives choice, skill, courage. ;; Causes of drugs: no work, friends, sadness, easy supply. ;; What schools can do: sport, talk, early help, parents. ;; What the State must do: jobs, treatment, stop supply. ;; Counter view: education alone is not enough. ;; End: fill the mind before the market fills the vein.
 
 @ lang-punjabi | Language papers and Essay | ਪੰਜਾਬੀ ਪੇਪਰ | ਵਿਆਕਰਣ, ਮੁਹਾਵਰੇ, ਪੱਤਰ, ਸੰਖੇਪ, ਅਨੁਵਾਦ
 # ਵਰਨਮਾਲਾ
@@ -128,7 +137,15 @@ Translate meaning, not each word. ਉਹ ਸਕੂਲ ਜਾ ਰਿਹਾ ਹੈ
 ? "ਖ਼ੁਸ਼ੀ" ਕਿਸ ਕਿਸਮ ਦਾ ਨਾਂਵ ਹੈ? :: ਖ਼ਾਸ | ਆਮ | ਵਸਤੂਵਾਚਕ | *ਭਾਵਵਾਚਕ :: ਜੋ ਮਹਿਸੂਸ ਹੋਵੇ, ਦਿਸੇ ਨਾ।
 ? "ਉਸਤਤ" ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ: :: ਵਡਿਆਈ | *ਨਿੰਦਾ | ਪਿਆਰ | ਸੇਵਾ :: ਉਸਤਤ = ਵਡਿਆਈ।
 ? "ਰਾਜਪਾਲ" is the Punjabi for: :: President | *Governor | Mayor | Minister :: ਰਾਸ਼ਟਰਪਤੀ = President.
+? "ਅੱਖਾਂ ਦਾ ਤਾਰਾ" ਮੁਹਾਵਰੇ ਦਾ ਅਰਥ ਹੈ: :: ਤਾਰਾ ਵੇਖਣਾ | *ਬਹੁਤ ਪਿਆਰਾ | ਅੰਨ੍ਹਾ | ਦੁਸ਼ਮਣ :: ਜਿਵੇਂ: ਉਹ ਮਾਂ ਦੀਆਂ ਅੱਖਾਂ ਦਾ ਤਾਰਾ ਹੈ।
+? "ਦਿਨ" ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਹੈ: :: ਸਵੇਰ | ਸ਼ਾਮ | ਦੁਪਹਿਰ | *ਰਾਤ :: ਦਿਨ ਅਤੇ ਰਾਤ ਵਿਰੋਧੀ ਸ਼ਬਦ ਹਨ।
+? ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਗਾਂ-ਮਾਤਰਾਂ ਦੀ ਗਿਣਤੀ ਹੈ: :: ਬਾਰਾਂ | ਪੈਂਤੀ | ਤਿੰਨ | *ਦਸ :: ਮੁਕਤਾ, ਕੰਨਾ, ਸਿਹਾਰੀ, ਬਿਹਾਰੀ, ਔਂਕੜ, ਦੁਲੈਂਕੜ, ਲਾਂ, ਦੁਲਾਵਾਂ, ਹੋੜਾ ਅਤੇ ਕਨੌੜਾ।
+? "ਮੁੰਡਾ" ਦਾ ਇਸਤਰੀ ਲਿੰਗ ਹੈ: :: ਮੁੰਡੇ | ਬਾਲਕ | *ਕੁੜੀ | ਪੁੱਤਰ :: ਮੁੰਡਾ ਪੁਲਿੰਗ ਹੈ ਅਤੇ ਕੁੜੀ ਇਸਤਰੀ ਲਿੰਗ ਹੈ।
+? "ਕਿਤਾਬ" ਦਾ ਬਹੁਵਚਨ ਹੈ: :: *ਕਿਤਾਬਾਂ | ਕਿਤਾਬੀ | ਕਿਤਾਬ | ਕਿਤਾਬਚਾ :: ਇੱਕ ਕਿਤਾਬ, ਬਹੁਤ ਕਿਤਾਬਾਂ।
+? "ਅੰਮ੍ਰਿਤਸਰ" ਕਿਹੋ ਜਿਹਾ ਨਾਂਵ ਹੈ? :: ਆਮ ਨਾਂਵ | ਭਾਵਵਾਚਕ ਨਾਂਵ | ਇਕੱਠਵਾਚਕ ਨਾਂਵ | *ਖ਼ਾਸ ਨਾਂਵ :: ਕਿਸੇ ਖ਼ਾਸ ਥਾਂ ਦਾ ਨਾਮ ਖ਼ਾਸ ਨਾਂਵ ਹੁੰਦਾ ਹੈ।
+? "ਉਹ ਤੇਜ਼ ਦੌੜਦਾ ਹੈ" ਵਿੱਚ "ਤੇਜ਼" ਹੈ: :: ਸਬੰਧਕ | ਨਾਂਵ | *ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ | ਪੜਨਾਂਵ :: ਇਹ ਦੌੜਨ ਦਾ ਢੰਗ ਦੱਸਦਾ ਹੈ।
 % ਨਿਬੰਧ ਦੀ ਰੂਪ-ਰੇਖਾ: "ਪੰਜਾਬ ਵਿੱਚ ਪਾਣੀ ਦਾ ਸੰਕਟ" :: ਭੂਮਿਕਾ: "ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ" ਦੀ ਧਰਤੀ ਅੱਜ ਪਿਆਸੀ ਹੈ। ;; ਕਾਰਨ: ਕਣਕ-ਝੋਨਾ, ਟਿਊਬਵੈੱਲ, ਮੁਫ਼ਤ ਬਿਜਲੀ, ਗੰਦਾ ਪਾਣੀ, ਘੱਟ ਰੀਚਾਰਜ। ;; ਅਸਰ: ਡੂੰਘੇ ਬੋਰ, ਕਰਜ਼ਾ, ਬਿਮਾਰੀ। ;; ਹੱਲ: ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ, ਸਿੱਧੀ ਬਿਜਾਈ, ਛੱਪੜਾਂ ਦੀ ਸੰਭਾਲ, ਨਹਿਰੀ ਪਾਣੀ, ਸਾਂਝਾ ਹਿਸਾਬ। ;; ਸਿੱਟਾ: ਪਾਣੀ ਬਚਾਉਣਾ ਧਰਮ ਵੀ ਹੈ ਅਤੇ ਲੋੜ ਵੀ।
+% ਲੇਖ ਦਾ ਖਾਕਾ ਬਣਾਓ: "ਪਾਣੀ ਬਚਾਓ, ਪੰਜਾਬ ਬਚਾਓ" (250 ਸ਼ਬਦ) :: ਭੂਮਿਕਾ: ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ, "ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ"। ;; ਸਮੱਸਿਆ: ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਡੂੰਘਾ, ਦਰਿਆ ਗੰਦੇ। ;; ਕਾਰਨ: ਝੋਨਾ, ਮੁਫ਼ਤ ਬਿਜਲੀ, ਕਾਰਖ਼ਾਨੇ, ਘਰਾਂ ਦੀ ਬਰਬਾਦੀ। ;; ਅਸਰ: ਖੇਤੀ, ਸਿਹਤ, ਆਉਣ ਵਾਲੀ ਪੀੜ੍ਹੀ। ;; ਹੱਲ: ਫ਼ਸਲੀ ਬਦਲਾਅ, ਸਿੱਧੀ ਬਿਜਾਈ, ਮੀਂਹ ਦਾ ਪਾਣੀ ਸਾਂਭਣਾ, ਛੱਪੜ। ;; ਮਿਸਾਲ: ਸੰਤ ਬਲਬੀਰ ਸਿੰਘ ਸੀਚੇਵਾਲ ਅਤੇ ਕਾਲੀ ਵੇਈਂ। ;; ਸਿੱਟਾ: ਪਾਣੀ ਹੈ ਤਾਂ ਪੰਜਾਬ ਹੈ।
 
 @ essay | Language papers and Essay | Essay paper | Structure, themes, a full model essay
 # Marks and time
@@ -162,3 +179,5 @@ Gandhi's talisman; Ambedkar on social democracy; Guru Nanak Dev Ji on honest wor
 ? How much of an essay should be the opening? :: *About 10% | About 30% | Half | None :: Keep it short; the body carries marks.
 ? Which is best in the "other side" part? :: Insult the opposite view | Skip it | *State it fairly and answer it | Agree with all :: It shows balance.
 % Make an outline for: "A society is known by how it treats its women." :: Opening: Mai Bhago and a girl who still walks in fear. ;; History: "So kyo manda aakhiye" idea of Guru Nanak Dev Ji; reformers. ;; Now: education up, work and safety gaps, sex ratio, politics. ;; Economy: GDP gains when women work; unpaid work. ;; Law: Articles 14–16, 243D, 106th and 107th Amendments. ;; Other side: "culture" argument; answer. ;; Punjab: 50% panchayat seats. ;; Close: respect is not a favour; it is a measure.
+% Make an outline: "A small act of courage is greater than a big speech." (1,000 words) :: Opening: Bhagat Puran Singh carrying a sick child on his back. ;; Meaning: courage is daily, not only in war. ;; History: Rosa Parks, Udham Singh, Gaura Devi. ;; In office: an officer who says no to a wrong order. ;; In society: one family refusing dowry. ;; Other side: speeches also move people, as in 1942. ;; Balance: words light the lamp, acts carry it. ;; End: what small act will I do today?
+

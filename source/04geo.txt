@@ -46,7 +46,19 @@
 ? Granite is an example of: :: *Igneous rock | Sedimentary rock | Metamorphic rock | Organic rock :: It forms when magma cools slowly below the surface.
 ? The theory of continental drift was given by: :: *Alfred Wegener | Harry Hess | Arthur Holmes | W. M. Davis :: In 1912. The old super-continent was Pangaea.
 ? A V-shaped valley is made by a: :: *River | Glacier | Wind | Sea wave :: Glaciers make U-shaped valleys.
+? The Earth's middle layer is the: :: Core | Crust | *Mantle | Lithosphere :: It has most of the Earth's volume.
+? The boundary between crust and mantle is the: :: Conrad | Lehmann | Gutenberg | *Moho :: Gutenberg lies between mantle and core.
+? The planet nearest to the Sun is: :: Earth | Venus | Mars | *Mercury :: Venus is the hottest.
+? The Earth turns once on its axis in about: :: *24 hours | 12 hours | 365 days | 27 days :: It turns from west to east.
+? Lines that run from pole to pole are: :: *Longitudes | Contours | Isobars | Latitudes :: 1 degree is 4 minutes of time.
+? The Himalaya are: :: Block mountains | Old worn mountains | *Fold mountains | Volcanic mountains :: Made when the Indian and Eurasian plates met.
+? The "Ring of Fire" is around the: :: Arctic Ocean | Atlantic Ocean | *Pacific Ocean | Indian Ocean :: It has most of the active volcanoes.
+? Sand dunes shaped like a crescent are: :: *Barchans | Loess | Yardangs | Seifs :: Made by wind.
+? A river deposit in the shape of a triangle at the sea is a: :: Meander | Estuary | *Delta | Gorge :: The Ganga–Brahmaputra delta is the largest.
+? Caves with stalactites are found in: :: Granite areas | Basalt areas | Deserts only | *Limestone areas :: Water dissolves limestone.
+? An ox-bow lake is made by a: :: Glacier | Sea wave | Volcano | *Meandering river :: The river cuts off its own bend.
 % Why is north India at high risk of earthquakes? Suggest steps for Punjab. (150 words) :: Cause: Indian plate pushes the Eurasian plate about 5 cm a year. ;; Zones: much of Punjab lies in the higher-middle risk zones (check the current BIS map). ;; Risk: brick houses, soft alluvial soil, crowded cities. ;; Steps: building code, retrofit schools and hospitals, mock drills, mason training, mapping of soil. ;; Conclusion: earthquakes do not kill, weak buildings do.
+% Explain plate tectonics and the earthquake risk of north India. (150 words) :: Idea: moving plates on soft mantle. ;; Three edges: move apart, meet, slide. ;; India: Indian plate pushes under Eurasia, Himalaya rise. ;; Risk: Punjab in zones III and IV of the older map. ;; Steps: safe building code, drills, checks on schools. ;; Conclusion: buildings kill, not the quake.
 
 @ geo-climate | Geography | Atmosphere and climate | Layers, winds, rain, cyclones
 # Layers
@@ -93,7 +105,18 @@ A tropical, B dry, C warm temperate, D cold, E polar. Punjab: mostly BSh (semi-d
 ? Which gas is most in the air? :: *Nitrogen | Oxygen | Argon | Carbon dioxide :: About 78%.
 ? Air pressure is measured by a: :: *Barometer | Thermometer | Anemometer | Hygrometer :: An anemometer measures wind speed.
 ? Lines joining places of equal pressure are: :: *Isobars | Isotherms | Isohyets | Contours :: Isohyets join places of equal rainfall.
+? Rain with a pH below 5.6 is called: :: Relief rain | Frontal rain | *Acid rain | Cyclonic rain :: Sulphur dioxide and nitrogen oxides cause it.
+? Rain on the windward side of a mountain is: :: Frontal | *Orographic | Cyclonic | Convectional :: The dry side is called rain shadow.
+? The amount of heat that reaches the Earth from the Sun is: :: *Insolation | Albedo | Conduction | Radiation loss :: Albedo is the share sent back.
+? The hot dry wind of north India in summer is: :: Bora | Chinook | *Loo | Mistral :: Chinook blows in the Rockies.
+? Winds that blow from 30° towards the Equator are: :: Polar winds | Monsoon only | Westerlies | *Trade winds :: The region at 30° is called horse latitudes.
+? Temperature normally falls with height at about: :: 3 °C per 10 km | 1 °C per km | 10 °C per 100 m | *6.5 °C per km :: It is the normal lapse rate.
+? El Niño is warm water near the coast of: :: Australia's west | *Peru | India | Japan :: It often weakens the Indian monsoon.
+? A cyclone in the China Sea is called a: :: Hurricane | *Typhoon | Tornado | Willy-willy :: Hurricane is used in the Atlantic.
+? Relative humidity is measured with a: :: Barometer | *Hygrometer | Rain gauge | Wind vane :: It is shown in per cent.
+? Clouds that bring thunder and hail are: :: Stratus | Cirrocumulus | Cirrus | *Cumulonimbus :: They grow very tall.
 % How do western disturbances matter to Punjab? (150 words) :: What: storms from the Mediterranean, brought by the westerly jet. ;; Good: winter rain for wheat, snow for rivers. ;; Harm: hail, late rain near harvest, floods. ;; Change: shifts with warming. ;; Steps: weather advice to farmers, crop insurance, heat- and rain-safe seed. ;; Conclusion: Punjab's bread depends on a storm born far away.
+% How does climate change alter the Indian monsoon? (250 words) :: Normal: land–sea heat, ITCZ, jet stream. ;; Change: warm Arabian Sea, more very heavy rain days, long dry gaps. ;; El Niño and Indian Ocean Dipole. ;; Effects: flood and drought, crop loss, power need. ;; Steps: forecasts, drains, crop types, water stores. ;; Conclusion: same total, different rhythm.
 
 @ geo-ocean-world | Geography | Oceans and world regions | Currents, tides, continents, resources
 # Oceans
@@ -139,7 +162,19 @@ Radcliffe (India–Pakistan), McMahon (India–China), Durand (Pakistan–Afghan
 ? The Suez Canal joins the Mediterranean Sea with the: :: *Red Sea | Black Sea | Arabian Sea | Caspian Sea :: It opened in 1869.
 ? The largest hot desert is the: :: *Sahara | Kalahari | Thar | Gobi :: In north Africa.
 ? The largest continent is: :: *Asia | Africa | North America | Europe :: Australia is the smallest.
+? The largest ocean is the: :: *Pacific | Atlantic | Indian | Arctic :: It covers about one-third of the Earth.
+? Average salt in sea water is about: :: 350 g per kg | *35 g per kg | 5 g per kg | 100 g per kg :: The Dead Sea has far more.
+? Neap tides occur when the Moon is: :: *At first and third quarter | New | Full | Nearest to Earth :: Sun and Moon then pull at right angles.
+? The longest river of Africa is the: :: Niger | Zambezi | *Nile | Congo :: It flows north into the Mediterranean.
+? The largest river by water flow is the: :: Yangtze | Ganga | *Amazon | Nile :: It is in South America.
+? The Panama Canal joins the Atlantic with the: :: Red Sea | Indian Ocean | Black Sea | *Pacific :: It opened in 1914.
+? The Prairies are grasslands of: :: Australia | Asia | *North America | Africa :: Steppes in Eurasia, Veld in South Africa, Downs in Australia.
+? The country with the largest area is: :: USA | China | *Russia | Canada :: India is the seventh.
+? The Gulf Stream is a: :: Warm wind | *Warm current of the Atlantic | Cold wind | Cold current of the Pacific :: It keeps north-west Europe mild.
+? The Great Barrier Reef is near: :: Japan | Brazil | India | *Australia :: It is the largest coral reef.
+? The highest waterfall in the world is: :: Victoria Falls | Jog Falls | Niagara Falls | *Angel Falls :: In Venezuela.
 % Why is the Indian Ocean important for India? (150 words) :: Trade: about 95% of trade by volume by sea; oil routes. ;; Resources: fish, polymetallic nodules, gas. ;; Security: choke points, piracy, China's presence. ;; Climate: monsoon. ;; Policy: SAGAR, now MAHASAGAR; IORA; Andaman command. ;; Conclusion: India's future is also written at sea.
+% Why are sea routes and straits important in world politics? (150 words) :: Most world trade goes by sea. ;; Choke points: Hormuz, Malacca, Suez, Bab-el-Mandeb. ;; Risk: war, pirates, blocked ships. ;; India: oil through Hormuz, trade by Malacca. ;; Steps: navy, Chabahar, islands, partners. ;; Conclusion: who keeps the sea open keeps the peace.
 
 @ geo-india-phys | Geography | India: physical features and rivers | Himalaya, plains, plateau, coast, rivers
 # Size and place
@@ -186,7 +221,20 @@ Wular (J&K, big fresh water), Chilika (Odisha, salt lagoon), Sambhar (Rajasthan)
 ? The Godavari begins near: :: *Nashik | Amarkantak | Mahabaleshwar | Betul :: At Trimbakeshwar in Maharashtra.
 ? The southernmost point of India is: :: *Indira Point | Kanyakumari | Rameswaram | Point Calimere :: On Great Nicobar.
 ? The Palk Strait lies between India and: :: *Sri Lanka | Maldives | Myanmar | Indonesia :: Tamil Nadu is on the Indian side.
+? India lies in which hemispheres? :: Northern and Western | Southern and Western | Southern and Eastern | *Northern and Eastern :: From 8°4′ N to 37°6′ N on the mainland.
+? India's standard meridian is: :: 75° E | *82°30′ E | 68°7′ E | 90° E :: It passes near Mirzapur.
+? The oldest fold mountains of India are the: :: Himalaya | Nilgiris | *Aravallis | Satpuras :: Guru Shikhar is their highest peak.
+? The longest river that flows only in peninsular India is the: :: *Godavari | Krishna | Mahanadi | Kaveri :: It is called Dakshin Ganga.
+? Which river falls into the Arabian Sea? :: *Tapi | Kaveri | Mahanadi | Krishna :: The Narmada also flows west.
+? The Brahmaputra is called what in Tibet? :: Meghna | Jamuna | Dihang | *Tsangpo :: It is called Dihang in Arunachal.
+? Nathu La pass is in: :: Uttarakhand | Arunachal Pradesh | *Sikkim | Himachal Pradesh :: Rohtang is in Himachal.
+? The largest brackish lagoon of India is: :: Vembanad | Pulicat | Wular | *Chilika :: In Odisha.
+? The Duns, such as Dehradun, lie between the: :: Great and Lesser Himalaya | Vindhyas and Satpuras | *Shivaliks and the Lesser Himalaya | Ganga and Yamuna :: They are long flat valleys.
+? How many States share a border with Pakistan? :: 7 | 5 | 2 | *3 :: Punjab, Rajasthan and Gujarat, with the UTs of J&K and Ladakh.
+? The only active volcano of India is on: :: Narcondam | Minicoy | Car Nicobar | *Barren Island :: In the Andaman Sea.
+? Majuli, a river island, is in the: :: *Brahmaputra | Godavari | Ganga | Narmada :: In Assam.
 % Should India link its rivers? (250 words) :: Idea: 30 links; first: Ken–Betwa (stone laid December 2024). ;; For: floods in the east, drought in the west; farm water; power. ;; Against: cost, forest loss (Panna), people moved, silt and river life, climate shifts, States' disputes. ;; Punjab view: State says it has no spare water. ;; Way: use demand cuts, reuse, aquifer recharge first; small links after study. ;; Conclusion: manage basins before moving rivers.
+% Should the rivers of India be linked? (250 words) :: Idea: move water from surplus to dry basins. ;; For: irrigation, power, flood control. ;; Against: forests, people moved, cost, States' disputes, changing rain. ;; Example: Ken–Betwa. ;; Punjab: SYL and riparian argument. ;; Other ways: rain harvest, drip, crop choice. ;; Conclusion: save first, link with care.
 
 @ geo-india-climate | Geography | India: climate, soil, forests | Monsoon, seasons, soils, vegetation
 # Monsoon
@@ -229,7 +277,18 @@ Pre-monsoon showers: Mango showers (Keralam, Karnataka), Kalbaisakhi (Bengal).
 ? Winter rain in Punjab comes from: :: *Western disturbances | South-west monsoon | Bay of Bengal cyclones | Loo winds :: It is good for the wheat crop.
 ? Mawsynram, known for very heavy rain, is in: :: *Meghalaya | Assam | Kerala | Sikkim :: Near Cherrapunji.
 ? The largest mangrove forest of India is in the: :: *Sundarbans | Chilika | Rann of Kutch | Kuttanad :: In West Bengal.
+? The south-west monsoon season is: :: October to December | March to May | *June to September | January to March :: It gives about three-fourths of India's rain.
+? Mango showers are pre-monsoon rain of: :: Punjab | Bihar | *Kerala and Karnataka | Gujarat :: They help mangoes to ripen.
+? The soil that covers most of the north Indian plain is: :: *Alluvial | Black | Laterite | Red :: It is rich in potash.
+? Laterite soil is made by: :: Wind | Lava only | *Leaching in heavy rain | Glaciers :: It suits tea, coffee and cashew.
+? Black soil comes from: :: *Lava rock | River silt | Limestone | Sand :: It is also called regur.
+? Teak and sal are trees of: :: *Tropical deciduous forests | Evergreen forests | Alpine forests | Mangroves :: They shed leaves in the dry season.
+? Sundari tree is found in: :: Alpine meadows | Thorn forests | *Mangroves | Sal forests :: The Sundarbans get their name from it.
+? The driest part of India is: :: Odisha | Assam | Coastal Kerala | *Western Rajasthan and Ladakh :: Leh gets about 10 cm of rain.
+? The coldest inhabited place in India is: :: *Dras | Gulmarg | Shimla | Manali :: In Ladakh.
+? Which State has the largest forest area? :: Kerala | Punjab | *Madhya Pradesh | Haryana :: By share of area, Lakshadweep and Mizoram are high.
 % Is the Indian monsoon changing? What does it mean for farmers? (150 words) :: Signs: more very heavy rain days, longer dry gaps, uneven spread. ;; Reasons: warmer Arabian Sea, El Niño, aerosols. ;; Effect: floods (Punjab 2023, 2025), sowing delay, pests. ;; Steps: better forecast, millet, water storage, insurance, resilient seed. ;; Conclusion: farm planning must follow new rain patterns.
+% Explain soil health problems of Punjab and their cure. (150 words) :: Signs: low organic matter, salts, hard layer, micronutrient lack. ;; Causes: two cereals, burning straw, too much urea, bad water. ;; Cure: soil test, green manure, pulses, gypsum, straw mixing. ;; Support: soil cards, right fertiliser price. ;; Conclusion: feed the soil, not only the crop.
 
 @ geo-india-human | Geography | India: farming, minerals, industry, people | Crops, energy, transport, census
 # Crops
@@ -277,4 +336,17 @@ Iron and steel: Jamshedpur 1907, Bhilai (USSR), Durgapur (UK), Rourkela (Germany
 ? The most populous State of India in the 2011 Census was: :: *Uttar Pradesh | Maharashtra | Bihar | West Bengal :: Sikkim had the smallest population.
 ? Tea is grown most in: :: *Assam | Kerala | Punjab | Gujarat :: Karnataka leads in coffee.
 ? Which place is known for iron and steel in Jharkhand? :: *Jamshedpur | Bhilai | Rourkela | Durgapur :: Tata Steel began work there in 1907.
+? Jute is grown most in: :: Gujarat | *West Bengal | Punjab | Kerala :: It needs hot, wet weather.
+? Which is a kharif crop? :: Mustard | Gram | *Rice | Wheat :: Kharif crops are sown with the monsoon.
+? Which is a zaid crop? :: Cotton | Wheat | Barley | *Watermelon :: Zaid is the short summer season.
+? The largest coalfield of India by reserve area is: :: Singareni | Talcher | *Jharia | Neyveli :: It has the best coking coal.
+? Mumbai High is known for: :: *Oil | Iron ore | Coal | Gold :: It is in the Arabian Sea.
+? Mica is found most in: :: Punjab and Haryana | Assam and Tripura | Kerala and Goa | *Andhra Pradesh and Jharkhand :: It is used in electrical goods.
+? Khetri mines are known for: :: Gold | *Copper | Bauxite | Uranium :: In Rajasthan.
+? The Narora nuclear plant is in: :: Gujarat | *Uttar Pradesh | Rajasthan | Karnataka :: Kaiga is in Karnataka.
+? The longest national highway of India is: :: *NH 44 | NH 19 | NH 48 | NH 1 :: It passes through Punjab.
+? Which tribe lives mainly in Rajasthan and Gujarat? :: *Bhil | Naga | Santhal | Toda :: Toda live in the Nilgiris.
+? The first railway zone by age is: :: *Southern Railway | Eastern Railway | Western Railway | Northern Railway :: Formed in 1951.
 % India has a demographic dividend, but for a short time. What should be done? (150 words) :: Meaning: more workers than dependants; peak about 2041. ;; Punjab: ageing faster; fertility 1.6; youth going abroad. ;; Risks: jobless growth, low skills, low work share of women. ;; Steps: school quality, apprenticeships, labour-heavy industry, childcare, health, care economy for old people. ;; Conclusion: numbers become a dividend only with skills and jobs.
+% What are the problems of fast growth of cities in India? (250 words) :: Fact: 31% urban in 2011. ;; Causes: jobs, small farms. ;; Problems: slums, water, traffic, air, waste, heat. ;; Good side: income, new ideas. ;; Steps: small towns, transport, cheap houses, green space, strong city bodies. ;; Punjab: Ludhiana, Mohali. ;; Conclusion: plan before people come.
+
