@@ -16,16 +16,18 @@ public class Main extends Activity {
   WebView w;
   long last;
   boolean busy;
+  final Phone phone = new Phone(this);
   @Override protected void onCreate(Bundle b) {
     super.onCreate(b);
     w = new WebView(this);
-    w.setBackgroundColor(0xfffffefb);
+    w.setBackgroundColor(0xffffffff);
     WebSettings s = w.getSettings();
     s.setJavaScriptEnabled(true);
     s.setDomStorageEnabled(true);
     s.setAllowFileAccess(false);
     s.setAllowContentAccess(false);
     s.setTextZoom(100);
+    w.addJavascriptInterface(phone, "Phone"); // this WebView only ever opens the app's own page
     w.setWebChromeClient(new WebChromeClient());
     w.setWebViewClient(new WebViewClient() {
       @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
@@ -75,5 +77,5 @@ public class Main extends Activity {
   }
   @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); w.saveState(b); }
   @Override public void onBackPressed() { if (w.canGoBack()) w.goBack(); else super.onBackPressed(); }
-  @Override protected void onDestroy() { w.destroy(); super.onDestroy(); }
+  @Override protected void onDestroy() { phone.close(); w.destroy(); super.onDestroy(); }
 }
