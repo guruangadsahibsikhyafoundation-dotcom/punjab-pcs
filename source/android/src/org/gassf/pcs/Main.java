@@ -51,7 +51,7 @@ public class Main extends Activity {
     if (b == null || w.restoreState(b) == null) w.loadUrl("https://" + HOST + "/");
   }
   /** The packed page has version BUILT; a downloaded one is used only when it is newer. */
-  static final int BUILT = 13;
+  static final int BUILT = 14;
   File file() { return new File(getFilesDir(), "index.html"); }
   int have() { return file().exists() ? Math.max(BUILT, getSharedPreferences("app", 0).getInt("v", 0)) : BUILT; }
   InputStream page() throws IOException {
