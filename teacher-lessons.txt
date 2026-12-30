@@ -1,0 +1,1 @@
+Lessons made by the teacher. Paste each lesson code (it starts with GASSF1) on a new line at the end, then press Commit changes. To remove a lesson, delete its code.
