@@ -201,6 +201,134 @@ Apartheid was a system that separated people by race. Non-white people had no eq
 ? Pagri Sambhal Jatta (1907) was a movement of: :: Mill workers of Bombay | *Farmers of Punjab | Students of Bengal | Forest people of Uttarakhand :: It opposed British farm and canal laws. Ajit Singh was a main leader.
 % "Voting once in five years is not enough for a democracy." Discuss. (150 words) :: Elections matter: they choose leaders, limit power and allow peaceful change. ;; Limit: between elections a government may forget weak groups. ;; Other ways: free press, peaceful protest, RTI, Gram Sabha, public hearings, courts. ;; Examples: the RTI movement of Rajasthan; Pagri Sambhal Jatta, 1907; the farmers' protest, 2020–21. ;; Balance: protest must be peaceful and must respect the rights of others; reasonable restrictions under Article 19. ;; Conclusion: a vote starts democracy; daily participation keeps it alive.
 
+@ pol-b5 | Indian Polity | Basics 5: Panchayati Raj, the village government | Gram Sabha, Gram Panchayat, three tiers
+# Gram Sabha and Gram Panchayat are different
+| Point | Gram Sabha | Gram Panchayat
+| Who | All voters of the area | Sarpanch and Panches
+| How | By being on the voter list | By election
+| Life | Permanent | Five years
+| Work | Checks and approves | Plans and carries out
+| Article | 243(b), 243A | 243(d), 243B
+# Gram Sabha: the village parliament
+- A member is a person on the voter list of the area. So the person must be 18 or above.
+- One Gram Sabha may cover one village or a group of villages.
+- It looks at plans, budget and accounts. It can question the Panchayat.
+- It helps choose the right families for welfare schemes.
+# Gram Sabha in Punjab (Act of 1994, section 5)
+| Point | Rule
+| General meetings | At least two each year: December (Sawni) and June (Hari)
+| Who calls it | The Sarpanch. If he does not, the Executive Officer of the Panchayat Samiti
+| Quorum | One-fifth of members; one-tenth if the meeting was postponed
+| Special meeting | One-fifth of members can ask for it in writing
+| Penalty | A Sarpanch who misses two general meetings in a row can lose the post
+# Gram Panchayat
+- The area is divided into wards. Voters of a ward elect a Panch.
+- In Punjab all voters of the Gram Sabha elect the Sarpanch directly.
+- In the 2024 Punjab panchayat elections, party symbols were not used.
+- Minimum age to contest is 21, Article 243F. Minimum age to vote is 18.
+- The Panchayat Secretary is a government employee, not an elected member. The Secretary keeps the records.
+# Work and money
+- Work: streets, drains, drinking water, street lights, school buildings, ponds and common land. It also runs job and welfare schemes.
+- Own money: house tax, market and other fees. In Punjab, rent of common land (shamlat) is a big source.
+- Money from above: State and Central schemes, Finance Commission grants.
+- Gifts from people for village work.
+# Three tiers
+| Tier | Constitution's name | Name in Punjab
+| Village | Village Panchayat | Gram Panchayat
+| Block | Intermediate Panchayat | Panchayat Samiti
+| District | District Panchayat | Zila Parishad
+- The block tier is called Janpad Panchayat in Madhya Pradesh and Chhattisgarh, and Mandal Parishad in Andhra Pradesh and Telangana.
+- A State with 20 lakh people or fewer may skip the block tier, Article 243B.
+- Panchayats are a State List subject, entry 5. So each State has its own Panchayat law.
+# Problems on the ground
+- Sarpanch-pati: the husband does the work of the elected woman.
+- Few people come to the Gram Sabha.
+- Panchayats depend on grants and have few funds of their own.
+! Gram Sabha = all voters. Gram Panchayat = elected members. Also, 18 is the age to vote and 21 is the age to contest.
+~ Tiers from low to high: G-S-Z = Gram, Samiti, Zila.
+? Which of these is a permanent body? :: Gram Panchayat | Panchayat Samiti | Zila Parishad | *Gram Sabha :: Its members are all voters. The other three are elected for five years.
+? Amrit is 19 years old and is on the village voter list. She can: :: Contest for Sarpanch but not vote | *Vote in the Gram Sabha but not contest for Panch | Neither vote nor contest | Both vote and contest :: Voting age is 18. The age to contest is 21, Article 243F.
+? In Punjab the quorum for a general meeting of the Gram Sabha is: :: One-half | One-third | *One-fifth | One-twentieth :: Section 5 of the Punjab Panchayati Raj Act 1994. It falls to one-tenth for a postponed meeting.
+? Consider these statements about Punjab.\n1. The Gram Sabha must hold two general meetings a year, in June and December.\n2. The Sarpanch is chosen by the Panches from among themselves.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: All voters of the Gram Sabha elect the Sarpanch directly.
+? A State may leave out the middle tier of Panchayats if its population is not more than: :: 5 lakh | 10 lakh | *20 lakh | 50 lakh :: Article 243B(2).
+? "Panchayat" as a subject of law-making is in the: :: Union List | *State List | Concurrent List | Residuary powers of Parliament :: "Local government" is entry 5 of the State List.
+? Arrange from the lowest tier to the highest.\n1. Zila Parishad\n2. Gram Panchayat\n3. Panchayat Samiti :: 1-2-3 | 2-1-3 | 3-2-1 | *2-3-1 :: Village, block, district.
+? Assertion: The Gram Sabha is a tool of direct democracy.\nReason: Voters themselves take part in it, without sending a representative. :: *Both are true and the reason explains the assertion | Both are true but the reason does not explain it | The assertion is true, the reason is false | The assertion is false, the reason is true :: Direct democracy means people take part themselves.
+? In which State is the block-level body called Janpad Panchayat? :: Punjab | Kerala | *Madhya Pradesh | West Bengal :: Chhattisgarh uses the same name. Punjab says Panchayat Samiti.
+? If a Sarpanch in Punjab does not call the general meeting of the Gram Sabha, it is called by the: :: Governor | *Executive Officer of the Panchayat Samiti | State Election Commission | Patwari :: Section 5(5) of the 1994 Act.
+% "The Gram Sabha is the soul of Panchayati Raj." Explain with reference to Punjab. (150 words) :: Meaning: body of all voters, Article 243A; direct democracy. ;; Role: approves plans, checks accounts, chooses scheme families, questions the Sarpanch. ;; Punjab rule: two general meetings, June and December; one-fifth quorum; the Sarpanch can lose the post for missing two in a row. ;; Reality: low attendance, paper meetings, group politics, women and Dalits not heard. ;; Steps: public notice by phone and gurdwara or temple loudspeaker, video record, social audit, women's sabha before the meeting. ;; Conclusion: a strong Gram Sabha makes an honest Panchayat.
+
+@ pol-b6 | Indian Polity | Basics 6: Rural and urban administration | Patwari to Deputy Commissioner; Municipal Corporation; daughters' land rights
+# Two kinds of people run local affairs
+| Type | Rural | Urban
+| Elected | Panch, Sarpanch, Samiti and Parishad members | Councillor, Mayor
+| Appointed | Patwari, Tehsildar | City Commissioner, Executive Officer
+# Revenue ladder in Punjab
+| Level | Officer
+| State | Financial Commissioner Revenue
+| Division (5) | Divisional Commissioner
+| District (23) | Deputy Commissioner, who is also Collector
+| Sub-division | SDM
+| Tehsil | Tehsildar
+| Sub-tehsil | Naib Tehsildar
+| Kanungo circle | Kanungo
+| Patwar circle, a group of villages | Patwari
+- The Kanungo is above the Patwari and checks his work.
+# The Patwari
+- Measures land, keeps the land record and the village map.
+- Notes the crops in each field. This helps to fix relief after flood or hail.
+- Helps in the collection of land revenue.
+| Other name | Used in
+| Lekhpal | Uttar Pradesh
+| Karamchari | Bihar
+| Talathi | Maharashtra
+| Village Officer | Kerala
+# Words used in Punjab land records
+| Word | Meaning
+| Jamabandi | Record of rights: who owns and who farms the land. Made new every five years
+| Girdawari | Crop inspection, done each season
+| Intkal | Mutation: change of owner's name after sale, gift or death
+| Fard | Copy of the land record given to the owner
+| Shajra | Village map with field numbers
+| Khasra number | Number of one field
+# Land disputes
+- Revenue officers hear cases of mutation, division of land and boundaries.
+- A dispute about who is the true owner goes to a civil court. Mutation alone does not prove ownership.
+# Daughters' right to land
+- Hindu Succession Act, 1956. Changed by the Amendment Act of 2005, in force from 9 September 2005.
+- A daughter now has the same right by birth in joint family property as a son. She also has the same duties, such as debts.
+- When a man dies without a will, his widow, sons, daughters and mother share equally as first-class heirs.
+- The Act also covers Sikhs, Buddhists and Jains. It does not cover Muslims, Christians and Parsis. It does not cover Scheduled Tribes unless the Centre says so by notification.
+- Vineeta Sharma v. Rakesh Sharma (2020): the daughter has this right even if her father died before 9 September 2005.
+# Town and city bodies
+| Body | For which area
+| Nagar Panchayat | Area changing from village to town
+| Municipal Council | Smaller town
+| Municipal Corporation | Large city
+- Constitution: Part IX-A, 74th Amendment, Article 243Q. Term five years, Article 243U.
+- Punjab laws: Punjab Municipal Act, 1911 and Punjab Municipal Corporation Act, 1976.
+# Who does what in a Municipal Corporation
+| Person | How chosen | Work
+| Councillor | Elected by voters of a ward | Raises ward needs, votes on plans
+| Mayor | Elected by councillors in Punjab | Heads the meetings of the house
+| Commissioner | Appointed by the State | Carries out decisions with the staff
+- Councillors work in committees on water, roads, health and so on. The house decides; the Commissioner and staff carry it out.
+- Work: clean streets, waste, water, sewer, street lights, parks, some schools and dispensaries, birth and death records.
+- Money: property tax, water and sewer charges, licence and advertisement fees, State and Central grants, loans.
+! The Mayor and councillors are elected. The Municipal Commissioner is appointed. Do not mix the Municipal Commissioner (one city) with the Divisional Commissioner (many districts).
+~ Revenue ladder from below: P-K-T-S-D = Patwari, Kanungo, Tehsildar, SDM, Deputy Commissioner.
+? In Punjab, whose work does the Kanungo directly check? :: Tehsildar | *Patwari | Sarpanch | Councillor :: The Kanungo heads a circle made of several Patwar circles.
+? The change of the owner's name in the land record after a sale is called: :: Girdawari | Shajra | Jamabandi | *Intkal :: Intkal means mutation.
+? Match.\nA. Jamabandi   B. Girdawari   C. Shajra\n1. Crop inspection   2. Village map   3. Record of rights :: A-1, B-2, C-3 | *A-3, B-1, C-2 | A-2, B-3, C-1 | A-3, B-2, C-1 :: Jamabandi is the record of rights, Girdawari is crop inspection, Shajra is the map.
+? Which pair is NOT correct? :: Lekhpal – Uttar Pradesh | Talathi – Maharashtra | Patwari – Punjab | *Karamchari – Kerala :: Karamchari is used in Bihar. Kerala says Village Officer.
+? Consider these statements about the Hindu Succession (Amendment) Act, 2005.\n1. It gives a daughter a right by birth in joint family property.\n2. It does not cover Sikhs.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: The Act covers Hindus, Sikhs, Buddhists and Jains.
+? Vineeta Sharma v. Rakesh Sharma (2020) held that the daughter's right: :: Begins only when she marries | Exists only if the father was alive on 9 September 2005 | *Does not depend on the father being alive on 9 September 2005 | Covers only self-earned property :: The right comes by birth, so the date of the father's death does not matter.
+? Consider these statements about a city.\n1. Ward councillors are elected.\n2. The Municipal Commissioner is elected by the councillors.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: The State government appoints the Commissioner.
+? An area that is changing from village to town should have a: :: Gram Panchayat | Municipal Corporation | *Nagar Panchayat | Cantonment Board :: Article 243Q(1)(a).
+? Who heads the revenue work of a district in Punjab? :: SSP | *Deputy Commissioner | Mayor | Chairperson of the Zila Parishad :: The Deputy Commissioner is also the Collector.
+? Which of these is NOT a normal source of money for a Municipal Corporation? :: Property tax | Water charges | *Income tax collected by it | State grants :: Income tax is collected by the Centre.
+% Why is a correct land record important in Punjab? Suggest reforms. (150 words) :: Importance: farm loans, crop relief, fair sale, fewer court cases, women's share. ;; Present: jamabandi, girdawari and intkal; fard given through computer centres. ;; Problems: old maps, joint holdings not divided, delay in mutation, shortage of Patwaris, illegal hold on shamlat land. ;; Women: daughters have an equal right since 2005 but many give it up under family pressure. ;; Steps: new digital survey, mutation started automatically at registration, quick division of joint land, clear lists of common land, legal help for women. ;; Conclusion: a clear title brings peace in the village and trust in government.
+
 @ pol-making | Indian Polity | Making of the Constitution | British Acts, Constituent Assembly, committees, dates
 # British Acts that shaped the Constitution
 | Act | What it did
