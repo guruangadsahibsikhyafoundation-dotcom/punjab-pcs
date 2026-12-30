@@ -41,6 +41,11 @@
 ? When it is noon at Greenwich, the time in India is: :: 6:30 am | *5:30 pm | 4:30 pm | 6:30 pm :: IST is 5 h 30 min ahead.
 ? A cirque is made by: :: Wind | River | *Glacier | Sea waves :: At the head of a glacier.
 ? Earth is nearest to the Sun in: :: March | July | September | *January :: Perihelion, about 3 January.
+? The longest day in the northern hemisphere is about: :: *21 June | 21 March | 22 December | 23 September :: It is called the summer solstice.
+? Earthquakes are recorded by a: :: *Seismograph | Barometer | Hygrometer | Altimeter :: The Richter scale gives the magnitude.
+? Granite is an example of: :: *Igneous rock | Sedimentary rock | Metamorphic rock | Organic rock :: It forms when magma cools slowly below the surface.
+? The theory of continental drift was given by: :: *Alfred Wegener | Harry Hess | Arthur Holmes | W. M. Davis :: In 1912. The old super-continent was Pangaea.
+? A V-shaped valley is made by a: :: *River | Glacier | Wind | Sea wave :: Glaciers make U-shaped valleys.
 % Why is north India at high risk of earthquakes? Suggest steps for Punjab. (150 words) :: Cause: Indian plate pushes the Eurasian plate about 5 cm a year. ;; Zones: much of Punjab lies in the higher-middle risk zones (check the current BIS map). ;; Risk: brick houses, soft alluvial soil, crowded cities. ;; Steps: building code, retrofit schools and hospitals, mock drills, mason training, mapping of soil. ;; Conclusion: earthquakes do not kill, weak buildings do.
 
 @ geo-climate | Geography | Atmosphere and climate | Layers, winds, rain, cyclones
@@ -84,6 +89,10 @@ A tropical, B dry, C warm temperate, D cold, E polar. Punjab: mostly BSh (semi-d
 ? Winter fog in Punjab is mostly linked with: :: El Niño | *Temperature inversion | Coriolis force | Orographic rain :: Cold air stays near the ground.
 ? Consider these statements.\n1. A tropical cyclone has an eye.\n2. Temperate cyclones form only over sea.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: Temperate cyclones can form over land also.
 ? A positive Indian Ocean Dipole usually: :: *Helps the Indian monsoon | Weakens it | Has no effect | Causes snowfall :: The west of the ocean becomes warmer.
+? Which layer of the atmosphere has most of the ozone? :: *Stratosphere | Troposphere | Mesosphere | Exosphere :: Weather takes place in the troposphere.
+? Which gas is most in the air? :: *Nitrogen | Oxygen | Argon | Carbon dioxide :: About 78%.
+? Air pressure is measured by a: :: *Barometer | Thermometer | Anemometer | Hygrometer :: An anemometer measures wind speed.
+? Lines joining places of equal pressure are: :: *Isobars | Isotherms | Isohyets | Contours :: Isohyets join places of equal rainfall.
 % How do western disturbances matter to Punjab? (150 words) :: What: storms from the Mediterranean, brought by the westerly jet. ;; Good: winter rain for wheat, snow for rivers. ;; Harm: hail, late rain near harvest, floods. ;; Change: shifts with warming. ;; Steps: weather advice to farmers, crop insurance, heat- and rain-safe seed. ;; Conclusion: Punjab's bread depends on a storm born far away.
 
 @ geo-ocean-world | Geography | Oceans and world regions | Currents, tides, continents, resources
@@ -126,6 +135,10 @@ Radcliffe (India–Pakistan), McMahon (India–China), Durand (Pakistan–Afghan
 ? The Pampas are in: :: South Africa | Australia | *Argentina | Russia :: Temperate grassland.
 ? The Strait of Hormuz joins the Persian Gulf with: :: Red Sea | *Gulf of Oman | Arabian Sea directly | Black Sea :: Very important for oil.
 ? The Durand Line is between: :: India and China | India and Pakistan | *Pakistan and Afghanistan | Korea :: Drawn in 1893.
+? The deepest point in the oceans is in the: :: *Mariana Trench | Java Trench | Puerto Rico Trench | Tonga Trench :: The Challenger Deep, in the Pacific.
+? The Suez Canal joins the Mediterranean Sea with the: :: *Red Sea | Black Sea | Arabian Sea | Caspian Sea :: It opened in 1869.
+? The largest hot desert is the: :: *Sahara | Kalahari | Thar | Gobi :: In north Africa.
+? The largest continent is: :: *Asia | Africa | North America | Europe :: Australia is the smallest.
 % Why is the Indian Ocean important for India? (150 words) :: Trade: about 95% of trade by volume by sea; oil routes. ;; Resources: fish, polymetallic nodules, gas. ;; Security: choke points, piracy, China's presence. ;; Climate: monsoon. ;; Policy: SAGAR, now MAHASAGAR; IORA; Andaman command. ;; Conclusion: India's future is also written at sea.
 
 @ geo-india-phys | Geography | India: physical features and rivers | Himalaya, plains, plateau, coast, rivers
@@ -168,6 +181,11 @@ Wular (J&K, big fresh water), Chilika (Odisha, salt lagoon), Sambhar (Rajasthan)
 ? New alluvium is called: :: Bhangar | *Khadar | Bhabar | Terai :: Known as "bet" in Punjab.
 ? The Alaknanda and Bhagirathi meet at: :: Rudraprayag | *Devprayag | Haridwar | Karnaprayag :: From here it is the Ganga.
 ? The highest peak of south India is: :: Doddabetta | *Anamudi | Mahendragiri | Guru Shikhar :: 2,695 m, Keralam.
+? The highest peak that lies in India and its claimed area is: :: *K2 | Kanchenjunga | Nanda Devi | Kamet :: K2 is in Pakistan-occupied Kashmir. Kanchenjunga is the highest under Indian control.
+? The Tropic of Cancer passes through how many Indian States? :: *8 | 6 | 7 | 10 :: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.
+? The Godavari begins near: :: *Nashik | Amarkantak | Mahabaleshwar | Betul :: At Trimbakeshwar in Maharashtra.
+? The southernmost point of India is: :: *Indira Point | Kanyakumari | Rameswaram | Point Calimere :: On Great Nicobar.
+? The Palk Strait lies between India and: :: *Sri Lanka | Maldives | Myanmar | Indonesia :: Tamil Nadu is on the Indian side.
 % Should India link its rivers? (250 words) :: Idea: 30 links; first: Ken–Betwa (stone laid December 2024). ;; For: floods in the east, drought in the west; farm water; power. ;; Against: cost, forest loss (Panna), people moved, silt and river life, climate shifts, States' disputes. ;; Punjab view: State says it has no spare water. ;; Way: use demand cuts, reuse, aquifer recharge first; small links after study. ;; Conclusion: manage basins before moving rivers.
 
 @ geo-india-climate | Geography | India: climate, soil, forests | Monsoon, seasons, soils, vegetation
@@ -207,6 +225,10 @@ Pre-monsoon showers: Mango showers (Keralam, Karnataka), Kalbaisakhi (Bengal).
 ? Which State gets main rain in October–December? :: Punjab | Odisha | *Tamil Nadu | Goa :: From the retreating (north-east) monsoon.
 ? Gypsum is used to treat: :: Laterite soil | *Alkaline soil | Peaty soil | Red soil :: Used in Punjab's kallar land.
 ? As per ISFR 2023, forest and tree cover of India is about: :: 21% | *25% | 30% | 33% :: 25.17%. The policy goal is 33%.
+? Monsoon rain first reaches the mainland of India in: :: *Kerala | Punjab | Odisha | Gujarat :: Around 1 June.
+? Winter rain in Punjab comes from: :: *Western disturbances | South-west monsoon | Bay of Bengal cyclones | Loo winds :: It is good for the wheat crop.
+? Mawsynram, known for very heavy rain, is in: :: *Meghalaya | Assam | Kerala | Sikkim :: Near Cherrapunji.
+? The largest mangrove forest of India is in the: :: *Sundarbans | Chilika | Rann of Kutch | Kuttanad :: In West Bengal.
 % Is the Indian monsoon changing? What does it mean for farmers? (150 words) :: Signs: more very heavy rain days, longer dry gaps, uneven spread. ;; Reasons: warmer Arabian Sea, El Niño, aerosols. ;; Effect: floods (Punjab 2023, 2025), sowing delay, pests. ;; Steps: better forecast, millet, water storage, insurance, resilient seed. ;; Conclusion: farm planning must follow new rain patterns.
 
 @ geo-india-human | Geography | India: farming, minerals, industry, people | Crops, energy, transport, census
@@ -252,4 +274,7 @@ Iron and steel: Jamshedpur 1907, Bhilai (USSR), Durgapur (UK), Rourkela (Germany
 ? Bhilai steel plant was made with help from: :: Germany | UK | USA | *USSR :: Durgapur: UK. Rourkela: Germany.
 ? India's literacy rate in 2011 was: :: 64.8% | *74.0% | 77.7% | 80.9% :: Punjab: 75.8%.
 ? Consider these statements.\n1. Wheat is a rabi crop.\n2. Jhum is a kind of shifting cultivation.\nWhich is/are correct? :: 1 only | 2 only | *Both 1 and 2 | Neither 1 nor 2 :: Jhum is found in the north-east.
+? The most populous State of India in the 2011 Census was: :: *Uttar Pradesh | Maharashtra | Bihar | West Bengal :: Sikkim had the smallest population.
+? Tea is grown most in: :: *Assam | Kerala | Punjab | Gujarat :: Karnataka leads in coffee.
+? Which place is known for iron and steel in Jharkhand? :: *Jamshedpur | Bhilai | Rourkela | Durgapur :: Tata Steel began work there in 1907.
 % India has a demographic dividend, but for a short time. What should be done? (150 words) :: Meaning: more workers than dependants; peak about 2041. ;; Punjab: ageing faster; fertility 1.6; youth going abroad. ;; Risks: jobless growth, low skills, low work share of women. ;; Steps: school quality, apprenticeships, labour-heavy industry, childcare, health, care economy for old people. ;; Conclusion: numbers become a dividend only with skills and jobs.

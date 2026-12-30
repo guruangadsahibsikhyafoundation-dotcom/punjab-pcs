@@ -31,6 +31,9 @@ Primary (farm, fish), secondary (industry), tertiary (services). Services give o
 ? GDP deflator is: :: *Nominal GDP ÷ Real GDP × 100 | Real ÷ Nominal × 100 | GDP − depreciation | CPI ÷ WPI :: It covers all goods and services.
 ? The Lorenz curve shows: :: Inflation | *Inequality | Growth | Unemployment :: Gini is calculated from it.
 ? Consider: Punjab's young person works in Canada and earns there. This income is part of: :: India's GDP | *Canada's GDP | Both | Neither :: GDP follows place of production.
+? Who made the first estimate of India's national income? :: *Dadabhai Naoroji | P. C. Mahalanobis | V. K. R. V. Rao | R. C. Dutt :: He gave it in his work on poverty in India.
+? NNP at factor cost is also called: :: *National income | Personal income | GDP | Disposable income :: Depreciation and net indirect taxes are taken out.
+? Wear and tear of machines is called: :: *Depreciation | Inflation | Dividend | Subsidy :: GNP minus depreciation is NNP.
 % "Growth is necessary but not enough." Discuss for Punjab. (150 words) :: Growth gives money and jobs. ;; Punjab was richest State per head in the 1980s–90s; still above average but fell in rank. ;; Gaps: health in Malwa, drugs, youth jobs, water, gender. ;; Need: quality schools, clean water, skilled work, crop change. ;; Conclusion: count well-being, not only output.
 
 @ eco-money | Economy | Money, banking and inflation | RBI, policy rates, NPA, CPI
@@ -79,6 +82,10 @@ Money market: up to 1 year (T-bills, call money, commercial paper). Capital mark
 ? Which cannot give loans? :: Small finance bank | Regional rural bank | *Payments bank | Co-operative bank :: It can take deposits up to ₹2 lakh.
 ? The inflation target of India till March 2031 is: :: 2% ± 2% | *4% ± 2% | 5% ± 1% | 6% ± 2% :: Renewed by a notification of 25 March 2026.
 ? Which index does NOT include services? :: CPI | *WPI | GDP deflator | All include :: WPI covers goods only.
+? The Reserve Bank of India was set up in: :: *1935 | 1921 | 1947 | 1949 :: It was nationalised in 1949.
+? The one-rupee note is issued by the: :: *Ministry of Finance | RBI | SBI | NITI Aayog :: It is signed by the Finance Secretary.
+? Fourteen big banks were nationalised in: :: *1969 | 1955 | 1980 | 1991 :: Six more in 1980.
+? The rate at which the RBI lends to banks for a short time is the: :: *Repo rate | Reverse repo rate | Base rate | Call rate :: The Monetary Policy Committee fixes it.
 % How does inflation targeting work in India? Has it helped? (150 words) :: Law: RBI Act change 2016; target set by Government with RBI every 5 years. ;; Body: MPC. ;; Gains: lower average inflation, clear rules. ;; Limits: food and oil shocks; rate changes reach borrowers slowly. ;; New CPI has a smaller food weight. ;; Conclusion: keep the target, fix food supply.
 
 @ eco-fiscal | Economy | Budget, tax and fiscal policy | Deficits, GST, direct tax, Finance Commission
@@ -116,6 +123,9 @@ Merit goods, public goods. Punjab: power subsidy above ₹15,000 crore. 16th Fin
 ? Which is outside GST at present? :: Cement | Mobile phones | *Diesel | Restaurants :: Five fuels and drinking alcohol are outside.
 ? GST is a: :: Origin-based tax | *Destination-based tax | Direct tax | Wealth tax :: The State where it is used gets the money.
 ? Punjab's share in central taxes under the 16th Finance Commission: :: Fell sharply | Stayed equal | *Rose to about 2% | Became zero :: From 1.807% to 1.996%.
+? The Union Budget is called in the Constitution: :: *Annual Financial Statement | Finance Bill | Economic Survey | Vote on Account :: Article 112.
+? Income tax is a: :: *Direct tax | Indirect tax | State tax | Local tax :: GST is an indirect tax.
+? Fiscal deficit means: :: *Total spending minus total receipts without borrowings | Revenue spending minus revenue receipts | Imports minus exports | Tax minus subsidy :: Revenue deficit is the second one.
 % Suggest a plan to bring Punjab's finances back to health. (250 words) :: Problem: debt about 45% of GSDP; 72% of revenue goes to pay, pension, interest; power subsidy. ;; Causes: old debt, low growth, slow own taxes, wide free schemes, border costs. ;; Income steps: GST compliance, property and excise reform, mining, land use, power theft cut. ;; Spending steps: direct subsidy to needy farmers, meter with cash back, merge schemes, outcome checks. ;; Growth steps: food processing, MSME, IT at Mohali, tourism. ;; Centre: refinance help, border package. ;; Conclusion: slow, fair and steady repair.
 
 @ eco-external | Economy | Trade and world economy | BoP, exchange rate, IMF, WTO
@@ -147,6 +157,9 @@ Crisis: forex for only two weeks. LPG: liberalisation, privatisation, globalisat
 ? Devaluation of the rupee makes: :: Imports cheaper | *Exports cheaper for foreigners | No change | Forex fall at once :: So exports may rise.
 ? The office of the New Development Bank is in: :: Beijing | New Delhi | *Shanghai | Moscow :: BRICS bank.
 ? MSP support for food crops is argued in WTO under: :: TRIPS | GATS | *Agreement on Agriculture | TRIMS :: It is an amber box item with a 10% limit; the peace clause protects India.
+? The headquarters of the World Trade Organization is at: :: *Geneva | New York | Paris | Washington :: It began on 1 January 1995.
+? When imports are more than exports, there is a: :: *Trade deficit | Trade surplus | Fiscal deficit | Budget surplus :: It is a part of the current account.
+? India's big economic reforms began in: :: *1991 | 1981 | 1971 | 2001 :: They are called LPG: liberalisation, privatisation, globalisation.
 % What did the reforms of 1991 change, and what is still undone? (150 words) :: Crisis: BoP, gold pledge, high deficit. ;; Change: licence end, lower duty, FDI, banks, stock market. ;; Gains: growth, services, less poverty. ;; Undone: farm markets, land, courts, factories, jobs. ;; Punjab: farm State gained less; needs agri-business. ;; Conclusion: next step is reform for jobs.
 
 @ eco-sectors | Economy | Agriculture, industry and infrastructure | MSP, food security, MSME, power, roads
@@ -180,6 +193,10 @@ Low share of farm goods processed. Mega Food Parks: Fazilka, Ladhowal (Ludhiana)
 ? Yellow Revolution is about: :: Milk | *Oilseeds | Fish | Eggs :: Launched as a mission in 1986.
 ? A2+FL cost means: :: *Paid cost + family labour | Paid cost + land rent | Total cost with interest | Only seed cost :: This is what the Government uses for 50% margin.
 ? The four Labour Codes came into force on: :: 1 April 2021 | 15 August 2024 | *21 November 2025 | They are not in force :: They replace 29 laws.
+? Operation Flood is about: :: *Milk | Fish | Eggs | Oilseeds :: Led by Verghese Kurien. It is also called the White Revolution.
+? The Green Revolution in India is linked with: :: *M. S. Swaminathan | Verghese Kurien | C. V. Raman | Sam Pitroda :: Norman Borlaug made the high-yield wheat seed.
+? The Blue Revolution is about: :: *Fish | Milk | Petrol | Indigo :: Pink is used for onion, drugs and prawns in different books.
+? NABARD was set up in: :: *1982 | 1969 | 1975 | 1990 :: It supports farm and rural credit.
 % Should MSP be a legal guarantee? (250 words) :: For: price risk, small farmers, fair income, only few crops and States gain now. ;; Against: cost, storage, private buyers may leave, WTO, more wheat–paddy. ;; Middle ways: price gap payment; guarantee for pulses, oilseeds, maize; area-based plan; income support; FPOs. ;; Punjab: guarantee must reward low-water crops. ;; Conclusion: protect the farmer's income, not only the crop's price.
 
 @ eco-social | Economy | Planning, poverty, jobs and schemes | Plans, poverty lines, unemployment, welfare
@@ -226,6 +243,9 @@ Low share of farm goods processed. Mega Food Parks: Fazilka, Ladhowal (Ludhiana)
 ? More workers on a farm than needed is: :: Structural | Cyclical | *Disguised | Frictional unemployment :: Their extra work adds nothing.
 ? The 2011–12 poverty share of 21.9% came from the method of: :: Rangarajan | *Tendulkar | Lakdawala | Alagh :: Rangarajan gave 29.5%.
 ? How many Sustainable Development Goals are there? :: 8 | 12 | *17 | 21 :: 8 was for the older MDGs.
+? The First Five Year Plan gave most importance to: :: *Agriculture | Heavy industry | Defence | Tourism :: 1951 to 1956.
+? The Human Development Index is published by the: :: *UNDP | World Bank | IMF | UNICEF :: It uses health, education and income.
+? Work lost because of a change in season is: :: *Seasonal unemployment | Structural unemployment | Cyclical unemployment | Frictional unemployment :: It is common in farming.
 % Compare MGNREGA with the VB-G RAM G Act 2025. (150 words) :: Common: legal wage work for rural homes. ;; Changes: 100 to 125 days; new cards; link to village plans and long-life assets; pause in peak farm season; new fund sharing with States; fixed State allotments. ;; Hopes: better assets, more days, digital checks. ;; Worries: demand-led right may weaken; load on States; exclusion by technology. ;; Punjab: high farm wages, low use; could build water works. ;; Conclusion: judge it by work days and assets on the ground.
 
 @ eco-stats | Economy | Statistics for GS III | Averages, spread, correlation, index, graphs
@@ -258,4 +278,7 @@ Favourable ÷ total. One card is a king: 4 ÷ 52 = 1/13. Two coins, at least one
 ? Which index is called "ideal"? :: Laspeyres | Paasche | *Fisher | Consumer :: Square root of Laspeyres × Paasche.
 ? If r = −0.9, the two things: :: Have no link | Have a weak link | *Move strongly in opposite directions | Move strongly together :: The sign gives direction. The size gives strength.
 ? A die is thrown once. Chance of a number above 4 is: :: 1/6 | *1/3 | 1/2 | 2/3 :: 5 and 6: 2 ÷ 6.
+? The value that comes most often in a set is the: :: *Mode | Mean | Median | Range :: The median is the middle value.
+? Find the range of 4, 9, 15, 22. :: *18 | 11 | 13 | 26 :: 22 − 4 = 18.
+? The mean of the first five even numbers is: :: *6 | 5 | 7 | 10 :: (2 + 4 + 6 + 8 + 10) ÷ 5 = 6.
 % Two villages have mean income ₹20,000 a month. SDs are ₹3,000 and ₹12,000. What does this tell an officer? (150 words) :: Same mean hides different spread. ;; CV: 3,000 ÷ 20,000 = 15%; 12,000 ÷ 20,000 = 60%. ;; Village 1: near equal; general schemes work. ;; Village 2: unequal; target the poor; check land and jobs. ;; Also see the median and a histogram. ;; Conclusion: never plan from an average alone.

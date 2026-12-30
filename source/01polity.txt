@@ -35,6 +35,8 @@ Preamble: fraternity, unity and integrity. Article 29: protects language and cul
 ? Jana Gana Mana was first sung in 1911 at the Congress session of: :: Lahore | *Calcutta | Bombay | Madras :: On 27 December 1911.
 ? Assertion: The caste system created inequality.\nReason: It tied a person's work and status to birth. :: *Both are true and the reason explains the assertion | Both are true but the reason does not explain it | The assertion is true, the reason is false | The assertion is false, the reason is true :: When birth decides work, people lose equal chances.
 ? Which Article protects the language, script and culture of a group of citizens? :: Article 17 | Article 21 | *Article 29 | Article 44 :: Article 30 lets minorities run schools and colleges.
+? Which phrase describes India's idea of living together with differences? :: *Unity in diversity | Divide and rule | Survival of the fittest | Might is right :: Jawaharlal Nehru used the idea in The Discovery of India.
+? Which Article lets minorities set up and run their own schools and colleges? :: *Article 30 | Article 14 | Article 21 | Article 32 :: Article 30 covers religious and linguistic minorities.
 % "India's diversity is its strength." Discuss. (150 words) :: Meaning: many languages, faiths, regions, foods. ;; Strength: many skills and ideas; joint freedom struggle; music, trade, tourism; tolerance. ;; Punjab example: Sri Guru Granth Sahib holds bani of saints of many regions and castes. ;; Risk: when difference becomes hate — communalism, regional fights. ;; Tools: Articles 14–16, 25–30, Eighth Schedule, 51A(e). ;; Conclusion: diversity becomes strength when equality comes with it.
 
 @ pol-b2 | Indian Polity | Basics 2: Prejudice, discrimination and equality | Stereotypes, untouchability, Dr Ambedkar
@@ -85,6 +87,9 @@ Sangat and pangat: all sit together, whatever the caste. The Ad Dharm movement o
 ? The leader of the Ad Dharm movement in Punjab was: :: Chhotu Ram | *Mangu Ram Mugowalia | Kharak Singh | Sewa Singh Thikriwala :: It began in 1926 in the Doaba.
 ? Dr Ambedkar became a Buddhist in 1956 at: :: Sarnath | Mumbai | *Nagpur | Mhow :: On 14 October 1956, at Deekshabhoomi.
 ? Which is NOT allowed by the Constitution? :: Following any religion | Choosing any lawful work | *Making one religion compulsory for all | Speaking your own language :: India is a secular State. Article 25 gives freedom of religion.
+? Untouchability is ended by: :: *Article 17 | Article 14 | Article 23 | Article 25 :: Its practice in any form is an offence.
+? Titles, except military and academic ones, are ended by: :: *Article 18 | Article 16 | Article 19 | Article 22 :: Bharat Ratna is an award and not a title, as the Court said in 1996.
+? Who chaired the Drafting Committee of the Constitution? :: *Dr B. R. Ambedkar | Dr Rajendra Prasad | Jawaharlal Nehru | K. M. Munshi :: The committee was set up on 29 August 1947.
 % Laws have ended untouchability on paper, but not fully in practice. Why? Suggest steps. (150 words) :: Law: Article 17; 1955 Act; 1989 Act. ;; Reality: separate utensils, wells, cremation grounds; unsafe sewer work; low land share. ;; Causes: old beliefs, economic dependence, slow courts, fear of complaint. ;; Steps: quick trials, machines for sewer work, scholarships, land and skill help, common spaces for all, school lessons. ;; Punjab: sangat–pangat as a living example; one-third of village common land for SCs. ;; Conclusion: law opens the door; society must walk through it.
 
 @ pol-b3 | Indian Polity | Basics 3: What is government? | Work, levels, organs and types of government
@@ -137,6 +142,8 @@ Preamble: Democratic, Republic. Republic means the head of State is elected, not
 ? Consider these statements.\n1. In an absolute monarchy the ruler must explain decisions to the people.\n2. The United Kingdom is a constitutional monarchy.\nWhich is/are correct? :: 1 only | *2 only | Both 1 and 2 | Neither 1 nor 2 :: An absolute ruler need not explain. In the UK elected leaders rule and the monarch is the formal head.
 ? India is a "republic" because: :: It holds elections | It has a Constitution | *Its head of State is elected | It has many States :: The UK has elections too, but its head of State is a monarch.
 ? Rule by a small group of people is called: :: Monarchy | Democracy | *Oligarchy | Anarchy :: Anarchy means no government at all.
+? Which organ of government explains the law and settles disputes? :: *Judiciary | Legislature | Executive | Election Commission :: The legislature makes law and the executive carries it out.
+? In which form of government is the king or queen only a formal head? :: *Constitutional monarchy | Absolute monarchy | Dictatorship | Oligarchy :: The United Kingdom and Japan are examples.
 % Why is democracy called the best form of government in spite of its faults? (150 words) :: Meaning: rule by the people through free elections. ;; Merits: answerable rulers, rights, peaceful change, equal dignity, chance to correct mistakes. ;; Faults: delay, money power, populism, caste and religion in votes. ;; Compare: a quick dictator can be quickly wrong, with no way to remove him. ;; India: peaceful transfers of power since 1952; Emergency corrected by the 1977 vote. ;; Conclusion: its faults need more democracy — informed voters, clean funds, strong local bodies.
 
 @ pol-b4 | Indian Polity | Basics 4: Key elements of a democratic government | Participation, accountability, equality and justice
@@ -199,6 +206,8 @@ Apartheid was a system that separated people by race. Non-white people had no eq
 ? Which amendment brought the term of the Lok Sabha back from six years to five? :: 1st | 42nd | 61st | *44th :: The 42nd (1976) made it six years. The 44th (1978) made it five again.
 ? Consider these ways of taking part.\n1. Voting in an election\n2. Speaking in the Gram Sabha\n3. Asking for records under the RTI Act\n4. Recalling an MP before the term ends\nHow many are open to a voter in India? :: Only one | Only two | *Only three | All four :: Voters have no right to recall an MP.
 ? Pagri Sambhal Jatta (1907) was a movement of: :: Mill workers of Bombay | *Farmers of Punjab | Students of Bengal | Forest people of Uttarakhand :: It opposed British farm and canal laws. Ajit Singh was a main leader.
+? The Right to Information Act was passed in: :: *2005 | 1995 | 2000 | 2010 :: It came fully into force on 12 October 2005.
+? Special help for women and children is allowed by: :: *Article 15(3) | Article 15(1) | Article 17 | Article 20 :: It is an exception to the general ban on discrimination by sex.
 % "Voting once in five years is not enough for a democracy." Discuss. (150 words) :: Elections matter: they choose leaders, limit power and allow peaceful change. ;; Limit: between elections a government may forget weak groups. ;; Other ways: free press, peaceful protest, RTI, Gram Sabha, public hearings, courts. ;; Examples: the RTI movement of Rajasthan; Pagri Sambhal Jatta, 1907; the farmers' protest, 2020–21. ;; Balance: protest must be peaceful and must respect the rights of others; reasonable restrictions under Article 19. ;; Conclusion: a vote starts democracy; daily participation keeps it alive.
 
 @ pol-b5 | Indian Polity | Basics 5: Panchayati Raj, the village government | Gram Sabha, Gram Panchayat, three tiers
@@ -256,6 +265,8 @@ Apartheid was a system that separated people by race. Non-white people had no eq
 ? Assertion: The Gram Sabha is a tool of direct democracy.\nReason: Voters themselves take part in it, without sending a representative. :: *Both are true and the reason explains the assertion | Both are true but the reason does not explain it | The assertion is true, the reason is false | The assertion is false, the reason is true :: Direct democracy means people take part themselves.
 ? In which State is the block-level body called Janpad Panchayat? :: Punjab | Kerala | *Madhya Pradesh | West Bengal :: Chhattisgarh uses the same name. Punjab says Panchayat Samiti.
 ? If a Sarpanch in Punjab does not call the general meeting of the Gram Sabha, it is called by the: :: Governor | *Executive Officer of the Panchayat Samiti | State Election Commission | Patwari :: Section 5(5) of the 1994 Act.
+? National Panchayati Raj Day is on: :: *24 April | 2 October | 26 January | 15 August :: The 73rd Amendment came into force on 24 April 1993.
+? Which Schedule lists the 29 subjects of Panchayats? :: *Eleventh | Seventh | Ninth | Twelfth :: The Twelfth Schedule is for Municipalities.
 % "The Gram Sabha is the soul of Panchayati Raj." Explain with reference to Punjab. (150 words) :: Meaning: body of all voters, Article 243A; direct democracy. ;; Role: approves plans, checks accounts, chooses scheme families, questions the Sarpanch. ;; Punjab rule: two general meetings, June and December; one-fifth quorum; the Sarpanch can lose the post for missing two in a row. ;; Reality: low attendance, paper meetings, group politics, women and Dalits not heard. ;; Steps: public notice by phone and gurdwara or temple loudspeaker, video record, social audit, women's sabha before the meeting. ;; Conclusion: a strong Gram Sabha makes an honest Panchayat.
 
 @ pol-b6 | Indian Polity | Basics 6: Rural and urban administration | Patwari to Deputy Commissioner; Municipal Corporation; daughters' land rights
@@ -327,6 +338,8 @@ Apartheid was a system that separated people by race. Non-white people had no eq
 ? An area that is changing from village to town should have a: :: Gram Panchayat | Municipal Corporation | *Nagar Panchayat | Cantonment Board :: Article 243Q(1)(a).
 ? Who heads the revenue work of a district in Punjab? :: SSP | *Deputy Commissioner | Mayor | Chairperson of the Zila Parishad :: The Deputy Commissioner is also the Collector.
 ? Which of these is NOT a normal source of money for a Municipal Corporation? :: Property tax | Water charges | *Income tax collected by it | State grants :: Income tax is collected by the Centre.
+? Which Schedule lists the 18 subjects of Municipalities? :: *Twelfth | Tenth | Eleventh | Eighth :: Added by the 74th Amendment.
+? How many districts does Punjab have? :: *23 | 20 | 22 | 25 :: Malerkotla became the 23rd in 2021.
 % Why is a correct land record important in Punjab? Suggest reforms. (150 words) :: Importance: farm loans, crop relief, fair sale, fewer court cases, women's share. ;; Present: jamabandi, girdawari and intkal; fard given through computer centres. ;; Problems: old maps, joint holdings not divided, delay in mutation, shortage of Patwaris, illegal hold on shamlat land. ;; Women: daughters have an equal right since 2005 but many give it up under family pressure. ;; Steps: new digital survey, mutation started automatically at registration, quick division of joint land, clear lists of common land, legal help for women. ;; Conclusion: a clear title brings peace in the village and trust in government.
 
 @ pol-making | Indian Polity | Making of the Constitution | British Acts, Constituent Assembly, committees, dates
@@ -390,6 +403,13 @@ Drafting Committee, 7 members: Ambedkar, N. Gopalaswami Ayyangar, Alladi Krishna
 ? The Objectives Resolution was adopted on: :: 13 December 1946 | *22 January 1947 | 22 July 1947 | 26 November 1949 :: It was moved on 13 December 1946 and adopted on 22 January 1947.
 ? Open competition for the civil services began with which Charter Act? :: 1793 | 1813 | 1833 | *1853 :: The 1833 Act tried to bring competition but the Directors blocked it. The 1853 Act did it.
 ? Which Act gave a separate electorate to Sikhs? :: Indian Councils Act 1909 | *Government of India Act 1919 | Government of India Act 1858 | Indian Independence Act 1947 :: In 1909 only Muslims got it. In 1919 it was extended to Sikhs and others.
+? The Constituent Assembly first met on: :: *9 December 1946 | 15 August 1947 | 26 November 1949 | 26 January 1950 :: Sachchidananda Sinha was the temporary chairman.
+? Who was the permanent President of the Constituent Assembly? :: *Dr Rajendra Prasad | Dr B. R. Ambedkar | Sachchidananda Sinha | H. C. Mookerjee :: He was elected on 11 December 1946.
+? Who was the Constitutional Adviser to the Constituent Assembly? :: *B. N. Rau | V. T. Krishnamachari | K. M. Munshi | Alladi Krishnaswami Ayyar :: He prepared the first draft.
+? The Constitution was adopted on: :: *26 November 1949 | 26 January 1950 | 15 August 1947 | 24 January 1950 :: It came fully into force on 26 January 1950.
+? The Constituent Assembly was formed under the plan of the: :: *Cabinet Mission | Cripps Mission | Simon Commission | Wavell Plan :: The Cabinet Mission came in 1946.
+? Which Act set up a Federal Court in India? :: *Government of India Act 1935 | Government of India Act 1919 | Indian Councils Act 1909 | Charter Act 1833 :: The court began work in 1937.
+? Which Charter Act made the Governor-General of Bengal the Governor-General of India? :: *1833 | 1793 | 1813 | 1853 :: Lord William Bentinck was the first.
 % "The Constituent Assembly was not a perfectly representative body, yet it made a widely accepted Constitution." Discuss. (150 words) :: Introduction: set up in 1946 under the Cabinet Mission plan with 389 planned members. ;; Limits: indirect election on a limited franchise; princely members nominated; Congress held most seats; the Muslim League boycotted it. ;; Why it was accepted: leaders of many views, regions and faiths sat in it; 15 women members; 11 sessions of open debate; the draft was published for public comment; decisions were mostly by consensus. ;; Proof: the first general election of 1951–52 used full adult franchise and gave the document democratic support. ;; Conclusion: its birth was imperfect but its method was democratic.
 
 @ pol-preamble | Indian Polity | Preamble, features and Schedules | Key words, sources, basic structure, 12 Schedules
@@ -458,6 +478,11 @@ The Preamble is non-justiciable. No court can enforce it alone. It gives no powe
 ? The Golaknath case (1967) is linked to which State's land law? :: Kerala | *Punjab | Bihar | West Bengal :: The family challenged the Punjab Security of Land Tenures Act.
 ? How many languages are in the Eighth Schedule now? :: 14 | 18 | 21 | *22 :: It began with 14. Sindhi (21st), Konkani, Manipuri, Nepali (71st), and Bodo, Dogri, Maithili, Santhali (92nd) were added.
 ? Statement I: India's federal system has a unitary bias.\nStatement II: Article 1 calls India a "Union of States" and residuary powers rest with the Centre. :: *Both are true and II explains I | Both are true but II does not explain I | I is true, II is false | I is false, II is true :: A strong Centre, single Constitution, single citizenship and emergency powers create the unitary bias.
+? The Preamble has been amended: :: *Once | Never | Twice | Three times :: Only by the 42nd Amendment, 1976.
+? The basic structure doctrine was laid down in: :: *Kesavananda Bharati | Golaknath | Maneka Gandhi | A. K. Gopalan :: By a 13-judge bench in 1973.
+? The Tenth Schedule deals with: :: *Defection | Official languages | Tribal areas | Panchayats :: Added by the 52nd Amendment, 1985.
+? Directive Principles were taken from the Constitution of: :: *Ireland | Canada | USA | Australia :: Fundamental Rights came from the USA.
+? The idea of a federation with a strong Centre was taken from: :: *Canada | USA | Germany | South Africa :: Residuary powers with the Centre also came from Canada.
 % Explain the basic structure doctrine and its importance. (150 words) :: Meaning: Parliament can amend any part of the Constitution under Article 368 but cannot destroy its core. ;; Origin: Kesavananda Bharati (1973), 7–6 majority. ;; Growth: Indira Gandhi v. Raj Narain (1975) free elections; Minerva Mills (1980) limited power and FR–DPSP balance; S. R. Bommai (1994) secularism and federalism; NJAC case (2015) judicial independence. ;; For: protects democracy from a passing majority. ;; Against: words not found in the text; gives unelected judges the last word. ;; Conclusion: it keeps the Constitution living but recognisable.
 
 @ pol-union-citizen | Indian Polity | Parts I and II: Union, territory, citizenship | Articles 1–11, reorganisation of States, CAA
@@ -514,6 +539,10 @@ Today there are 28 States and 8 Union Territories.
 ? Which is NOT a way to get Indian citizenship under the 1955 Act? :: Birth | Registration | Naturalisation | *Buying property :: The five ways are birth, descent, registration, naturalisation and incorporation of territory.
 ? PEPSU was merged with Punjab in: :: 1948 | 1950 | *1956 | 1966 :: This happened through the States Reorganisation Act 1956, from 1 November 1956.
 ? The cut-off date of entry under the Citizenship (Amendment) Act 2019 is: :: 31 December 2004 | *31 December 2014 | 26 January 2015 | 31 December 2019 :: The person must have entered India on or before 31 December 2014.
+? Which Article says "India, that is Bharat, shall be a Union of States"? :: *Article 1 | Article 2 | Article 3 | Article 5 :: The word "federation" is not used.
+? The first State formed on the basis of language was: :: *Andhra | Kerala | Gujarat | Punjab :: In 1953, after the death of Potti Sriramulu.
+? Citizenship is in which Part of the Constitution? :: *Part II | Part I | Part III | Part IV :: Articles 5 to 11.
+? Telangana became a State in: :: *2014 | 2000 | 2010 | 2019 :: On 2 June 2014.
 % Is India "an indestructible Union of destructible States"? Explain. (150 words) :: Meaning: States can be changed or ended, but the Union cannot break. ;; Proof: Article 1 uses "Union"; no State can secede; Article 3 lets Parliament change States by simple majority; State views are not binding. ;; Example: Punjab in 1956 and 1966; J&K in 2019. ;; Compare: the USA is "an indestructible Union of indestructible States". ;; Balance: Parliament usually respects regional demands, as in Telangana. ;; Conclusion: the flexibility has helped unity more than it has hurt States.
 
 @ pol-fr | Indian Polity | Part III: Fundamental Rights | Articles 12–35, writs, cases
@@ -585,6 +614,12 @@ The Supreme Court issues writs under Article 32 only for Fundamental Rights. Hig
 ? Double jeopardy is barred by: :: Article 19(2) | Article 20(1) | *Article 20(2) | Article 22(1) :: 20(1) is about ex-post-facto laws. 20(3) is about self-incrimination.
 ? Which Articles cannot be suspended even during a national emergency? :: 14 and 19 | 19 and 21 | *20 and 21 | 21 and 22 :: The 44th Amendment 1978 gave this protection.
 ? Assertion: The right to property is no longer a Fundamental Right.\nReason: The 42nd Amendment removed it from Part III. :: Both true, reason explains | Both true, reason does not explain | *Assertion true, reason false | Assertion false, reason true :: The 44th Amendment 1978 removed it, not the 42nd.
+? Which Article did Dr Ambedkar call the heart and soul of the Constitution? :: *Article 32 | Article 14 | Article 19 | Article 21 :: It gives the right to go to the Supreme Court.
+? Free and compulsory education for ages 6 to 14 is under: :: *Article 21A | Article 45 | Article 24 | Article 29 :: Added by the 86th Amendment, 2002.
+? Work of children below 14 in factories and mines is banned by: :: *Article 24 | Article 23 | Article 21 | Article 39 :: Article 23 bans forced labour and human traffic.
+? Which writ asks "by what authority" a person holds a public office? :: *Quo warranto | Mandamus | Certiorari | Prohibition :: Mandamus means "we command".
+? In which case was "due process" read into Article 21? :: *Maneka Gandhi | A. K. Gopalan | Champakam Dorairajan | Shankari Prasad :: In 1978.
+? An arrested person must be brought before a magistrate within: :: *24 hours | 12 hours | 48 hours | 7 days :: Article 22(2). Travel time is not counted.
 % "Article 21 is the most growing Article of the Constitution." Discuss with cases. (250 words) :: Text: no person shall lose life or personal liberty except by procedure established by law. ;; Start: Gopalan (1950) read it narrowly. ;; Turning point: Maneka Gandhi (1978) asked for a fair, just and reasonable procedure. ;; New rights: livelihood (Olga Tellis 1985), clean environment (M. C. Mehta), health, legal aid (Hussainara Khatoon 1979), education (Unnikrishnan 1993, later 21A), privacy (Puttaswamy 2017), dying with dignity (Common Cause 2018), protection from climate harm (M. K. Ranjitsinh 2024). ;; Concern: courts may enter policy; many rights lack funds. ;; Conclusion: it turned a guarantee against the State into a promise of a dignified life.
 
 @ pol-dpsp-fd | Indian Polity | Parts IV and IV-A: Directive Principles and Duties | Articles 36–51A, FR–DPSP conflict
@@ -644,6 +679,10 @@ They apply only to citizens and are non-justiciable. The Verma Committee (1999) 
 ? In which case did the Court call the balance between Parts III and IV a basic feature? :: Golaknath | Champakam Dorairajan | *Minerva Mills | Berubari :: The Court said this in 1980.
 ? Consider these statements.\n1. Fundamental Duties apply to foreigners also.\n2. Directive Principles are non-justiciable.\nWhich is/are correct? :: 1 only | *2 only | Both 1 and 2 | Neither 1 nor 2 :: Duties are for citizens only.
 ? Organisation of village panchayats is in: :: Article 39 | *Article 40 | Article 43 | Article 50 :: This Gandhian principle was carried out by the 73rd Amendment.
+? How many Fundamental Duties are there now? :: *11 | 10 | 9 | 12 :: The 11th was added by the 86th Amendment, 2002.
+? Separation of the judiciary from the executive is in: :: *Article 50 | Article 40 | Article 48 | Article 51 :: It is a Directive Principle.
+? Promotion of international peace is in: :: *Article 51 | Article 44 | Article 47 | Article 50 :: The last Directive Principle.
+? Directive Principles are in which Part? :: *Part IV | Part III | Part IV-A | Part V :: Articles 36 to 51.
 % "Directive Principles are a cheque payable when the bank is able." Do you agree today? (150 words) :: Source: the view of critic K. T. Shah, who saw them as weak promises. ;; For the critic: non-justiciable, some still pending (Article 44 across India). ;; Against: many are now law — RTE, panchayats, National Food Security Act 2013, legal aid, equal pay, rural job guarantee, environment laws. ;; Courts read them into Article 21. ;; Punjab example: 50% seats for women in panchayats. ;; Conclusion: the cheque is being paid, in parts.
 
 @ pol-executive | Indian Polity | Part V: the Union Executive | President, Vice-President, Prime Minister, Attorney General
@@ -705,6 +744,11 @@ The President can pardon death sentences and court-martial cases. A Governor can
 ? Changing a death sentence into life imprisonment is: :: Remission | Reprieve | *Commutation | Respite :: Commutation changes the kind of punishment.
 ? An ordinance stops working how long after Parliament meets again, if not approved? :: 4 weeks | *6 weeks | 6 months | 30 days :: Article 123 gives six weeks from the reassembly.
 ? Impeachment of the President needs: :: Simple majority | Two-thirds of members present and voting | *Two-thirds of the total membership of each House | Majority of the electoral college :: Article 61 uses total membership, which is harder.
+? The minimum age to become President of India is: :: *35 years | 25 years | 30 years | 40 years :: Article 58.
+? Who is the ex officio Chairman of the Rajya Sabha? :: *Vice-President | President | Prime Minister | Speaker :: Article 64.
+? The Attorney General of India is appointed under: :: *Article 76 | Article 72 | Article 74 | Article 148 :: He may speak in Parliament but cannot vote.
+? Who gives the oath to the President? :: *Chief Justice of India | Vice-President | Speaker | Prime Minister :: Article 60.
+? The President's power to pardon is in: :: *Article 72 | Article 61 | Article 123 | Article 161 :: Article 161 is for Governors.
 % "The President of India is a constitutional head but not a rubber stamp." Discuss. (150 words) :: Base: Articles 53, 74, 78; Samsher Singh v. State of Punjab (1974) confirmed the parliamentary model. ;; Limits: advice is binding after the 42nd Amendment. ;; Room to act: send advice back once; pocket veto; choose a PM in a hung House; ask for information; moral voice. ;; Examples: Zail Singh 1986; K. R. Narayanan returned the advice on President's rule in UP (1997) and Bihar (1998); Kalam returned the Office of Profit Bill (2006). ;; Conclusion: small powers but real influence in unusual times.
 
 @ pol-parliament | Indian Polity | Part V: Parliament | Houses, Bills, budget, committees, privileges
@@ -767,6 +811,12 @@ Punjab has 13 Lok Sabha and 7 Rajya Sabha seats. Anglo-Indian nomination ended w
 ? Who presides over a joint sitting? :: President | Vice-President | *Speaker of the Lok Sabha | Prime Minister :: If absent, the Deputy Speaker does, then the Deputy Chairman of the Rajya Sabha. The Vice-President never presides.
 ? How many Lok Sabha seats does Punjab have at present? :: 7 | 10 | *13 | 17 :: Punjab has 13 Lok Sabha and 7 Rajya Sabha seats.
 ? Money can be drawn from the Consolidated Fund of India only by: :: President's order | *Law made by Parliament | CAG's approval | Finance Minister's order :: This is why the Appropriation Act is needed (Article 114).
+? The gap between two sessions of Parliament cannot be more than: :: *6 months | 3 months | 9 months | 1 year :: Article 85.
+? Who decides if a Bill is a Money Bill? :: *Speaker of the Lok Sabha | President | Finance Minister | Chairman of the Rajya Sabha :: Article 110(3).
+? The minimum age for the Rajya Sabha is: :: *30 years | 21 years | 25 years | 35 years :: For the Lok Sabha it is 25.
+? How many members does the President nominate to the Rajya Sabha? :: *12 | 2 | 10 | 14 :: For literature, science, art and social service.
+? The quorum of each House is: :: *One-tenth of the total members | One-third of the total members | One-fifth of the total members | Half of the total members :: Article 100(3).
+? "Zero Hour" begins: :: *Right after Question Hour | Before Question Hour | At midnight | At the end of the day :: It is an Indian practice and is not in the rules of the House.
 % Has the anti-defection law worked? Suggest reforms. (250 words) :: Background: "Aaya Ram, Gaya Ram" politics; 52nd Amendment 1985; 91st Amendment 2003. ;; Gains: more stable governments; costs of single defection high. ;; Problems: the Speaker may delay; group defections through merger; members cannot vote freely; resignation used as a way out. ;; Cases: Kihoto Hollohan (1992); Keisham Meghachandra (2020) advised decision within three months. ;; Reforms: independent tribunal or Election Commission's advice; whip only for confidence and money votes; time limit; Dinesh Goswami Committee and 170th Law Commission report ideas. ;; Conclusion: keep the aim, repair the method.
 
 @ pol-judiciary | Indian Polity | Judiciary | Supreme Court, High Courts, lower courts, review, PIL
@@ -820,6 +870,11 @@ Punjab has 13 Lok Sabha and 7 Rajya Sabha seats. Anglo-Indian nomination ended w
 ? Special leave petition is filed under: :: Article 132 | *Article 136 | Article 142 | Article 143 :: 136 is wide and is at the Court's choice.
 ? Consider these statements.\n1. The award of a Lok Adalat can be appealed in the High Court.\n2. The advice of the Supreme Court under Article 143 is binding on the President.\nWhich is/are correct? :: 1 only | 2 only | Both 1 and 2 | *Neither 1 nor 2 :: Lok Adalat awards are final. Advice under 143 is not binding.
 ? The retirement age of a High Court judge is: :: 60 | *62 | 65 | 70 :: The 15th Amendment raised it from 60 to 62. Supreme Court judges retire at 65.
+? Judges of the Supreme Court retire at: :: *65 years | 60 years | 62 years | 70 years :: High Court judges retire at 62.
+? Public Interest Litigation in India is linked with: :: *P. N. Bhagwati | H. J. Kania | M. Hidayatullah | A. N. Ray :: Also with V. R. Krishna Iyer.
+? The advisory power of the Supreme Court is under: :: *Article 143 | Article 124 | Article 131 | Article 137 :: The President may ask for its opinion.
+? The first Chief Justice of independent India was: :: *H. J. Kania | M. Patanjali Sastri | S. R. Das | B. K. Mukherjea :: From January 1950.
+? The collegium system came from: :: *The Judges cases | The Kesavananda case | The Constitution of 1950 | An Act of Parliament :: The Second Judges case was in 1993.
 % Discuss the collegium system and suggest reforms. (250 words) :: What: judges choose judges, from the Second and Third Judges Cases. ;; Merits: keeps the executive out; protects basic structure. ;; Faults: closed process, no written standards, "uncle judges" charge, few women and weaker groups, delay by the executive. ;; NJAC: 99th Amendment 2014, struck down 2015; the Court itself accepted the need for reform. ;; Steps: finalise the Memorandum of Procedure; permanent secretariat; publish reasons; time limits; diversity report. ;; Conclusion: independence and openness can go together.
 
 @ pol-state | Indian Polity | Part VI: State government and Punjab | Governor, Chief Minister, Vidhan Sabha
@@ -868,6 +923,10 @@ Punjab has 5 divisions (Patiala, Rupnagar, Jalandhar, Faridkot, Ferozepur) and 2
 ? A resolution to create a Legislative Council must be passed by the State assembly by: :: Simple majority | *Special majority | Two-thirds of total members | Unanimous vote :: The assembly uses a special majority. Parliament then passes a law by simple majority.
 ? Consider these statements.\n1. A Governor can pardon a death sentence.\n2. A Governor cannot pardon a court-martial sentence.\nWhich is/are correct? :: 1 only | *2 only | Both 1 and 2 | Neither 1 nor 2 :: A Governor can suspend, remit or commute a death sentence but cannot pardon it.
 ? Which State does NOT have a Legislative Council? :: Bihar | Karnataka | Telangana | *Punjab :: The six are Bihar, UP, Maharashtra, Karnataka, Andhra Pradesh and Telangana.
+? The minimum age to become a Governor is: :: *35 years | 25 years | 30 years | 40 years :: Article 157.
+? A Governor's ordinance is issued under: :: *Article 213 | Article 123 | Article 161 | Article 200 :: Article 123 is for the President.
+? Who appoints the Chief Minister? :: *Governor | President | Speaker | High Court :: Article 164.
+? How many seats are reserved for Scheduled Castes in the Punjab Vidhan Sabha? :: *34 | 24 | 29 | 40 :: Out of 117.
 % The office of Governor is often a point of conflict between Centre and State. Suggest reforms. (250 words) :: Role: constitutional head and link with the Centre. ;; Flash points: choosing a CM in a hung House; delay on Bills; President's rule reports; role as Chancellor; removal at pleasure. ;; Cases: Bommai 1994; B. P. Singhal 2010 (no arbitrary removal); Punjab case 2023; Presidential Reference 2025. ;; Commissions: Sarkaria (eminent, from outside the State, not active in politics); Punchhi (fixed 5-year term, impeachment-like removal, time limit on Bills). ;; Conclusion: written conventions and early floor tests would lower friction.
 
 @ pol-local | Indian Polity | Parts VIII–X: UTs, Panchayats, Municipalities | 73rd, 74th, 97th Amendments; Punjab Panchayati Raj
@@ -917,6 +976,9 @@ Punjab has 5 divisions (Patiala, Rupnagar, Jalandhar, Faridkot, Ferozepur) and 2
 ? Which body conducts panchayat elections in Punjab? :: Election Commission of India | *State Election Commission | Zila Parishad | Governor :: Article 243K. The ECI conducts Parliament and assembly elections only.
 ? Which committee first asked for constitutional status for panchayats? :: Balwant Rai Mehta | Ashok Mehta | G. V. K. Rao | *L. M. Singhvi :: This was in 1986.
 ? Consider these statements.\n1. The Twelfth Schedule has 18 subjects.\n2. PESA applies to the whole of Punjab.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: PESA covers only Fifth Schedule areas. Punjab has none.
+? Article 243I is about the: :: *State Finance Commission | State Election Commission | Gram Sabha | District Planning Committee :: It is set up every five years.
+? The Balwant Rai Mehta Committee advised: :: *Three tiers | Two tiers | One tier | Four tiers :: In 1957.
+? PESA was passed in: :: *1996 | 1992 | 1994 | 2006 :: It covers Fifth Schedule areas.
 % Why have panchayats in India not become true self-governments? Give steps with Punjab examples. (250 words) :: Base: Part IX, Eleventh Schedule. ;; Problem of 3 Fs: functions, funds, functionaries not fully passed on. ;; Others: sarpanch-pati practice, weak Gram Sabha, delayed elections, few own taxes, factionalism. ;; Punjab: large shamlat land gives income, yet encroachment and low-price auctions cut it; panchayat dissolution order of 2023 was withdrawn. ;; Steps: activity mapping; regular State Finance Commission; own-revenue incentives; training for women heads; social audit; digital accounts (eGramSwaraj). ;; Conclusion: give power with money and accountability.
 
 @ pol-federal | Indian Polity | Parts XI–XIII: Centre–State relations and finance | Lists, taxes, Finance Commission, GST, water disputes
@@ -976,6 +1038,11 @@ The matter is still under talks and before the Court. Write facts and both sides
 ? Consider these statements.\n1. The Inter-State Council is set up under Article 263.\n2. Zonal Councils are constitutional bodies.\nWhich is/are correct? :: *1 only | 2 only | Both 1 and 2 | Neither 1 nor 2 :: Zonal Councils come from the States Reorganisation Act 1956.
 ? In the GST Council the Centre's vote has a weight of: :: One-half | *One-third | Two-thirds | One-fourth :: States together have two-thirds. A decision needs three-fourths of weighted votes.
 ? Parliament can make a law on a State subject to carry out a treaty under: :: Article 249 | Article 252 | *Article 253 | Article 262 :: No State consent is needed.
+? The Finance Commission is set up under: :: *Article 280 | Article 263 | Article 312 | Article 324 :: By the President, every five years or earlier.
+? Residuary powers of law-making are with: :: *Parliament | State legislatures | The Supreme Court | The President alone :: Article 248.
+? Police and public order are in the: :: *State List | Union List | Concurrent List | Residuary list :: Of the Seventh Schedule.
+? The GST Council is under: :: *Article 279A | Article 246A | Article 280 | Article 300A :: Added by the 101st Amendment.
+? River water disputes between States are dealt with in: :: *Article 262 | Article 263 | Article 253 | Article 249 :: The Act was passed in 1956.
 % "Cooperative federalism in India needs stronger institutions." Discuss. (250 words) :: Idea: Centre and States work as partners. ;; Bodies: GST Council, Inter-State Council, NITI Aayog's Governing Council, Zonal Councils, Finance Commission. ;; Stress: rising cesses outside the divisible pool; Governor's role; central schemes with fixed design; borrowing limits; water and boundary issues; delimitation. ;; Punjab view: border State, GST compensation end in 2022, rural development fee dispute, Bhakra Beas Management Board matters. ;; Steps: regular Inter-State Council; merge cesses; dispute body in GST; flexible schemes; Punchhi's ideas. ;; Conclusion: trust grows with regular talks.
 
 @ pol-services-elections | Indian Polity | Parts XIV–XVII: Services, elections, special classes, language | UPSC, PPSC, ECI, SC/ST/OBC, official language
@@ -1023,6 +1090,10 @@ The matter is still under talks and before the Court. Write facts and both sides
 ? Which Amendment gave constitutional status to the National Commission for Backward Classes? :: 89th | 97th | *102nd | 105th :: The 105th returned to States the power to list OBCs.
 ? The highest share of Scheduled Castes in population (2011) is in: :: Uttar Pradesh | West Bengal | *Punjab | Bihar :: Punjab has 31.9%. Uttar Pradesh has the highest number.
 ? Which Article says that primary education should be in the mother tongue? :: 343 | 345 | *350A | 351 :: It was added by the 7th Amendment.
+? The Election Commission of India is under: :: *Article 324 | Article 315 | Article 280 | Article 148 :: It conducts elections to Parliament, State legislatures, President and Vice-President.
+? Before Parliament can create a new All-India Service, a resolution must be passed by the: :: *Rajya Sabha | Lok Sabha | UPSC | State assemblies :: Article 312, by two-thirds of members present and voting.
+? The Public Service Commissions are under: :: *Article 315 | Article 311 | Article 324 | Article 338 :: Articles 315 to 323.
+? Hindi in Devanagari script is the official language of the Union under: :: *Article 343 | Article 345 | Article 350 | Article 351 :: India has no national language in the Constitution.
 % Suggest electoral reforms needed in India. (150 words) :: Problems: money power, criminal cases, misinformation, paid news, delays in polls-related cases. ;; Done: EVM–VVPAT, NOTA, disclosure of assets, Lily Thomas, end of bonds. ;; Needed: cap on party spending; partial State funding (Indrajit Gupta Committee 1998); fast courts; bar on candidates charged with grave crimes (Law Commission 244th report); inner-party democracy; stronger selection of the ECI. ;; Conclusion: clean funding is the root reform.
 
 @ pol-emergency | Indian Polity | Parts XVIII–XXII: Emergency, amendment, special provisions | Articles 352–395, President's rule in Punjab
@@ -1071,6 +1142,9 @@ Part XXII (393–395): short title, commencement, Hindi text (394A, 58th Amendme
 ? Which of these needs ratification by half the States? :: Change in a State's name | Change in Fundamental Duties | *Change in the election of the President | Abolition of a Legislative Council :: Articles 54 and 55 are federal provisions.
 ? Article 371J is about: :: Goa | Mizoram | *Karnataka | Sikkim :: It covers the Hyderabad–Karnataka region (98th Amendment).
 ? Financial emergency has been declared in India: :: Once | Twice | Three times | *Never :: Not even in the 1991 crisis.
+? The power and process to amend the Constitution is in: :: *Article 368 | Article 352 | Article 360 | Article 370 :: Part XX.
+? Financial emergency is under: :: *Article 360 | Article 352 | Article 356 | Article 365 :: It has never been used.
+? The national emergency of 1975 was declared on the ground of: :: *Internal disturbance | War | Armed rebellion | External aggression :: The 44th Amendment changed this ground to "armed rebellion".
 % "Article 356 has moved from a weapon to a safety valve." Discuss. (150 words) :: Ambedkar hoped it would be a "dead letter". ;; Misuse: over 100 uses, many against opposition governments. ;; Turn: S. R. Bommai 1994 — review by courts, floor test, assembly not dissolved before Parliament's approval. ;; Later checks: Rameshwar Prasad 2006 (Bihar); Uttarakhand 2016. ;; Punjab: 1951 first use; 1987–92 in a time of violence. ;; Conclusion: courts and coalition politics have cut misuse; Sarkaria's advice was "very sparingly".
 
 @ pol-amendments | Indian Polity | All constitutional amendments, 1st to 107th | One row for each, Punjab ones marked
@@ -1205,6 +1279,10 @@ Learn the ⭐ rows first. Read five others a day. Year shown is the year of the 
 ? The 10% EWS quota came with the: :: 101st | 102nd | *103rd | 105th :: It was upheld in Janhit Abhiyan (2022).
 ? Match: which is wrong? :: 21st – Sindhi | 69th – Delhi | 86th – Right to education | *91st – Voting age :: Voting age is the 61st. The 91st limits the size of ministries.
 ? Bodo, Dogri, Maithili and Santhali were added by the: :: 71st | 86th | *92nd | 96th :: The 71st added Konkani, Manipuri and Nepali.
+? The anti-defection law was added by the: :: *52nd Amendment | 42nd Amendment | 61st Amendment | 73rd Amendment :: In 1985.
+? GST came through the: :: *101st Amendment | 99th Amendment | 100th Amendment | 102nd Amendment :: The land boundary change with Bangladesh was the 100th.
+? Reservation for women in the Lok Sabha and assemblies was added by the: :: *106th Amendment | 103rd Amendment | 104th Amendment | 105th Amendment :: In 2023.
+? The Ninth Schedule was added by the: :: *1st Amendment | 7th Amendment | 24th Amendment | 44th Amendment :: In 1951, to protect land reform laws.
 % Compare the 42nd and 44th Amendments. (150 words) :: 42nd (1976): during the Emergency; Swaran Singh Committee; Preamble words, duties, Directives over rights, court power cut, Lok Sabha term 6 years. ;; 44th (1978): Janata government; term back to 5 years; property right removed; armed rebellion; 20 and 21 safe; President can return advice once. ;; What stayed: Preamble words, duties, tribunals, Concurrent subjects. ;; Conclusion: one centralised power, the other repaired the balance.
 
 @ pol-bodies | Indian Polity | Constitutional and other bodies | CAG, commissions, NITI Aayog, Lokpal, Punjab bodies
@@ -1247,6 +1325,10 @@ Learn the ⭐ rows first. Read five others a day. Year shown is the year of the 
 ? The CVC was first set up on the advice of the: :: Sarkaria Commission | *Santhanam Committee | Punchhi Commission | Kothari Commission :: In 1964.
 ? The CAG holds office for: :: 5 years or age 62 | *6 years or age 65 | 6 years or age 62 | President's pleasure :: Removal is like that of a Supreme Court judge.
 ? Which body is chaired by the Prime Minister? :: Finance Commission | GST Council | *NITI Aayog | Zonal Councils :: The Finance Minister chairs the GST Council. The Home Minister chairs Zonal Councils.
+? The Comptroller and Auditor General is under: :: *Article 148 | Article 76 | Article 280 | Article 324 :: He is called the guardian of the public purse.
+? NITI Aayog was formed on: :: *1 January 2015 | 1 April 2014 | 26 January 2015 | 15 August 2014 :: It replaced the Planning Commission.
+? The National Human Rights Commission was set up in: :: *1993 | 1990 | 1995 | 2005 :: It is a statutory body.
+? The Lokpal Act was passed in: :: *2013 | 2005 | 2010 | 2015 :: It came into force in January 2014.
 % How is NITI Aayog different from the Planning Commission? (150 words) :: Planning Commission: 1950; top-down plans; gave plan funds; States came to it. ;; NITI Aayog: 2015; think tank; no funds; CMs in the Governing Council; indices and best practices. ;; Gains: Aspirational Districts Programme, SDG India Index, health and water indices. ;; Limits: no money power, advice can be ignored, regional gaps need finance. ;; Conclusion: good for ideas; needs a stronger voice in fund-sharing.
 
 @ pol-governance | Indian Polity | Governance, RTI, political ideas, judgments | GS II topics
@@ -1305,4 +1387,7 @@ UN's eight marks: participation, rule of law, transparency, responsiveness, cons
 ? "Veil of ignorance" is linked to: :: Karl Marx | *John Rawls | J. S. Mill | Harold Laski :: From A Theory of Justice (1971).
 ? Which judgment was overruled by the Puttaswamy bench in 2017? :: Golaknath | Minerva Mills | *ADM Jabalpur | Shah Bano :: The Court called the 1976 view wrong.
 ? A Citizen's Charter is: :: *A public promise of service standards | A law passed by Parliament | A list of duties of citizens | An election manifesto :: It is voluntary, not enforceable in court by itself.
+? "Government of the people, by the people, for the people" was said by: :: *Abraham Lincoln | George Washington | John Locke | Thomas Jefferson :: At Gettysburg in 1863.
+? A normal RTI reply must be given within: :: *30 days | 7 days | 15 days | 45 days :: 48 hours if it is about life or liberty.
+? Separation of powers is linked with: :: *Montesquieu | Karl Marx | Plato | Machiavelli :: In The Spirit of Laws, 1748.
 % How can technology improve service delivery in Punjab? Mention risks. (250 words) :: Present: Sewa Kendras, doorstep service, m-Sewa, online land records (jamabandi), e-registration of property. ;; Gains: less travel, less graft, time stamps, data for planning. ;; Limits: digital gap, old staff habits, poor back-office merging, language, privacy and cyber risk, exclusion by biometric failure. ;; Steps: Punjabi-first design; help desks in villages; auto-escalation when time limits pass; data protection officers; social audit of digital schemes. ;; Conclusion: technology is a tool; accountability is the engine.
